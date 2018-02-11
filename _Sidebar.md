@@ -1,5 +1,5 @@
 ### Team Members
-* Dilara Gökay (Communicator)
+* [Dilara Gökay (Communicator)](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay)
 * [Abdülkadir Aslan](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan)
 * [Yusuf Başpınar](https://github.com/bounswe/bounswe2018group4/wiki/Yusuf-Başpınar)
 * [Alaattin Kaan Cerrah](https://github.com/bounswe/bounswe2018group4/wiki/Alaattin-Kaan-Cerrah)
