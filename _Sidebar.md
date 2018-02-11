@@ -7,7 +7,7 @@
 * Yunus Emre Demirci
 * [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
 * Egemen Kaplan
-* Emre Koç
+* [Emre Koç](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)
 * Yunus Ege Saygılı
 
 
