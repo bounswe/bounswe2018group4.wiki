@@ -1,3 +1,16 @@
+### Team Members
+* Dilara Gökay (Communicator)
+* Abdülkadir Aslan
+* Yusuf Başpınar
+* Alaattin Kaan Cerrah
+* Büşra Hilal Cirit
+* Yunus Emre Demirci
+* [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
+* Egemen Kaplan
+* Emre Kaplan
+* Yunus Ege Saygılı
+
+
 ### Meeting Notes
 * [Meeting 1](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-1)
 
