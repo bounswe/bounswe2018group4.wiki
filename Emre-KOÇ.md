@@ -1,4 +1,4 @@
-I'm a student in Bogazici University
+Student of Bogazici University
 
 Contact:
 
