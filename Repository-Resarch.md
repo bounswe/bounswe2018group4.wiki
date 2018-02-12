@@ -17,3 +17,7 @@ This is a project which resizes an image with losing less content as possible.
 ## [Meeting Notes of BookBot](https://github.com/bounswe/bounswe2017group4/wiki)
 This is a project which was made by bounswe2017group4.
 * Their notes are more structured than the other ones in 2017.
+
+## [Front end Interview Handbook](https://github.com/yangshun/front-end-interview-handbook)
+The aim is of the project is to help front end developers in preparing for interviews.
+* Their README part consists of many references and it helps you to navigate around README file.
