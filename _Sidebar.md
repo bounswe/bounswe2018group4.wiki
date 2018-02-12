@@ -8,7 +8,7 @@
 * [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
 * Egemen Kaplan
 * [Emre Koç](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)
-* Yunus Ege Saygılı(https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1)
+* [Yunus Ege Saygılı](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1)
 
 
 ### Meeting Notes
