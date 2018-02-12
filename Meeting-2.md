@@ -1,0 +1,45 @@
+**Date:** 12.02.2018  
+**Time:** 12.15 - 12.45  
+**Location:** CMPE Student Lounge
+
+![Meeting Photo](https://image.ibb.co/hU0hQn/Whats_App_Image_2018_02_12_at_12_24_47.jpg)
+
+## Participants
+1. Alaattin Kaan Cerrah
+2. Berke Esmer
+3. Yunus Emre Demirci
+4. Yunus Ege Saygılı
+5. Dilara Gökay
+6. Yusuf Başpınar
+7. Büşra Hilal Cirit
+8. Kadir Arslan
+9. Emre Koç
+
+## Agenda
+* Revising the tags and deciding whether we should add more.
+* Revising the previous homework for more favorite repositories.
+* Thinking about the possible team names and selecting one.
+* Deciding about how to form the agenda.
+* Selecting a meeting manager who will govern the meetings.
+* Deciding on communication tools that will be used throughout the project.
+* Deciding about the deadlines. Should we make them more strict or flexible?
+* Discussion for a design document for synchronous work.
+* Discussion on the new homework and given project.
+
+## Discussions
+* We decided to add the following tags: Development, Communication, Research, Review
+* We agreed on to add agendas collectively in a meeting note file beforehand of each meeting.
+* We went over our favorite repos and we will find more of them.
+* We selected our meeting manager: Berke Esmer.
+* We decided to use existing Github discussion channel for the communication. We will also use our Whatsapp group for small chat.
+* Deadlines for the assigned issues for every week will be Sunday 23.55 strict.
+* We decided to meet for one more time this week.
+
+## TODOs
+* A pool will be created for the next meeting in this week by Kaan.
+* A pool will be created for the possible team names by Dilara.
+* Remaining personal pages will be completed.
+* Design document will be created in the next meeting.
+* The assigned project will be reviewed in the next meeting.
+
+
