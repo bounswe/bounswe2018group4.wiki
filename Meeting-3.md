@@ -1,4 +1,4 @@
-**Date:** TBA
+**Date:** TBA  
 **Time:** TBA  
 **Location:** CMPE Student Lounge
 
