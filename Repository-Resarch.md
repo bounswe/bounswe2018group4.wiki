@@ -23,5 +23,5 @@ The aim is of the project is to help front end developers in preparing for inter
 * Their README part consists of many references and it helps you to navigate around README file.
 
 ## [Algorithms](https://github.com/TheAlgorithms)
-All algorithms that implemented on Python, Java, Scala and C/C++/C#
+All algorithms that implemented in Python, Java, Scala and C/C++/C#
 * These implementations can be used on several occasions.
