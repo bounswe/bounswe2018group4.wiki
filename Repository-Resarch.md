@@ -25,3 +25,8 @@ The aim is of the project is to help front end developers in preparing for inter
 ## [Algorithms](https://github.com/TheAlgorithms)
 All algorithms that implemented in Python, Java, Scala and C/C++/C#
 * These implementations can be used on several occasions.
+
+## [Git](https://github.com/git/git)
+Git that is a fast, scalable, distributed revision control system. The aim of the project is to help developer for creating project efficiently.
+* The README.file is well designed.
+* Git usage is well explained, it has well defined tutorial.
