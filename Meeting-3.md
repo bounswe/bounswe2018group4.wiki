@@ -1,5 +1,5 @@
-**Date:** TBA  
-**Time:** TBA  
+**Date:** 15.02.2018
+**Time:** 17.00
 **Location:** CMPE Student Lounge
 
 ## Agenda
