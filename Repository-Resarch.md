@@ -1,3 +1,10 @@
+## [Web Annotation Repository](https://github.com/w3c/web-annotation)
+This repository concerns about our project Living History.
+* The W3C Web Annotation Data Model is a Web recommendation for
+creating and managing annotations.
+* Its associated Web Annotation Protocol
+(based on LDP) will be used to store annotations
+
 ## [Atlas Project](https://github.com/bounswe/bounswe2017group10)
 This is a project which was made in the previous CMPE352 & CMPE451 courses.
 * It has much more commits, branches than any other projects made in previous years. So it is really well worked.
