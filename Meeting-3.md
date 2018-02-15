@@ -10,15 +10,15 @@
 * Media of communication is going to be discussed.
 
 ## Participants
-1.Alaattin Kaan Cerrah  
-2.Berke Esmer  
-3.Yunus Emre Demirci  
-4.Yunus Ege Saygılı  
-5.Dilara Gökay  
-6.Yusuf Başpınar  
-7.Büşra Hilal Cirit  
-8.Kadir Arslan  
-9.Emre Koç  
+1. Alaattin Kaan Cerrah  
+2. Berke Esmer  
+3. Yunus Emre Demirci  
+4. Yunus Ege Saygılı  
+5. Dilara Gökay  
+6. Yusuf Başpınar  
+7. Büşra Hilal Cirit  
+8. Kadir Arslan  
+9. Emre Koç  
 
 ## Discussions
 * We discussed about our in-team communication. We found the existing discussion channel on Github insufficient and decided to create a slack group.  
