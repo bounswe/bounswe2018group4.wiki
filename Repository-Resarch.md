@@ -41,6 +41,6 @@ Git that is a fast, scalable, distributed revision control system. The aim of th
 ## [Homebrew](https://github.com/Homebrew/brew)
 It is a package manager for macOS.
 * README file is well documented.
-* There are over 1000 closed issues. Labels are used efficiently categorize issues.
+* There are over 1000 closed issues. Labels are used efficiently in order to categorize issues.
 
 
