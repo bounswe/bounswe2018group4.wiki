@@ -37,3 +37,10 @@ All algorithms that implemented in Python, Java, Scala and C/C++/C#
 Git that is a fast, scalable, distributed revision control system. The aim of the project is to help developer for creating project efficiently.
 * The README.file is well designed.
 * Git usage is well explained, it has well defined tutorial.
+
+## [Homebrew](https://github.com/Homebrew/brew)
+It is a package manager for macOS.
+* README file is well documented.
+* There are over 1000 closed issues. Labels are used efficiently categorize issues.
+
+
