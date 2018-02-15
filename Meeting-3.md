@@ -1,5 +1,5 @@
-**Date:** 15.02.2018
-**Time:** 17.15 - 18.20
+**Date:** 15.02.2018  
+**Time:** 17.15 - 18.20  
 **Location:** CMPE Student Lounge
 
 ## Agenda
