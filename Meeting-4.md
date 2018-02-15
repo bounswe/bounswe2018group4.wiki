@@ -3,4 +3,4 @@
 **Location:** CMPE Student Lounge
 
 ## Agenda
-* Stay tuned...
+* Team name selection will be finalized.
