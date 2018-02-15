@@ -23,7 +23,7 @@
 * There should be user profile. Profile might be visible to only registered users(or unregistered ones too). Profile might contain user’s posts, upvoted posts, commented posts etc. 
 * There will be both annotations and comments seperately.
 * All types of multimedia items should be supported(audio, video, image etc.). Also user should be able to access all these multimedia items inside the web site(not in a pop-up window).
-* User should be able to add multimedia items to comment. 
-* Non-functional: Database will be renewed every week etc. These requirements should be quantifiable. 
+* User should be able to add multimedia items to comments. 
+* Non-functional: Database will be backed up every week etc. These requirements should be quantifiable. 
 * We should have glossary(what is registered user, memory item, memory, post etc.).
 * We do not need nested comments(comment of comment, comment of annotation etc.)
