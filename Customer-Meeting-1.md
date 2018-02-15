@@ -4,6 +4,8 @@
 
 **Location:** BM A4
 
+**Customer:** Can Tunca
+
 **Topic:** How should we write requirements?
 
 * memory item = memory = (living history) post. All these notations in project description refer to same thing.
