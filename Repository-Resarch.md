@@ -43,4 +43,6 @@ It is a package manager for macOS.
 * README file is well documented.
 * There are over 1000 closed issues. Labels are used efficiently in order to categorize issues.
 
-
+[github-games](https://github.com/githubtraining/github-games)
+A project based learning activity for people who are getting started with Git and GitHub.
+*README file involves a link that redirects you toanother github repository
