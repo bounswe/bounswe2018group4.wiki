@@ -13,6 +13,10 @@
 ### Project Document
 * [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Requirements)
 
+### Project Plan
+* [Communication Plan]
+* [Issue Format]
+
 ### Meeting Notes
 * [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-1)
 * [Meeting 2 - 12.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-2)
