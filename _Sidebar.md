@@ -11,7 +11,7 @@
 * [Yunus Ege Saygılı](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1)
 
 ### Project Document
-* [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Requirements)
+* [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements)
 
 ### Project Plan
 * [Communication Plan]()
