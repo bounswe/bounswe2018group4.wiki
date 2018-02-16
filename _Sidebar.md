@@ -20,7 +20,7 @@
 ### Meeting Notes
 * [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-1)
 * [Meeting 2 - 12.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-2)
-* [Meeting 3 (PS) - 15.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-3)
+* [Meeting 3 - 15.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-3)
 * [Meeting 4 - 18.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-4)
 
 ### Customer Meeting Notes
