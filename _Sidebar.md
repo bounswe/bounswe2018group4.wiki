@@ -14,7 +14,7 @@
 * [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements)
 
 ### Project Plan
-* [Communication Plan]()
+* [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)
 * [Issue Format]()
 
 ### Meeting Notes
