@@ -3,10 +3,15 @@
 > **Post**: The field that has a pinned map location and a story with detailed publish time, mentioned time and tag.  
 > **Tag**: The information that gives a general idea about the post. Tags are used to make relations between posts.  
 > **Story**: Every post has a story which tells us about the history related to the post.  
-> **Description**: Information that gives general explanation to the post.  
+> **Description**: Information that gives general explanation about the post.  
 > **Recomadation**: Tags will be used for recomadations to be adjusted for the user.  
-> **Pinned map**: The map that has pins in it about the posts about that users story.  
-> **User**: The person who can post, comment, like and annotate any written subject on the page.  
+> **Pinned map**: The map in which has pins about the posts and users's story.  
+> **User**: The person who can post, comment, like and annotate on any written subject on the page.  
+> **Location**: Existence of the user whereby adding his/her geographical position.
+> **Multimedia**: Any type of recorded file especially in the format of mp3 or mp4.
+> **Annotate**: To footnote to any relevant information.
+> **Comment**: Users share their ideas about relevant posts.
+> **Profile Page**: The private page of the user
 
 
 > This section added on 18th of February
