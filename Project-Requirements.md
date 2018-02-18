@@ -1,15 +1,15 @@
 ## GLOSSARY
 
-**Post**: The field that has a pinned map location and a story with detailed publish time, mentioned time and tag.
-**Tag**: The information that gives a general idea about the post. Tags are used to make relations between posts.
-**Story**: Every post has a story which tells us about the history related to the post.
-**Description**: Information that gives general explanation to the post.
-**Recomadation**: Tags will be used for recomadations to be adjusted for the user.
-**Pinned map**: The map that has pins in it about the posts about that users story.
-**User**: The person who can post, comment, like and annotate any written subject on the page.
+> **Post**: The field that has a pinned map location and a story with detailed publish time, mentioned time and tag.
+> **Tag**: The information that gives a general idea about the post. Tags are used to make relations between posts.
+> **Story**: Every post has a story which tells us about the history related to the post.
+> **Description**: Information that gives general explanation to the post.
+> **Recomadation**: Tags will be used for recomadations to be adjusted for the user.
+> **Pinned map**: The map that has pins in it about the posts about that users story.
+> **User**: The person who can post, comment, like and annotate any written subject on the page.
 
 
-> This section will be added until 18th of February, stay tuned! 
+> This section added on 18th of February
 
 ## Requirements
 ### 1. Functional Requirements
