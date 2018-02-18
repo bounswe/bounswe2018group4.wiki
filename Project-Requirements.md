@@ -2,7 +2,7 @@
 
 > **Post**: The field that has a pinned map location and a story with detailed publish time, mentioned time and tag.
 > **Tag**: The information that gives a general idea about the post. Tags are used to make relations between posts.
-> **Story**: Every post has a story which tells us about the history related to the post.
+> **Story**: Every post has a story which tells us about the history related to the post.\n
 > **Description**: Information that gives general explanation to the post.
 > **Recomadation**: Tags will be used for recomadations to be adjusted for the user.
 > **Pinned map**: The map that has pins in it about the posts about that users story.
