@@ -7,11 +7,11 @@
 > **Recomadation**: Tags will be used for recomadations to be adjusted for the user.  
 > **Pinned map**: The map in which has pins about the posts and users's story.  
 > **User**: The person who can post, comment, like and annotate on any written subject on the page.  
-> **Location**: Existence of the user whereby adding his/her geographical position.
-> **Multimedia**: Any type of recorded file especially in the format of mp3 or mp4.
-> **Annotate**: To footnote to any relevant information.
-> **Comment**: Users share their ideas about relevant posts.
-> **Profile Page**: The private page of the user
+> **Location**: Existence of the user whereby adding his/her geographical position.  
+> **Multimedia**: Any type of recorded file especially in the format of mp3 or mp4.  
+> **Annotate**: To footnote to any relevant information.  
+> **Comment**: Users share their ideas about relevant posts.  
+> **Profile Page**: The private page of the user.  
 
 
 > This section added on 18th of February
