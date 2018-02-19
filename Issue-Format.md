@@ -4,7 +4,7 @@
 * Using appropriate labels is encouraged.
 * The people that are responsible for the task should be assigned to the issue.
 * When an assignee does his/her full share of work, he/she can unassign himself/herself.
-* For tasks, when all assignees unassign themselves, the issue can be closed.
+* For tasks, when all(or sufficient number of) assignees unassign themselves, the issue can be closed.
 * For questions, when the question is answered or the problem is solved, the creator of the issue should close the issue.  
 
 ## Labels
