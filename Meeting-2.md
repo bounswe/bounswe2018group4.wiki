@@ -36,8 +36,8 @@
 * We decided to meet for one more time this week.
 
 ## TODOs
-* A pool will be created for the next meeting in this week by [Kaan](https://github.com/bounswe/bounswe2018group4/wiki/Alaattin-Kaan-Cerrah)
-* A pool will be created for the possible team names by [Dilara](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay)
+* A poll will be created for the next meeting in this week by [Kaan](https://github.com/bounswe/bounswe2018group4/wiki/Alaattin-Kaan-Cerrah)
+* A poll will be created for the possible team names by [Dilara](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay)
 * Remaining personal pages will be completed.
 * Design document will be created in the next meeting.
 * The assigned project will be reviewed in the next meeting.
