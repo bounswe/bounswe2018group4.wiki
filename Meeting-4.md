@@ -4,3 +4,5 @@
 
 ## Agenda
 * Team name selection will be finalized.
+* We will revisit the requirements to reach the first version.
+* We will discuss on creating our high-level project plan that outlines the major activities and milestones. 
