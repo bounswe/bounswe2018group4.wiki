@@ -1,5 +1,5 @@
 **Date:** 22.02.2018  
-**Time:** 17.15 - 17.45 
+**Time:** 17.15 - 17.45   
 **Location:** CMPE Student Lounge
 
 ## Agenda
