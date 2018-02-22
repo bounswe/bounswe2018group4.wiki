@@ -8,4 +8,6 @@
 * We will revisit the requirements and glossary according to requirements feedback to reach the first version.
 * We will discuss on creating our high-level project plan that outlines the major activities and milestones. 
 * We will talk on editing our wiki-page and README.md file.  
-
+* We will discuss which software to use for creating project plan. Options:
+   * Project Libre
+   * Microsoft Excel
