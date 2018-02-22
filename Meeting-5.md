@@ -1,0 +1,6 @@
+**Date:** 01.03.2018  
+**Time:** 17.15 - ...   
+**Location:** CMPE Student Lounge
+
+## Agenda
+* Stay tuned! We will have great agendas here...
