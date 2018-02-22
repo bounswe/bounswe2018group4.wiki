@@ -2,6 +2,7 @@ Welcome to the Beavers wiki!
 
 We are currently working on this repository for CMPE352(Fundamentals of Software Engineering) and CMPE451(Development in Software Engineering) courses in Bogaziçi University.
 
+## About Project
 
 ## Group Members
 
