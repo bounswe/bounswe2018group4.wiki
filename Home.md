@@ -1,7 +1,9 @@
 Welcome to the bounswe2018group4 wiki!
 
 We are currently working on this repository for CMPE352(Fundamentals of Software Engineering) and CMPE451(Development in Software Engineering) courses in Bogaziçi University.
-![](https://ibb.co/mqFvCc)
+
+![Meeting Photo](https://image.ibb.co/hU0hQn/Whats_App_Image_2018_02_12_at_12_24_47.jpg)
+
 ## Group Members
 
 1. [Abdülkadir Aslan](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan)
