@@ -7,7 +7,7 @@ We are currently working on this repository for CMPE352(Fundamentals of Software
 * [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
 
-## Lastest Meeting
+## Latest Meeting
 * [22.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-4)
 
 ## Group Members
