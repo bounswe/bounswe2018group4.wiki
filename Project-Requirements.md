@@ -4,7 +4,7 @@
 > **Tag**: The information that gives a general idea about the post. Tags are used to make relations between posts.  
 > **Story**: Every post has a story which tells us about the history related to the post.  
 > **Description**: Information that gives general explanation about the post.  
-> **Recomandation**: Tags will be used for recomadations to be adjusted for the user.  
+> **Recommendation**: Tags will be used for recommendations to be adjusted for the user.  
 > **Pinned map**: The map in which has pins about the posts and users's story.  
 > **User**: The person who can post, comment, like and annotate on any written subject on the page.  
 > **Location**: Existence of the user whereby adding his/her geographical position.  
