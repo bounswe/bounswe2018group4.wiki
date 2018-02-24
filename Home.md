@@ -4,6 +4,7 @@ We are currently working on this repository for CMPE352(Fundamentals of Software
 
 ## About Project
 * [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements)
+* [Project Plan](https://drive.google.com/file/d/1rDCtpqknUxfBy4c4aVMpgax2_P6Y9R3-/view)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
 
