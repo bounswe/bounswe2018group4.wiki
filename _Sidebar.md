@@ -12,6 +12,7 @@
 
 ### Project Document
 * [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements)
+* [Requirements(NEW VERSION IN PROGRESS)](https://github.com/bounswe/bounswe2018group4/wiki/Requirements(In-Progress))
 
 ### Project Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)
