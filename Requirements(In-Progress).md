@@ -38,6 +38,11 @@
     * **1.1.2.7.1** Registered Users shall be able to view recent posts. 
     * **1.1.2.7.1** Registered Users shall be able to view trending posts.
 * ### 1.1.3 Admin
+  * **1.1.3.1** Admins shall be able to delete content.
+    * **1.1.3.1.1.** Admins shall be able to delete memory items.
+    * **1.1.3.1.2.** Admins should be able to delete comments.
+    * **1.1.3.1.3.** Admins should be able to delete annotations.
+  * **1.1.3.2** Admins shall be able to ban users.
 
 
 
