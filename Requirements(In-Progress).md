@@ -70,7 +70,7 @@
     * **1.1.3.1.1.** Admins shall be able to delete memories.
     * **1.1.3.1.2.** Admins should be able to delete comments.
     * **1.1.3.1.3.** Admins should be able to delete annotations.
-  * **1.1.3.2** Admins shall be able to ban users.
+  * **1.1.3.2** Admins shall be able to ban or delete accounts.
 
 > ## 1.2. The System Requirements
 * ### 1.2.1. API
