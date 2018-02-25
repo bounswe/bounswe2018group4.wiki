@@ -63,6 +63,25 @@
     * **1.1.3.1.3.** Admins should be able to delete annotations.
   * **1.1.3.2** Admins shall be able to ban users.
 
+> ## 1.2. The System Requirements
+* ### 1.2.1. API
+  * **1.2.1.1.** System shall use Google Maps API to view the pinned map.
+* ### 1.2.2. Database
+  * **1.2.2.1.** System shall have a Database to keep all the data about posts.
+* ### 1.2.3. Recommendations
+  * **1.2.3.1.** System shall be able to give recommendations about related content to the user.
+    * **1.2.3.1.1.** These recommendations should be based on the tags. 
+    * **1.2.3.1.2.** These recomandations should be based on the previous searches of the user.
+* ### 1.2.4. Types of Users
+  * **1.2.4.1.** System shall have different types of users
+    * **1.2.4.1.1.** System shall have Admin to moderate the posts.
+    * **1.2.4.1.2.** System shall have Users to generate new posts.
+    * **1.2.4.1.3.** System shall have Guest to view existing content to visitor.
+* ### 1.2.5. Posts and Annotation
+  * **1.2.5.1.** System shall allow users to annotate images or texts which will be used for further enhancements to the system.
+  * **1.2.5.2.** System should decide on the sorting order of comments based on the likes.
+  * **1.2.5.3.** System shall require information about the posts.
+
 
 
 
