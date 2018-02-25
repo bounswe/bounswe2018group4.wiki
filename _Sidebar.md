@@ -18,7 +18,7 @@
 ### Project Plan
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)
-* [Project Plan](https://github.com/bounswe/bounswe2018group4/wiki/Project-Plan)
+* [Project Plan](https://drive.google.com/file/d/1rDCtpqknUxfBy4c4aVMpgax2_P6Y9R3-/view)
 
 ### Meeting Notes
 * [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-1)
