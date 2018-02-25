@@ -38,4 +38,4 @@
 * Requirements will be reworked by [Yunus](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Emre-Demirci), [Ege](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1), and [Yusuf](https://github.com/bounswe/bounswe2018group4/wiki/Yusuf-Ba%C5%9Fp%C4%B1nar). Its review will be done by [Emre](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87).
 * The glossary of requirements will be reviewed and completed by [Berke](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
 * The project plan will be designed by [Dilara](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay) and [Büşra](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit).
-* Our README.md and wiki-page will be redesigned again by [Kaan](https://github.com/bounswe/bounswe2018group4/wiki/Alaattin-Kaan-Cerrah) and [https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer](Berke).
+* Our README.md and wiki-page will be redesigned again by [Kaan](https://github.com/bounswe/bounswe2018group4/wiki/Alaattin-Kaan-Cerrah) and [Berke](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer).
