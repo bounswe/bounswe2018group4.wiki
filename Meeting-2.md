@@ -30,7 +30,7 @@
 * We decided to add the following tags: Development, Communication, Research, Review
 * We agreed on to add agendas collectively in a meeting note file beforehand of each meeting.
 * We went over our favorite repos and we will find more of them.
-* We selected our meeting manager: Berke Esmer.
+* We selected our meeting manager: [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
 * We decided to use existing Github discussion channel for the communication. We will also use our Whatsapp group for small chat.
 * Deadlines for the assigned issues for every week will be Sunday 23.55 strict.
 * We decided to meet for one more time this week.
