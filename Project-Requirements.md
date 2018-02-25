@@ -52,10 +52,6 @@
      1.2. The System Requirements
           1.2.1. System shall use Google Maps API to view the pinned map.
           1.2.2. System shall have Database to keep all the data about posts.
-          1.2.3. 
-
-### 2.Non-Functional Requirements
-     2.1. System Requirements  
           2.1.1. The data of application shall be stored in JSON format
           2.1.2. The annotations shall be designed according to w3c format 
           2.1.3. A database structure shall be formed and used in the application
@@ -65,4 +61,8 @@
           2.1.5. The application shall have compatibility with various systems
           2.1.6. The application shall be secure against various attacks
                2.1.6.1. Passwords of all users will be stored encrypted
+
+### 2.Non-Functional Requirements
+       
+          
 
