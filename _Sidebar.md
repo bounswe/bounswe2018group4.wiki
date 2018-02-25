@@ -15,8 +15,8 @@
 * [Requirements(NEW VERSION IN PROGRESS)](https://github.com/bounswe/bounswe2018group4/wiki/Requirements(In-Progress))
 
 ### Project Plan
-* [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
+* [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)
 * [Project Plan](https://github.com/bounswe/bounswe2018group4/wiki/Project-Plan)
 
 ### Meeting Notes
