@@ -14,7 +14,6 @@
 > **Profile Page**: The private page of the user.  
 
 
-> This section added on 18th of February
 
 ## Requirements
 ### 1. Functional Requirements
@@ -22,7 +21,7 @@
           1.1.1. The user shall be able to add a new post  
                1.1.1.1. The user shall be able to add a description to the post
                1.1.1.2. The user shall be able to add a story to the post
-               1.1.1.3. The user shall be able to add a publish time to the post
+               1.1.1.3. The user shall be able to see a publish time about the post
                1.1.1.4. The user shall be able to add a mentioned time to the post
                1.1.1.5. The user shall be able to add a location to the post
                1.1.1.6. The user shall be able to add a multimedia to the post
@@ -50,6 +49,10 @@
                1.1.8.2. The user can add multimedia to an annotation
                     1.1.8.2.1. All multimedia items shall be supported
                     1.1.8.2.2. Multimedia contents shall be viewed within the page
+     1.2. The System Requirements
+          1.2.1. System shall use Google Maps API to view the pinned map.
+          1.2.2. System shall have Database to keep all the data about posts.
+          1.2.3. 
 
 ### 2.Non-Functional Requirements
      2.1. System Requirements  
