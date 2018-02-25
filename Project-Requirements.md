@@ -12,7 +12,9 @@
 > **Annotate**: To footnote to any relevant information.  
 > **Comment**: Users share their ideas about relevant posts.  
 > **Profile Page**: The private page of the user.  
-
+> **Google Maps API**: Data gives you accurate real-time information for mapping, navigation and places. about relevant posts.  
+> **Database**: A database is an organized collection of data.
+> **Guest**: A visitor to view the site.
 
 
 ## Requirements
@@ -49,10 +51,23 @@
                1.1.8.2. The user can add multimedia to an annotation
                     1.1.8.2.1. All multimedia items shall be supported
                     1.1.8.2.2. Multimedia contents shall be viewed within the page
+
      1.2. The System Requirements
           1.2.1. System shall use Google Maps API to view the pinned map.
           1.2.2. System shall have Database to keep all the data about posts.
-          2.1.1. The data of application shall be stored in JSON format
+          1.2.3. System shall be able to give recommendations about related content to the user.
+              1.2.3.1. These recommendations should be based on the tags. 
+              1.2.3.2. These recomandations should be based on the previous searches of the user.
+          1.2.4. System shall have different types of users
+              1.2.4.1. System shall have Admin to moderate the posts.
+              1.2.4.2. System shall have Users to generate new posts.
+              1.2.4.3. System shall have Guest to view existing content to visitor.
+          1.2.5. System shall allow users to annotate images or texts which will be used for further enhancements to the system.
+          1.2.6. System should decide on the sorting order of comments based on the likes.
+          1.2.7. System shall require information about the posts.
+
+### 2.Non-Functional Requirements
+        2.1.1. The data of application shall be stored in JSON format
           2.1.2. The annotations shall be designed according to w3c format 
           2.1.3. A database structure shall be formed and used in the application
                2.1.3.1 The database shall be updated every week
@@ -61,8 +76,5 @@
           2.1.5. The application shall have compatibility with various systems
           2.1.6. The application shall be secure against various attacks
                2.1.6.1. Passwords of all users will be stored encrypted
-
-### 2.Non-Functional Requirements
-       
           
 
