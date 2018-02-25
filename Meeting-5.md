@@ -3,4 +3,5 @@
 **Location:** CMPE Student Lounge
 
 ## Agenda
+* Our team logo decision will be finalized.
 * Stay tuned! We will have great agendas here...
