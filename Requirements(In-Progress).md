@@ -99,9 +99,9 @@
   * **2.2.1.** The application shall be secure against various attacks
      * **2.2.1.1.** Passwords of all users will be stored encrypted
 * ## 2.3 Compatibility
- * **2.3.1.** The system shall be compatible with Android 4.4(Kitkat) or upper versions(94.3% of android device).
- * **2.3.2.** The system shall be compatible with Google Chrome, Firefox, Safari.
- * **2.3.3.** The system shall arrange the content size as compatible for different platforms.
+  * **2.3.1.** The system shall be compatible with Android 4.4(Kitkat) or upper versions(94.3% of android device).
+  * **2.3.2.** The system shall be compatible with Google Chrome, Firefox, Safari.
+  * **2.3.3.** The system shall arrange the content size as compatible for different platforms.
 * ## 2.4 Reliability
   * **2.4.1.** The system runtime should be greater than %98 of the time.
   * **2.4.2.** A database structure shall be formed and used in the application
