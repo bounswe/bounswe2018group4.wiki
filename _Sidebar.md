@@ -6,11 +6,12 @@
 * [Büşra Hilal Cirit](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit)
 * [Yunus Emre Demirci](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Emre-Demirci)
 * [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
-* Egemen Kaplan
 * [Emre Koç](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)
 * [Yunus Ege Saygılı](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1)
+* Egemen Kaplan()
 
 ### Project Document
+* [Project Description](https://goo.gl/LsNTuQ)
 * [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements)
 * [Requirements(NEW VERSION IN PROGRESS)](https://github.com/bounswe/bounswe2018group4/wiki/Requirements(In-Progress))
 
