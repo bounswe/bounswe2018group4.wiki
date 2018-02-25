@@ -1,6 +1,6 @@
 # Glossary
 > **Post**: The field that has a pinned map location and a story with detailed publish time, mentioned time and tag.  
-> **User**: A person who can only browse the site.  
+> **Guest User**: A person who can only browse the site.  
 > **Registered User**: A person who can post, comment, like and annotate on any written subject on the page.  
 > **Admin**: A person who manages the site and has all the privileges.  
 > **Profile Page**: The private page of the user.  
