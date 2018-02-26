@@ -12,7 +12,6 @@
 
 ### Project Document
 * [Project Description](https://goo.gl/LsNTuQ)
-* [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements)
 * [Requirements(NEW VERSION IN PROGRESS)](https://github.com/bounswe/bounswe2018group4/wiki/Requirements(In-Progress))
 
 ### Project Plan
