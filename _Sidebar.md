@@ -12,7 +12,7 @@
 
 ### Project Document
 * [Project Description](https://goo.gl/LsNTuQ)
-* [Requirements(NEW VERSION IN PROGRESS)](https://github.com/bounswe/bounswe2018group4/wiki/Requirements(In-Progress))
+* [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Requirements)
 
 ### Project Plan
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
