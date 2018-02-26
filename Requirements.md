@@ -30,9 +30,9 @@
 > ## 1.1. User Requirements 
 * ### 1.1.1. Guest User
   * **1.1.1.1.** Guest Users shall be able to see and browse accounts.
-  * **1.1.1.2.** Guest Users shall be able to search for memory items.
-  * **1.1.1.3.** Guest Users shall be able to see memory items.
-    * **1.1.1.3.1.** Guest Users should be able to see annotations, comments and number of likes on a memory item.
+  * **1.1.1.2.** Guest Users shall be able to search for memories.
+  * **1.1.1.3.** Guest Users shall be able to see memoriess.
+    * **1.1.1.3.1.** Guest Users should be able to see annotations, comments and number of likes on a memory.
   * **1.1.1.4. Registration**
     * **1.1.1.4.1.** Guest Users shall be able to register to the site.
     * **1.1.1.4.1.** Users shall register with a unique handle.
