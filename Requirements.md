@@ -8,7 +8,7 @@
 > **Header Picture**: A second picture which is covered back on the profile picture as in Facebook.  
 > **Profile Description**: A text which tells about the user and edited by the user.  
 > **Memory**: A post that consists of memory items.  
-> **Memory Item**: A text or multimedia related to a person's history.  
+> **Memory Item**: A text or multimedia related to a person's history or recollection.  
 > **Post**: The field that has a pinned map location and a story with detailed publish time, mentioned time and tag.  
 > **Tag**: The information that gives a general idea about the post. Tags are used to make relations between posts.  
 > **Story**: Every post has a story which tells us about the history related to the post.  
