@@ -12,7 +12,8 @@
 > **Post**: The field that has a pinned map location and a story with detailed publish time, mentioned time and tag.  
 > **Tag**: The information that gives a general idea about the post. Tags are used to make relations between posts.  
 > **Story**: Every post has a story which tells us about the history related to the post.  
-> **Description**: Information that gives general explanation about the post.  
+> **Description**: Information that gives general explanation about the post.
+> **Mentioned Time**: The time when the memory event took place or the time the memory is about.
 > **Recommendation**: Tags will be used for recommendations to be adjusted for the user.  
 > **Pinned map**: The map in which has pins about the posts and users's story.  
 > **Location**: Existence of the user whereby adding his/her geographical position.  
@@ -31,7 +32,7 @@
 * ### 1.1.1. Guest User
   * **1.1.1.1.** Guest Users shall be able to see and browse accounts.
   * **1.1.1.2.** Guest Users shall be able to search for memories.
-  * **1.1.1.3.** Guest Users shall be able to see memoriess.
+  * **1.1.1.3.** Guest Users shall be able to see memories.
     * **1.1.1.3.1.** Guest Users should be able to see annotations, comments and number of likes on a memory.
   * **1.1.1.4. Registration**
     * **1.1.1.4.1.** Guest Users shall be able to register an account.
@@ -45,6 +46,9 @@
     * **1.1.2.2.4.** Registered Users should be able to set the colour scheme of their profile pages.
   * **1.1.2.3.** Registered Users shall be able to see and browse accounts.
   * **1.1.2.4.** Registered Users shall be able to search for memory items.
+    * **1.1.2.4.1.** Registered Users shall be able to search by text.
+    * **1.1.2.4.2.** Registered Users should be able to search by location.
+    * **1.1.2.4.3.** Registered Users should be able to search by mentioned time.
   * **1.1.2.5. Memory Items and Memories**
     * **1.1.2.5.1.** Registered Users shall be able see memories.
     * **1.1.2.5.2.** Registered Users shall be able to post memories.
