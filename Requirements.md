@@ -34,7 +34,7 @@
   * **1.1.1.3.** Guest Users shall be able to see memoriess.
     * **1.1.1.3.1.** Guest Users should be able to see annotations, comments and number of likes on a memory.
   * **1.1.1.4. Registration**
-    * **1.1.1.4.1.** Guest Users shall be able to register to the site.
+    * **1.1.1.4.1.** Guest Users shall be able to register an account.
     * **1.1.1.4.1.** Users shall register with a unique handle.
 * ### 1.1.2 Registered User
   * **1.1.2.1.** Registered Users shall be able to login to their accounts.
