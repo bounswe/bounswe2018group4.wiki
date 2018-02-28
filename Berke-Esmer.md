@@ -1,6 +1,6 @@
 Hi !
 
-I am a second-year student here in Bogazici University.
+I am a second-year student here in Bogazici University.  
 You can visit my website from [here](berkethetechnerd.com)
 
 You can contact me via: 
