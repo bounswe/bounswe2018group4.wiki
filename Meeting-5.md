@@ -4,6 +4,7 @@
 
 ## Agenda
 * Our team logo decision will be finalized.
+* We are going to decide for the location of logo in our page.
 * We will decide on 3 user stories.
 * We will discuss and create 3 mock-ups for these user scenarios.
 * Stay tuned! We will have great agendas here...
