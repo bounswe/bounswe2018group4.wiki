@@ -12,8 +12,8 @@
 > **Post**: The field that has a pinned map location and a story with detailed publish time, mentioned time and tag.  
 > **Tag**: The information that gives a general idea about the post. Tags are used to make relations between posts.  
 > **Story**: Every post has a story which tells us about the history related to the post.  
-> **Description**: Information that gives general explanation about the post.
-> **Mentioned Time**: The time when the memory event took place or the time the memory is about.
+> **Description**: Information that gives general explanation about the post.  
+> **Mentioned Time**: The time when the memory event took place or the time the memory is about.  
 > **Recommendation**: Tags will be used for recommendations to be adjusted for the user.  
 > **Pinned map**: The map in which has pins about the posts and users's story.  
 > **Location**: Existence of the user whereby adding his/her geographical position.  
@@ -25,6 +25,8 @@
 > **System**: Operative background of the application which is hidden from the users.  
 > **Google Maps API**: Data gives you accurate real-time information for mapping, navigation and places. about relevant posts.  
 > **Database**: A database is an organized collection of data.  
+> **Response Time**: System's answer time to a request.
+> **System Runtime**: The amount of time which a system is up online.
 
 
 # 1. Functional Requirements
@@ -96,7 +98,7 @@
   * **1.2.5.3.** System shall require information about the posts.
 
 # 2.Non-Functional Requirements
-* ## 2.1. Performence
+* ## 2.1. Performance
   * **2.1.1.** The system shall work with number of registered user without crashing.
   * **2.1.2.** Response time for a request should be less than 2 seconds.
 * ## 2.2 Security
