@@ -8,4 +8,5 @@
 * We will decide on 3 user stories.
 * We will discuss and create 3 mock-ups for these user scenarios.
 * Should we create a resources folder under our repository and put everything into that folder?
+* Should we bring the meeting time forward?
 * Stay tuned! We will have great agendas here...
