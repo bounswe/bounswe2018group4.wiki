@@ -35,4 +35,4 @@
 * Someone will create a resources folder under our repository and put everything into that folder.
 * Emre will create a poll for new meeting time.
 * Berke will review mock-ups.
-* Someone will edit and upload user scenarios to wiki.
+* Büşra will edit and upload user scenarios to wiki.
