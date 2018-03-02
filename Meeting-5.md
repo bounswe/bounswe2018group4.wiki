@@ -16,11 +16,11 @@
 * Stay tuned! We will have great agendas here...
 
 ## Participants
-* Yunus Ege Saygılı
-* Dilara Gökay
-* Kadir Aslan
-* Emre Koç
-* Yunus Emre Demirci
+1. Yunus Ege Saygılı
+2. Dilara Gökay
+3. Kadir Aslan
+4. Emre Koç
+5. Yunus Emre Demirci
 
 ## Discussions
 * Team logo is decided.
