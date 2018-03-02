@@ -1,5 +1,5 @@
 **Date:** 02.03.2018  
-**Time:** 17.00 - ...   
+**Time:** 17.00 - 18.10   
 **Location:** CMPE Student Lounge
 
 ## Agenda
@@ -18,12 +18,20 @@
 ## Participants
 * Yunus Ege Saygılı
 * Dilara Gökay
-* Kadir Arslan
+* Kadir Aslan
 * Emre Koç
 * Yunus Emre Demirci
 
 ## Discussions
 * Team logo is decided.
+* We created the user scenarios.
+* We decided to use [proto.io](https://proto.io/) for creating mock-ups.
+* We decided to create a resources folder under our repository and put everything into that folder.
+* We decided to create a poll for new meeting time.
 
 ## TODO's
 * Ege will place the team logo in README.md
+* Mock-ups will be made by Kadir, Dilara, Yunus Emre.
+* Someone will create a resources folder under our repository and put everything into that folder.
+* Emre will create a poll for new meeting time.
+* Someone will review mock-ups.
