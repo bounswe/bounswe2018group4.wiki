@@ -30,9 +30,9 @@
 * We decided to create a poll for new meeting time.
 
 ## TODO's
-* Ege will place the team logo in README.md
-* Mock-ups will be made by Kadir, Dilara, Yunus Emre. They will meet on Sunday at 4 pm.
+* [Ege](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1) will place the team logo in README.md
+* Mock-ups will be made by [Kadir](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan), [Dilara](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay), [Yunus Emre](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Emre-Demirci). They will meet on Sunday at 4 pm.
 * Someone will create a resources folder under our repository and put everything into that folder.
-* Emre will create a poll for new meeting time.
-* Berke will review mock-ups.
-* Büşra will edit and upload user scenarios to wiki.
+* [Emre](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87) will create a poll for new meeting time.
+* [Berke](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer) will review mock-ups.
+* [Büşra](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit) will edit and upload user scenarios to wiki.
