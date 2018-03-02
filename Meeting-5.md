@@ -1,5 +1,5 @@
 **Date:** 02.03.2018  
-**Time:** 17.15 - ...   
+**Time:** 17.00 - ...   
 **Location:** CMPE Student Lounge
 
 ## Agenda
@@ -14,3 +14,16 @@
 * Should we create a resources folder under our repository and put everything into that folder?
 * Should we bring the meeting time forward?
 * Stay tuned! We will have great agendas here...
+
+## Participants
+* Yunus Ege Saygılı
+* Dilara Gökay
+* Kadir Arslan
+* Emre Koç
+* Yunus Emre Demirci
+
+## Discussions
+* Team logo is decided.
+
+## TODO's
+* Ege will place the team logo in README.md
