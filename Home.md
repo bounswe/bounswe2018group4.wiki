@@ -6,7 +6,7 @@ We are currently working on this repository for courses:
 
 ## About Project
 * [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements)
-* [Project Plan CmpE352](https://drive.google.com/file/d/1rDCtpqknUxfBy4c4aVMpgax2_P6Y9R3-/view)
+* [Project Plan CmpE352](https://drive.google.com/file/d/1nMlU0WSdr6b7T8r_K3YH7C2IG-b1zvD6/view?usp=sharing)
 * [Project Plan CmpE451](https://drive.google.com/file/d/10DPIpDfJA-jGy0uRp8lTaKfDlUuaoHJK/view?usp=sharing)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
