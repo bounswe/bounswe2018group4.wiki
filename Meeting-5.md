@@ -31,7 +31,7 @@
 
 ## TODO's
 * Ege will place the team logo in README.md
-* Mock-ups will be made by Kadir, Dilara, Yunus Emre.
+* Mock-ups will be made by Kadir, Dilara, Yunus Emre. They will meet on Sunday at 4 pm.
 * Someone will create a resources folder under our repository and put everything into that folder.
 * Emre will create a poll for new meeting time.
 * Someone will review mock-ups.
