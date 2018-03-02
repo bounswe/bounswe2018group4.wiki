@@ -34,5 +34,5 @@
 * Mock-ups will be made by Kadir, Dilara, Yunus Emre. They will meet on Sunday at 4 pm.
 * Someone will create a resources folder under our repository and put everything into that folder.
 * Emre will create a poll for new meeting time.
-* Someone will review mock-ups.
+* Berke will review mock-ups.
 * Someone will edit and upload user scenarios to wiki.
