@@ -12,7 +12,7 @@
 
 ### Project Document
 * [Project Description](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Description.pdf)
-* [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Requirements)
+* [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements)
 * [User Scenarios](https://github.com/bounswe/bounswe2018group4/wiki/User-Scenarios)
 * [Mockups](https://github.com/bounswe/bounswe2018group4/wiki/Mockups)
 
