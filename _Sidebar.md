@@ -13,6 +13,7 @@
 ### Project Document
 * [Project Description](https://goo.gl/LsNTuQ)
 * [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Requirements)
+* [User Scenarios](https://github.com/bounswe/bounswe2018group4/wiki/User-Scenarios)
 
 ### Project Plan
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
