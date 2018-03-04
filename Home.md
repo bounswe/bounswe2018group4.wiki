@@ -10,6 +10,7 @@ We are currently working on this repository for courses:
 * [Project Plan CmpE451](https://drive.google.com/file/d/10DPIpDfJA-jGy0uRp8lTaKfDlUuaoHJK/view?usp=sharing)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
+* [User Scenarios](https://github.com/bounswe/bounswe2018group4/wiki/User-Scenarios)
 
 ## Latest Meeting
 * [Meeting 5 - 02.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-5)
