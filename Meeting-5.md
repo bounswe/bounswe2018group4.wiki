@@ -13,7 +13,6 @@
    * [NinjaMock](https://ninjamock.com/)
 * Should we create a resources folder under our repository and put everything into that folder?
 * Should we bring the meeting time forward?
-* Stay tuned! We will have great agendas here...
 
 ## Participants
 1. Yunus Ege Saygılı
@@ -31,8 +30,9 @@
 
 ## TODO's
 * [Ege](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1) will place the team logo in README.md
-* Mock-ups will be made by [Kadir](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan), [Dilara](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay), [Yunus Emre](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Emre-Demirci). They will meet on Sunday at 4 pm.
+* Mock-ups will be made by 2 teams. They will meet on Sunday at 2 pm.
+   * **Web Scenarios: **[Kadir](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan) and [Dilara](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay)
+   * **Mobile Scenario: **[Yunus Emre](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Emre-Demirci)
 * [Kaan](https://github.com/bounswe/bounswe2018group4/wiki/Alaattin-Kaan-Cerrah) will create a resources folder under our repository and put everything into that folder.
 * [Emre](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87) will create a poll for new meeting time.
-* [Berke](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer) will review mock-ups.
 * [Büşra](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit) will edit and upload user scenarios to wiki.
