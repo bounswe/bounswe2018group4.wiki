@@ -5,12 +5,12 @@ We are currently working on this repository for courses:
 * CMPE451 (Development in Software Engineering) 
 
 ## About Project
-* [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements)
-* [Project Plan CmpE352](https://drive.google.com/file/d/1nMlU0WSdr6b7T8r_K3YH7C2IG-b1zvD6/view?usp=sharing)
-* [Project Plan CmpE451](https://drive.google.com/file/d/10DPIpDfJA-jGy0uRp8lTaKfDlUuaoHJK/view?usp=sharing)
-* [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)
-* [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
-* [User Scenarios](https://github.com/bounswe/bounswe2018group4/wiki/User-Scenarios)
+* [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements)  
+* [Project Plan CmpE352](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Plan%20-%20Cmpe%20352.pdf)  
+* [Project Plan CmpE451](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Plan%20-%20Cmpe%20451.pdf)  
+* [User Scenarios](https://github.com/bounswe/bounswe2018group4/wiki/User-Scenarios)  
+* [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)  
+* [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)  
 
 ## Latest Meeting
 * [Meeting 5 - 02.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-5)
