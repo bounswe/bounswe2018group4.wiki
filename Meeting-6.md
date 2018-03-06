@@ -4,7 +4,7 @@
 
 ## Agenda
 * We are going under a heavy restoration phase. Hold tight! 
-* We are going to talk about our feedback from our customer "Suzan Üsküdarlı".
+* We are going to talk about our feedback from our customer "[Suzan Üsküdarlı](https://www.cmpe.boun.edu.tr/~uskudarli/)".
 * We are going to review the check-list given for HW5 in Piazza. This includes,
   * A discussion on the last version of Wiki.
   * A discussion on our project requirements.
