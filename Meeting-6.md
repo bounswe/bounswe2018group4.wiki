@@ -9,9 +9,9 @@
   * A discussion on the last version of Wiki.
   * A discussion on our project requirements.
     * A review for the explanation level of items in the requirements. There should not be any ambiguity.
-    * A consistency & completeness check between the requirements and mock ups.
   * A review on user scenarios and their acceptance criteria to be fully synchronized with the requirements.
   * A review on mock ups according to customer feedback we had in the lecture on Monday.
+    * A consistency & completeness check between the requirements and mock ups.
 * The project plan also will be reviewed with the others. It also should be in synchronization.
 * It's hard to reach to wiki from the main page thus another commit for the README.md is necessary.
 * Making assigned task's deadlines to last day (Sunday evening) is not working out. We are going to change it!
