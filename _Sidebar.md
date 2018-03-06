@@ -8,7 +8,7 @@
 * [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
 * [Emre Koç](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)
 * [Yunus Ege Saygılı](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1)
-* [Egemen Kaplan]()
+* Egemen Kaplan
 
 ### Project Document
 * [Project Description](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Description.pdf)
