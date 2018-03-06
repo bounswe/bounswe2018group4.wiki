@@ -47,9 +47,9 @@
 
 ## TODO's
 * Our wiki & README.md will be reviewed by [Ege](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1).
-* [Büşra](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit) is going to handle the pools for our project name. She will close and announce the results of,
-   *The first pool on Thursday night,
-   *The second pool on Friday night.
+* [Büşra](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit) is going to handle the pools for our project name. She will close and announce the results of,  
+    * The first pool on Thursday night,
+    * The second pool on Friday night.
 * User scenarios will be reviewed by [Kaan](https://github.com/bounswe/bounswe2018group4/wiki/Alaattin-Kaan-Cerrah). He is going to add some more details about personnas.
 * Our requirements will be reviewed. [Yunus Emre](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Emre-Demirci), [Berke](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer) and [Yusuf](https://github.com/bounswe/bounswe2018group4/wiki/Yusuf-Baspinar) will work on this together.
 * The glossary section of the requirements will be reviewed by [Emre](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KOÇ) after it is done.
