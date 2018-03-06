@@ -41,7 +41,7 @@
    * A quick link to our wiki page in README.md
 * Everyone will contribute to the issues and open them regarding the tasks.
 * This week, we are completing a milestone. A page will be opened describing what we have accomplished!
-* A pool will be opened the ideas for the project name. Afterwards, another one will be used to determine the best choice among inputs..
+* A pool will be opened to collect the ideas for the project name. Afterwards, another one will be used to determine the best choice among inputs..
 * All team will be in communication when doing their tasks in order to avoid conflicts or inconsistency. 
 
 
