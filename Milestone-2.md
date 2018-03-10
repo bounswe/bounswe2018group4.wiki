@@ -1,0 +1,16 @@
+
+## Objectives
+The aim of this milestone is to complete the second stage of our application development. It starts with the sixth week which we start to shape diagrams. It ends with the review of all diagrams done before we go into user testing.
+
+## Deliverables
+* Activity Diagram
+* Class Diagrams
+* Use Case Diagrams
+* Action Diagrams
+* Test Cases
+* Updated Project Plan
+
+***
+
+_The goal is to publish all deliverables by the time of April 23rd, 2018 !!_
+
