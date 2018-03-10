@@ -7,7 +7,7 @@ Personas:
    * 15 years old. Perfect high school student. Probable freshman student of Boğaziçi University.
 ![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/ayşe.jpeg)
 3. Hayrettin Çetin (Web)
-   * 66 years old. Retired recently. Trying to kill the time that he was at work while he was working.
+   * 66 years old. Retired recently. Trying to find new activities to do in his free time
 ![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/hayrettin.jpg)
 
 User Stories:
