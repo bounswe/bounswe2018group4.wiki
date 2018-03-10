@@ -101,7 +101,7 @@
 * ## 2.1. Performance
   * **2.1.1.** The system shall work with the number of registered users without exceeding response time.
   * **2.1.2.** Response time for a request should be less than 2 seconds.
-    * **2.1.2.1.** Search requests should not last longer than a second. 
+    * **2.1.2.1** The system also shall support search requests and handle them less than 2 seconds.
 * ## 2.2. Security
   * **2.2.1.** The application shall be secure against various attacks
      * **2.2.1.1.** Passwords of all users shall be stored encrypted
