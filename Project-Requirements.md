@@ -27,7 +27,7 @@
 > **Database**: A database is an organized collection of data.  
 > **Response Time**: System's answer time to a request.  
 > **System Runtime**: The amount of time which a system is up online.
-> **Broswer**: The tool that enables the user to log on and surf the internet.
+> **Browser**: The tool that enables the user to log on and surf the internet.
 
 
 # 1. Functional Requirements
