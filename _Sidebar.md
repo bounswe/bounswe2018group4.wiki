@@ -19,7 +19,7 @@
 ### Project Plan
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)
-* [Project Plan - CMPE352](https://drive.google.com/file/d/1nMlU0WSdr6b7T8r_K3YH7C2IG-b1zvD6/view?usp=sharing)
+* [Project Plan - CMPE352](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_352.pdf)
 * [Project Plan - CMPE451](https://drive.google.com/file/d/10DPIpDfJA-jGy0uRp8lTaKfDlUuaoHJK/view)
 
 ### Meeting Notes
