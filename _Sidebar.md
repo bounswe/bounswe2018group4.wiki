@@ -24,6 +24,7 @@
 
 ### Milestones
 * [Milestone 1 - 12.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-1)
+* [Milestone 2 - 23.04.2018](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-2)
 
 ### Meeting Notes
 * [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-1)
