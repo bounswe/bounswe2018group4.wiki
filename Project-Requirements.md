@@ -99,22 +99,36 @@
 
 # 2.Non-Functional Requirements
 * ## 2.1. Performance
-  * **2.1.1.** The system shall work with number of registered user without crashing.
+  * **2.1.1.** The system shall work with the number of registered users without exceeding response time.
   * **2.1.2.** Response time for a request should be less than 2 seconds.
-* ## 2.2 Security
+    * **2.1.2.1. ** Search requests should not last longer than a second. 
+* ## 2.2. Security
   * **2.2.1.** The application shall be secure against various attacks
-     * **2.2.1.1.** Passwords of all users will be stored encrypted
-* ## 2.3 Compatibility
-  * **2.3.1.** The system shall be compatible with Android 4.4(Kitkat) or upper versions(94.3% of android device).
-  * **2.3.2.** The system shall be compatible with Google Chrome, Firefox, Safari.
+     * **2.2.1.1.** Passwords of all users shall be stored encrypted
+       * **2.2.1.1.1.** Passwords shall be at least 7 characters long.
+       * **2.2.1.1.2.** Passwords shall contain both number and letter together.
+* ## 2.3. Compatibility
+  * **2.3.1.** The application shall be compatible with Android 4.4 _(Kitkat)_ or upper versions (94.3% of Android devices).
+  * **2.3.2.** The system shall be compatible with different browsers.
+    * **2.3.2.1.** It shall be compatible with Google Chrome v60.0.3112 or higher.
+    * **2.3.2.2.** It shall be compatible with Mozilla Firefox v56.0 or higher.
+    * **2.3.2.3.** It shall be compatible with Safari v11.0 or higher.
   * **2.3.3.** The system shall arrange the content size as compatible for different platforms.
-* ## 2.4 Reliability
+* ## 2.4. Reliability
   * **2.4.1.** The system runtime should be greater than %98 of the time.
-  * **2.4.2.** A database structure shall be formed and used in the application
-  * **2.4.3.** The system shall back up its database every week.
-* ## 2.5 Annotations
-  * **2.5.1.** The annotations shall be designed according to W3C format 
-  * **2.5.2.** The annotations shall be stored in JSON format
+  * **2.4.2.** A database structure shall be formed and used in the application.
+    * **2.4.2.1.** The system shall back up its database every week.
+    * **2.4.2.2.** The system shall back up its database securely.
+* ## 2.5. Annotations
+  * **2.5.1.** The annotations shall be designed according to W3C format.
+  * **2.5.2.** The annotations shall be stored in JSON format.
+* ## 2.6. Accessibility
+  * **2.6.1.** The system shall support multi languages.
+    * **2.6.1.1.** The system shall support "Turkish" language.
+    * **2.6.1.2.** The system shall support "English" language.
+* ## 2.7. Hosting
+  * **2.7.1.** The system shall have a hosting greater than 25TB to handle and store data of uploaded contents.
+
 
 
 
