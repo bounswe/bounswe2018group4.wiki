@@ -1,4 +1,4 @@
-**Date:** 02.03.2018  
+**Date:** 12.03.2018  
 **Time:** 19.00 - ...  
 **Location:** CMPE Student Lounge
 
