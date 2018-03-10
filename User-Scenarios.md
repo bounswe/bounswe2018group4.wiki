@@ -1,9 +1,11 @@
 Personas:
 
 1. Pelinsu Kare (Mobile)
+   * 21 years old. Sophomore student at Galatasaray University. Typical social media addict that uses them only on mobile        platform.
 2. Ayşe Coşkun (Web)
+   * 15 years old. Perfect high school student. Probable freshman student of Boğaziçi University.
 3. Hayrettin Çetin (Web)
-
+   * 66 years old. Retired recently. Trying to kill the time that he was at work while he was working.
 User Stories:
 
 * Pelinsu wants people to know more about her high school memories. She hears about a project called Living History and visits the web page of it. She registers to the platform. She creates a new memory. She writes her story and uploads her picture. She shares her memory. 
