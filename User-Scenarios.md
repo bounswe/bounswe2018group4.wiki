@@ -1,11 +1,14 @@
-![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/ayşe.jpeg)Personas:
+Personas:
 
 1. Pelinsu Kare (Mobile)
    * 21 years old. Sophomore student at Galatasaray University. Typical social media addict that uses them only on mobile        platform.
+https://github.com/bounswe/bounswe2018group4/blob/master/resources/pelinsu.jpeg
 2. Ayşe Coşkun (Web)
    * 15 years old. Perfect high school student. Probable freshman student of Boğaziçi University.
+![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/ayşe.jpeg)
 3. Hayrettin Çetin (Web)
    * 66 years old. Retired recently. Trying to kill the time that he was at work while he was working.
+https://github.com/bounswe/bounswe2018group4/blob/master/resources/hayrettin.jpg
 
 User Stories:
 
