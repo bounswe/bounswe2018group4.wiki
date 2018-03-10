@@ -21,7 +21,7 @@
 * Thinking about the possible team names and selecting one.
 * Deciding about how to form the agenda.
 * Selecting a meeting manager who will govern the meetings.
-* Deciding on communication tools that will be used throughout the project.
+* Deciding on [communication](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan) tools that will be used throughout the project.
 * Deciding about the deadlines. Should we make them more strict or flexible?
 * Discussion for a design document for synchronous work.
 * Discussion on the new homework and given [project](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Description.pdf).
@@ -31,7 +31,7 @@
 * We agreed on to add agendas collectively in a meeting note file beforehand of each meeting.
 * We went over our [favorite repos](https://github.com/bounswe/bounswe2018group4/wiki/Repository-Resarch) and we will find more of them.
 * We selected our meeting manager: [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
-* We decided to use existing Github discussion channel for the communication. We will also use our Whatsapp group for small chat.
+* We decided to use existing Github discussion channel for the [communication](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan). We will also use our Whatsapp group for small chat.
 * Deadlines for the assigned issues for every week will be Sunday 23.55 strict.
 * We decided to meet for one more time this week.
 
