@@ -5,14 +5,14 @@
 ![Meeting Photo](https://image.ibb.co/hU0hQn/Whats_App_Image_2018_02_12_at_12_24_47.jpg)
 
 ## Participants
-1. Alaattin Kaan Cerrah
-2. Berke Esmer
+1. [Alaattin Kaan Cerrah](https://github.com/bounswe/bounswe2018group4/wiki/Alaattin-Kaan-Cerrah)
+2. [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
 3. Yunus Emre Demirci
-4. Yunus Ege Saygılı
-5. Dilara Gökay
+4. [Yunus Ege Saygılı](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1)
+5. [Dilara Gökay](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay)
 6. Yusuf Başpınar
 7. Büşra Hilal Cirit
-8. Kadir Arslan
+8. [Abdülkadir Aslan](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan)
 9. Emre Koç
 
 ## Agenda
