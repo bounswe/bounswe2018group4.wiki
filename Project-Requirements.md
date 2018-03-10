@@ -26,7 +26,7 @@
 > **Google Maps API**: Data gives you accurate real-time information for mapping, navigation and places. about relevant posts.  
 > **Database**: A database is an organized collection of data.  
 > **Response Time**: System's answer time to a request.  
-> **System Runtime**: The amount of time which a system is up online.
+> **System Runtime**: The amount of time which a system is up online.  
 > **Browser**: The tool that enables the user to log on and surf the internet.
 
 
