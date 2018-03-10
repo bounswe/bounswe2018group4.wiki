@@ -101,7 +101,7 @@
 * ## 2.1. Performance
   * **2.1.1.** The system shall work with the number of registered users without exceeding response time.
   * **2.1.2.** Response time for a request should be less than 2 seconds.
-    * **2.1.2.1** The system also shall support search requests and handle them less than 2 seconds.
+    * **2.1.2.1** The system also shall support search requests and handle them in less than 2 seconds.
 * ## 2.2. Security
   * **2.2.1.** The application shall be secure against various attacks
      * **2.2.1.1.** Passwords of all users shall be stored encrypted
@@ -127,7 +127,7 @@
     * **2.6.1.1.** The system shall support "Turkish" language.
     * **2.6.1.2.** The system shall support "English" language.
 * ## 2.7. Hosting
-  * **2.7.1.** The system shall have a hosting greater than 25TB to handle and store data of uploaded contents.
+  * **2.7.1.** The system shall have a hosting greater than 50TB to handle and store data of uploaded contents.
 
 
 
