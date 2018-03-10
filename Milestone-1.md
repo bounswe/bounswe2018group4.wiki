@@ -15,6 +15,8 @@ We had done a lot until we reach this milestone. All efforts that are put here s
 * Issue & Communication Format Release
 * 1 Customer Meeting
 
+***
+
 _Thanks to all members of team and their efforts, [Milestone 1](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-1) has been completed and all deliverables are published by the time of March 12th, 2018 !!_
 
 
