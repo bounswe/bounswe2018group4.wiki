@@ -28,7 +28,7 @@
 * We decided to create a [resources folder](https://github.com/bounswe/bounswe2018group4/tree/master/resources) under our repository and put everything into that folder.
 * We decided to create a poll for new meeting time.
 
-## TODO's
+## TODOs
 * [Ege](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1) will place the team logo in [README.md](https://github.com/bounswe/bounswe2018group4/blob/master/README.md).
 * [Mock-ups](https://github.com/bounswe/bounswe2018group4/wiki/Mockups) will be made by 2 teams. They will meet on Sunday at 2 pm.
    * **Web Scenarios:** [Kadir](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan) and [Dilara](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay)
