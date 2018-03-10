@@ -10,7 +10,7 @@
 5. Dilara Gökay (notetaker)
 
 ### Agenda
-* How to design README and meeting notes.
+* How to design [README](https://github.com/bounswe/bounswe2018group4/blob/master/README.md) and meeting notes.
 * Deciding on regular meeting hours.
 * Deciding on tags.
 
@@ -21,5 +21,5 @@
 ### TODOs
 * Creating poll for the regular meeting hour. (Kaan)
 * Creating personal GitHub page and personal Google Docs files. (Everyone)
-* Creating README. (Ege)
+* Creating [README](https://github.com/bounswe/bounswe2018group4/blob/master/README.md). (Ege)
 * Creating Wiki page. (Dilara)
