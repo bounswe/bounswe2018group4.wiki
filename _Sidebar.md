@@ -22,6 +22,9 @@
 * [Project Plan - CMPE352](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_352.pdf)
 * [Project Plan - CMPE451](https://drive.google.com/file/d/10DPIpDfJA-jGy0uRp8lTaKfDlUuaoHJK/view)
 
+### Milestones
+* [Milestone 1 - 12.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-1)
+
 ### Meeting Notes
 * [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-1)
 * [Meeting 2 - 12.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-2)
