@@ -1,4 +1,4 @@
-Personas:
+![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/ayşe.jpeg)Personas:
 
 1. Pelinsu Kare (Mobile)
    * 21 years old. Sophomore student at Galatasaray University. Typical social media addict that uses them only on mobile        platform.
