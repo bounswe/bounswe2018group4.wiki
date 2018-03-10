@@ -27,7 +27,7 @@
 * The [customer meeting session](https://github.com/bounswe/bounswe2018group4/wiki/Customer-Meeting-1) is reviewed and its meeting notes is posted on wiki.  
 * The content of the design document is determined.  
 
-## TODO's
+## TODOs
 * A final voting for the team name with the offered ones will be prepared since we could not decide it on the meeting. The one that takes the most vote will be selected in the next meeting.  
 * The [communication plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan) document is going to be prepared by [Büşra](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit)  
 * The glossary section of the [requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements) will be prepared by [Emre](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87). After it is posted it will be reviewed by [Yusuf](https://github.com/bounswe/bounswe2018group4/wiki/Yusuf-Ba%C5%9Fp%C4%B1nar)  
