@@ -7,7 +7,7 @@
 2. [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
 3. [Abdülkadir Aslan](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan)
 4. [Yunus Ege Saygılı](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1)
-5. [Dilara Gökay](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay)(Notetaker)
+5. [Dilara Gökay](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay) (Notetaker)
 
 ### Agenda
 * How to design [README](https://github.com/bounswe/bounswe2018group4/blob/master/README.md) and meeting notes.
