@@ -7,7 +7,7 @@
 * We are going to decide for the location of [logo](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Logo.png) in our page.
 * We will decide on 3 [user stories](https://github.com/bounswe/bounswe2018group4/wiki/User-Scenarios).
 * We will discuss and create 3 [mock-ups](https://github.com/bounswe/bounswe2018group4/wiki/Mockups) for these user scenarios.
-* Decision of tool for [mock-up](https://github.com/bounswe/bounswe2018group4/wiki/Mockups). Options:
+* Decision of tool for [mock-ups](https://github.com/bounswe/bounswe2018group4/wiki/Mockups). Options:
    * [balsamiq](https://balsamiq.com/products/)
    * [proto.io](https://proto.io/)
    * [NinjaMock](https://ninjamock.com/)
