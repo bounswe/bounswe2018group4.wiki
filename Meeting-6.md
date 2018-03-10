@@ -45,7 +45,7 @@
 * All team will be in communication when doing their tasks in order to avoid conflicts or inconsistency. 
 
 
-## TODO's
+## TODOs
 * Our wiki & [README.md](https://github.com/bounswe/bounswe2018group4/blob/master/README.md) will be reviewed by [Ege](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1).
 * [Büşra](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit) is going to handle the pools for our project name. She will close and announce the results of,  
     * The first pool on Thursday night,
