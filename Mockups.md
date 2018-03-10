@@ -1,52 +1,156 @@
-## Scenario #1
-* **Welcome screen of the application**  
+<table><tr><td>
 
-![Welcome Screen](https://github.com/bounswe/bounswe2018group4/blob/master/resources/mockups/pelinsu-1.png?raw=true)
-* **Signing up**  
+<h1 align="center"> Scenario #1 </h1>
 
-![Sign Up](https://github.com/bounswe/bounswe2018group4/blob/master/resources/mockups/pelinsu-2.png?raw=true)
-* **The main stream of contents**  
+<table><tr><td>
+<h4 align="left"> Welcome Screen </h4>
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Android/Sing%20In%20-%20Pelinsu.png" width="40%" height="40%" >
+  </a>
+  </p>
+</td></tr></table>
 
-![Main Stream](https://github.com/bounswe/bounswe2018group4/blob/master/resources/mockups/pelinsu-3.png?raw=true)
-* **Posting a new memory**  
+---
 
-![New Post](https://github.com/bounswe/bounswe2018group4/blob/master/resources/mockups/pelinsu-4.png?raw=true)
-* **After posting a new memory**  
+<table><tr><td>
+<h4 align="left"> Signing Up </h4>
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Android/Sign%20Up%20-%20Pelinsu.png" width="40%" height="40%" >
+  </a>
+  </p>
+</td></tr></table>
 
-![Posted Memory](https://github.com/bounswe/bounswe2018group4/blob/master/resources/mockups/pelinsu-5.png?raw=true)
+---
 
-## Scenario #2
 
-* **Welcome screen of the web page**  
+<table><tr><td>
+<h4 align="left"> Main Stream </h4>
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Android/Home%20Page%20-%20Pelinsu.png" width="40%" height="40%" >
+  </a>
+  </p>
+</td></tr></table>
 
-![Welcome Screen](https://github.com/bounswe/bounswe2018group4/blob/master/resources/mockups/Home%20Page%20-%20Ay%C5%9Fe%2C%20Hayrettin.png)
+---
 
-* **Search result**  
+<table><tr><td>
+<h4 align="left"> Posting Memory </h4> 
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Android/Post%20Memory%20-%20Pelinsu.png" width="40%" height="40%" >
+  </a>
+  </p>
+</td></tr></table>
 
-![Search Result](https://github.com/bounswe/bounswe2018group4/blob/master/resources/mockups/Search%20Result%20Screen%20-%20Ay%C5%9Fe.png)
+---
 
-* **Sorted search result**  
+<table><tr><td>
+<h4 align="left"> After Posting </h4> 
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Android/Home%20Page%202%20-%20Pelinsu.png" width="40%" height="40%" >
+  </a>
+  </p>
+</td></tr></table>
 
-![Sorted search result](https://github.com/bounswe/bounswe2018group4/blob/master/resources/mockups/Sorted%20Result%20Screen%20-%20Ay%C5%9Fe.png)
+</td></tr></table>
 
-## Scenario #3
+---
 
-* **Welcome screen of the web page**  
+<table><tr><td>
 
-![Welcome Screen](https://github.com/bounswe/bounswe2018group4/blob/master/resources/mockups/Home%20Page%20-%20Ay%C5%9Fe%2C%20Hayrettin.png)
+<h1 align="center"> Scenario #2 </h1> 
 
-* **Search result**  
+<table><tr><td>
+<h4 align="left"> Welcome Screen </h4> 
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Web/Home%20Page%20-%20Ay%C5%9Fe%2C%20Hayrettin.png" >
+  </a>
+  </p>
+</td></tr></table>
 
-![Search result](https://github.com/bounswe/bounswe2018group4/blob/master/resources/mockups/Search%20Result%20Screen%20%20-%20Hayrettin.png)
+---
 
-* **A registered user's profile**  
+<table><tr><td>
+<h4 align="left"> Search Results </h4> 
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Web/Search%20Result%20Screen%20-%20Ay%C5%9Fe.png" >
+  </a>
+  </p>
+</td></tr></table>
 
-![A registered user's profile](https://github.com/bounswe/bounswe2018group4/blob/master/resources/mockups/Nurettin's%20Profile%20-%20Hayrettin.png)
+---
 
-* **A registered user's memory - before annotation**  
+<table><tr><td>
+<h4 align="left"> Sorted Search Results </h4> 
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Web/Sorted%20Result%20Screen%20-%20Ay%C5%9Fe.png" >
+  </a>
+  </p>
+</td></tr></table>
 
-![A registered user's memory - before annotation](https://github.com/bounswe/bounswe2018group4/blob/master/resources/mockups/Nurettin's%20Memory%20-%20Hayrettin%2C%20No%20Annotation.png)
+---
 
-* **A registered user's memory - after annotation**  
+<table><tr><td>
+<h4 align="left"> Detailed Search </h4> 
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Web/Detailed%20Search%20Screen%20-%20Ay%C5%9Fe.png" >
+  </a>
+  </p>
+</td></tr></table>
 
-![A registered user's memory - after annotation](https://github.com/bounswe/bounswe2018group4/blob/master/resources/mockups/Nurettin's%20Memory%20-%20Hayrettin.png)
+</td></tr></table>
+
+---
+
+<table><tr><td>
+
+<h1 align="center"> Scenario #3 </h1> 
+
+<table><tr><td>
+<h4 align="left"> Welcome Screen </h4> 
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Web/Home%20Page%20-%20Ay%C5%9Fe%2C%20Hayrettin.png" >
+  </a>
+  </p>
+</td></tr></table>
+
+---
+
+<table><tr><td>
+<h4 align="left"> Search Results </h4> 
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Web/Search%20Result%20Screen%20%20-%20Hayrettin.png" >
+  </a>
+  </p>
+</td></tr></table>
+
+---
+
+<table><tr><td>
+<h4 align="left"> User's Profile </h4> 
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Web/Nurettin's%20Profile%20-%20Hayrettin.png" >
+  </a>
+  </p>
+</td></tr></table>
+
+---
+
+<table><tr><td>
+<h4 align="left"> User's Memory </h4> 
+<p align="center">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Web/Nurettin's%20Memory%20-%20Hayrettin.png" >
+  </a>
+  </p>
+</td></tr></table>
+
+---
+
+<table><tr><td>
+<h4 align="left"> User's Memory After Annotation </h4> 
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Mockups%20-%20Update%201/Web/Nurettin's%20Memory%20Annotated%20-%20Hayrettin.png" >
+  </a>
+  </p>
+</td></tr></table>
+
+</td></tr></table>
