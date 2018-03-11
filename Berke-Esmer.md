@@ -1,10 +1,10 @@
-![Berke](http://www.berkethetechnerd.com/resources/Profile_Picture.png)
+<p align="center"><img src="http://www.berkethetechnerd.com/resources/Profile_Picture.png" alt="Berke"</img></p>
 
-Hello outsider, welcome to my page!
+<p>Hello outsider, welcome to my page!</p>
 
-I am currently a sophomore year student in Bogazici University with the major Computer Engineering. I like computers, all computer related staffs and of course_ .. coding .. !_
+<p>I am currently a sophomore year student in Bogazici University with the major Computer Engineering. I like computers, all computer related staffs and of course .. <i>coding</i> .. !</p>
 
-You can read about me, see my projects and blog, also can view my resume from my [website](berkethetechnerd.com)
+<p>You can read about me, see my projects and blog, also can view my resume from my <a href="berkethetechnerd.com">website</a>.
 
 Also, You can contact me via: 
 * Email : [berke.esmer@boun.edu.tr](mailto:berke.esmer@boun.edu.tr)
