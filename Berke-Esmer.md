@@ -1,4 +1,5 @@
-<p align="center"><img src="http://www.berkethetechnerd.com/resources/Profile_Picture.png" alt="Berke"</img></p>
+<p align="center"><img src="http://www.berkethetechnerd.com/resources/projects-banner.png"</img></p>
+<hr>
 
 <p>Hello outsider, welcome to my page!</p>
 
