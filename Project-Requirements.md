@@ -38,7 +38,7 @@
   * **1.1.1.3.** Guest Users shall be able to see memories.
     * **1.1.1.3.1.** Guest Users should be able to see annotations, comments and number of likes on a memory.
   * **1.1.1.4. Registration**
-    * **1.1.1.4.1.** Guest Users shall be able to register an account.
+    * **1.1.1.4.1.** Guest Users shall be able to sign up.
     * **1.1.1.4.1.** Users shall register with a unique handle.
 * ### 1.1.2 Registered User
   * **1.1.2.1.** Registered Users shall be able to login to their accounts.
@@ -47,6 +47,7 @@
     * **1.1.2.2.2.** Registered Users should be able to set their header pictures.
     * **1.1.2.2.3.** Registered Users should be able to add a description to their profile pages.
     * **1.1.2.2.4.** Registered Users should be able to set the colour scheme of their profile pages.
+    * **1.1.2.2.5.** Registered Users should be able to write their birth info.
   * **1.1.2.3.** Registered Users shall be able to see and browse accounts.
   * **1.1.2.4.** Registered Users shall be able to search for memory items.
     * **1.1.2.4.1.** Registered Users shall be able to search by text.
