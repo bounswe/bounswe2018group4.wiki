@@ -8,10 +8,10 @@
 * We are going to talk about the new assignment, diagrams.
   * A discussion on what are they.
   * A discussion on how they are used.
-* According to homework, a **Class Diagram** should be prepared. Some examples from previous years can be found:
+* According to homework, a **[Class Diagram](https://github.com/bounswe/bounswe2018group4/wiki/Class-Diagram)** should be prepared. Some examples from previous years can be found:
   * [group1](https://github.com/bounswe/bounswe2017group1/wiki/Class-Diagram)
   * [group11](https://github.com/bounswe/bounswe2017group11/blob/master/resources/class_diagram.png)
-* Also, **Sequence Diagrams** should be prepared. Some examples from previous years can be found:
+* Also, **[Sequence Diagrams](https://github.com/bounswe/bounswe2018group4/wiki/Sequence-Diagrams)** should be prepared. Some examples from previous years can be found:
   * [group1](https://github.com/bounswe/bounswe2017group1/wiki/Sequence-Diagrams)
   * [group9](https://github.com/bounswe/bounswe2017group9/wiki/Sequence-Diagrams)
   * [group11](https://github.com/bounswe/bounswe2017group11/wiki/Sequence-Diagram)
@@ -34,12 +34,12 @@
 * Our project name is decided! **"Memorist"** has been chosen by 7 votes out of 9!
 * We are going to place our project name into [README.md](https://github.com/bounswe/bounswe2018group4) and [homepage of our wiki](https://github.com/bounswe/bounswe2018group4/wiki).
 * The project name under our [projects section](https://github.com/bounswe/bounswe2018group4/projects) will be changed to "Memorist" from "Beavers".
-* We also decided to make a project logo for our application. So far, we have our group name, group logo, project name. This is the last part of a whole.
+* We also decided to make a project logo for our application. So far, we have our [group name](https://github.com/bounswe/bounswe2018group4), [group logo](https://github.com/bounswe/bounswe2018group4), [project name](https://github.com/bounswe/bounswe2018group4). This is the last part of a whole.
 * We have informed each other on diagrams. We talked about everything that are talked during the PS today.
-* We decided to work on the **Class Diagram** this week. **Sequence Diagrams** will be done the following week.
+* We decided to work on the **[Class Diagram](https://github.com/bounswe/bounswe2018group4/wiki/Class-Diagram)** this week. **[Sequence Diagrams](https://github.com/bounswe/bounswe2018group4/wiki/Sequence-Diagrams)** will be done the following week.
 * We decided to use the tool, [Lucidchart](https://www.lucidchart.com/) for our diagrams.
-* We have created a draft of class diagrams which can be found under the Attachments section of notes.
-* Another requirement item will be added: "Follow" feature under register users. Our users will be able to follow each other.
+* We have created a [draft of User Class](https://github.com/bounswe/bounswe2018group4/blob/master/resources/diagrams/draft_userclass.jpeg) which can be found under the Attachments section of notes.
+* Another [requirement](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements) item will be added: "Follow" feature under register users. Our users will be able to follow each other.
 
 ## Attachments
 ![Draft of userclass](https://github.com/bounswe/bounswe2018group4/blob/master/resources/diagrams/draft_userclass.jpeg)
