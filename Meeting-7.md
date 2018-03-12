@@ -43,9 +43,9 @@
 
 ## Attachments
 ![Draft of userclass](https://github.com/bounswe/bounswe2018group4/blob/master/resources/diagrams/draft_userclass.jpeg)
-_Attachment 1: A draft of User Class_
+<p align="center"><i>Attachment 1: A draft of User Class</i></p>
 
 ## TODOs
 * Possible project logos will be designed by [Kadir](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan). We are going to vote it afterwards.
-* [Dilara](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay), [Berke](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer), [Kadir](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan) and [Emre](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87) will work on this week's task, **[Class Diagram](https://github.com/bounswe/bounswe2018group4/wiki/Class-Diagram)**, together. 
+* [Dilara](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay), [Berke](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer), [Kadir](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan), [Kaan](https://github.com/bounswe/bounswe2018group4/wiki/Alaattin-Kaan-Cerrah) and [Emre](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87) will work on this week's task, **[Class Diagram](https://github.com/bounswe/bounswe2018group4/wiki/Class-Diagram)**, together. 
 * All tasks have deadline for this week's Saturday, 23.55!
