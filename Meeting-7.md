@@ -1,11 +1,11 @@
 **Date:** 12.03.2018  
-**Time:** 19.00 - ...  
+**Time:** 19.00 - 19.50  
 **Location:** CMPE Student Lounge
 
 ## Agenda
-* Our project name selection will be finalized.
-* We are going to talk where and how we should use this name.
-* We are going to talk about the new assignment given for the next two week.
+* Our [project name selection](https://github.com/bounswe/bounswe2018group4/issues/34) will be finalized.
+* We are going to talk where and how we should use this project name.
+* We are going to talk about the new assignment, diagrams.
   * A discussion on what are they.
   * A discussion on how they are used.
 * According to homework, a **Class Diagram** should be prepared. Some examples from previous years can be found:
@@ -21,7 +21,6 @@
   * [Lucidchart](https://www.lucidchart.com/)
   * [UMLet](http://www.umlet.com/)
 * We are going to define some basic functions and labels of both diagrams. Then we are going to discuss on how we will proceed on them.. 
-* _Also personal logs??_
 
 ## Participants
 1. [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
@@ -32,3 +31,21 @@
 6. [Emre Koç](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)  
 
 ## Discussions
+* Our projection is decided! **"Memorist"** has been chosen by 7 votes out of 9!
+* We are going to place our project name into [README.md](https://github.com/bounswe/bounswe2018group4) and [homepage of our wiki](https://github.com/bounswe/bounswe2018group4/wiki).
+* The project name under our [projects section](https://github.com/bounswe/bounswe2018group4/projects) will be changed to "Memorist" from "Beavers".
+* We also decided to make a project logo for our application. So far, we have our group name, group logo, project name. This is the last part of a whole.
+* We have informed each other on diagrams. We talked about everything that are talked during the PS today.
+* We decided to work on the **Class Diagram** this week. **Sequence Diagrams** will be done the following week.
+* We decided to use the tool, [Lucidchart](https://www.lucidchart.com/) for our diagrams.
+* We have created a draft of class diagrams which can be found under the Attachments section of notes.
+* Another requirement item will be added: "Follow" feature under register users. Our users will be able to follow each other.
+
+## Attachments
+![Draft of userclass](https://github.com/bounswe/bounswe2018group4/blob/master/resources/diagrams/draft_userclass.jpeg)
+_Attachment 1: A draft of User Class_
+
+## TODOs
+* Possible project logos will be designed by _someone_. We are going to vote it afterwards.
+* [Dilara](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay), [Berke](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer), [Kadir](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan) and [Emre](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87) will work on this week's task, Class Diagram, together. 
+* All tasks have deadline for this week's Saturday, 23.55!
