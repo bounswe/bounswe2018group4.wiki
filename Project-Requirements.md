@@ -26,7 +26,7 @@
 > **Database**: A database is an organized collection of data.  
 > **Response Time**: System's answer time to a request.  
 > **System Runtime**: The amount of time which a system is up online.  
-> **Browser**: A computer program with a graphical user interface for displaying HTML files, used to navigate the World Wide Web.
+> **Browser**: A computer program with a graphical user interface for displaying HTML files, used to navigate the World Wide Web.  
 > **Follow** : An action to get news about another user. If a user follows another one, his/her memories will be showed on homepage.
 
 
