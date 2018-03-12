@@ -4,6 +4,8 @@
 
 ## Agenda
 * Our project name selection will be finalized.
-* Class Diagram should be prepared.
-* Sequence Diagrams should be prepared.
+* Class Diagram should be prepared. Some examples from previous year:
+   * [group1](https://github.com/bounswe/bounswe2017group1/wiki/Class-Diagram), [group11](https://github.com/bounswe/bounswe2017group11/blob/master/resources/class_diagram.png)
+* Sequence Diagrams should be prepared. Some examples from previous year:
+   * [group1](https://github.com/bounswe/bounswe2017group1/wiki/Sequence-Diagrams), [group9](https://github.com/bounswe/bounswe2017group9/wiki/Sequence-Diagrams), [group11](https://github.com/bounswe/bounswe2017group11/wiki/Sequence-Diagram)
 * Stay tuned! We will have great agendas here..
