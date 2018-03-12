@@ -13,6 +13,10 @@ We are currently working on this repository for courses:
 * [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)  
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)  
 
+## Diagrams
+* [Class Diagram](https://github.com/bounswe/bounswe2018group4/wiki/Class-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2018group4/wiki/Sequence-Diagrams)
+
 ## Latest Meeting
 * [Meeting 7 - 12.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-7)
 
