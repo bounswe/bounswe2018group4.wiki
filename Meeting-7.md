@@ -4,4 +4,6 @@
 
 ## Agenda
 * Our project name selection will be finalized.
+* Class Diagram should be prepared.
+* Sequence Diagrams should be prepared.
 * Stay tuned! We will have great agendas here..
