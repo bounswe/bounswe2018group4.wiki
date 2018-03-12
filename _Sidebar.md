@@ -21,6 +21,8 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)
 * [Project Plan - CMPE352](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_352.pdf)
 * [Project Plan - CMPE451](https://drive.google.com/file/d/10DPIpDfJA-jGy0uRp8lTaKfDlUuaoHJK/view)
+* [Class Diagram](https://github.com/bounswe/bounswe2018group4/wiki/Class-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2018group4/wiki/Sequence-Diagrams)
 
 ### Milestones
 * [Milestone 1 - 12.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-1)
