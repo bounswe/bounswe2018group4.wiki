@@ -14,7 +14,7 @@ We are currently working on this repository for courses:
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)  
 
 ## Latest Meeting
-* [Meeting 6 - 06.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-6)
+* [Meeting 7 - 12.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-7)
 
 ## Beavers
 
