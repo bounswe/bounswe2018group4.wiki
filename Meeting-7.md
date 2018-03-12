@@ -24,12 +24,11 @@
 * _Also personal logs??_
 
 ## Participants
-1. [Alaattin Kaan Cerrah](https://github.com/bounswe/bounswe2018group4/wiki/Alaattin-Kaan-Cerrah)
-2. [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
-3. [Yunus Emre Demirci](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Emre-Demirci)
-4. [Yunus Ege Saygılı](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1)
-5. [Dilara Gökay](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay)
-6. [Yusuf Başpınar](https://github.com/bounswe/bounswe2018group4/wiki/Yusuf-Ba%C5%9Fp%C4%B1nar)
-7. [Büşra Hilal Cirit](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit)
-8. [Abdülkadir Aslan](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan)
-9. [Emre Koç](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)  
+1. [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
+2. [Yunus Ege Saygılı](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1)
+3. [Dilara Gökay](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay)
+4. [Büşra Hilal Cirit](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit)
+5. [Abdülkadir Aslan](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan)
+6. [Emre Koç](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)  
+
+## Discussions
