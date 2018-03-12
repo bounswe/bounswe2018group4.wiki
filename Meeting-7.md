@@ -31,7 +31,7 @@
 6. [Emre Koç](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)  
 
 ## Discussions
-* Our projection is decided! **"Memorist"** has been chosen by 7 votes out of 9!
+* Our project name is decided! **"Memorist"** has been chosen by 7 votes out of 9!
 * We are going to place our project name into [README.md](https://github.com/bounswe/bounswe2018group4) and [homepage of our wiki](https://github.com/bounswe/bounswe2018group4/wiki).
 * The project name under our [projects section](https://github.com/bounswe/bounswe2018group4/projects) will be changed to "Memorist" from "Beavers".
 * We also decided to make a project logo for our application. So far, we have our group name, group logo, project name. This is the last part of a whole.
