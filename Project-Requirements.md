@@ -27,6 +27,7 @@
 > **Response Time**: System's answer time to a request.  
 > **System Runtime**: The amount of time which a system is up online.  
 > **Browser**: A computer program with a graphical user interface for displaying HTML files, used to navigate the World Wide Web.
+> **Follow** : An action to get news about another user. If a user follows another one, his/her memories will be showed on homepage.
 
 
 # 1. Functional Requirements
@@ -45,9 +46,10 @@
     * **1.1.2.2.1.** Registered Users should be able to set their profile pictures.
     * **1.1.2.2.2.** Registered Users should be able to set their header pictures.
     * **1.1.2.2.3.** Registered Users should be able to add a description to their profile pages.
-    * **1.1.2.2.4.** Registered Users should be able to set the colour scheme of their profile pages.
+    * **1.1.2.2.4.** Registered Users should be able to set the color scheme of their profile pages.
     * **1.1.2.2.5.** Registered Users should be able to write their birth info.
   * **1.1.2.3.** Registered Users shall be able to see and browse accounts.
+    * **1.1.2.3.1.** Registered Users should be able to follow another account.
   * **1.1.2.4.** Registered Users shall be able to search for memory items.
     * **1.1.2.4.1.** Registered Users shall be able to search by text.
     * **1.1.2.4.2.** Registered Users should be able to search by location.
