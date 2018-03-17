@@ -1,1 +1,1 @@
-_...Soon to be here..._
+![Class Diagram](https://github.com/bounswe/bounswe2018group4/blob/master/resources/diagrams/v1_userclass.pdf)
