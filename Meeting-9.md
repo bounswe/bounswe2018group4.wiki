@@ -3,4 +3,7 @@
 **Location:** CMPE Student Lounge  
 
 ## Agendas
-* _1 2 3 4.. Tell me that you love me more_
+* We are going to finalize our pool for project logo selection.
+* We are going to review our last task, [Sequence Diagram](https://github.com/bounswe/bounswe2018group4/wiki/Sequence-Diagrams).
+* ...
+* _One, Two, Three, Four.. Tell me that you love me more..._
