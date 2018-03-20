@@ -35,6 +35,6 @@
    * Showcase of Admin user privileges
 
 ## TODO
-* A pool will be created by [Kadir](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan) to determine the project logo.
+* A poll will be created by [Kadir](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan) to determine the project logo.
 * **[Sequence Diagrams](https://github.com/bounswe/bounswe2018group4/wiki/Sequence-Diagrams)** will be prepared by [Yunus Emre](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Emre-Demirci), [Ege](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1), [Büşra](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit) and [Kadir](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan).
 * All task deadlines are set on Saturday, 23.55. Sunday is for review.
