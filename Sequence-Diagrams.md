@@ -1,6 +1,29 @@
 <table><tr><td>
 
 <table><tr><td>
+<h6 align="left"> &bull; Signing up for an account </h6>
+<hr />
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Sequence%20Diagrams/sign%20up.png" width="1000" >
+  </a>
+  </p>
+</td></tr></table>
+
+---
+
+<table><tr><td>
+<h6 align="left"> &bull; Logging in to an account  </h6>
+<hr />
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/login.png" width="1000" >
+  </a>
+  </p>
+</td></tr></table>
+
+---
+
+
+<table><tr><td>
 <h6 align="left"> &bull; Displaying main page by retrieving popular memories </h6>
 <hr />
 <p align="left">
