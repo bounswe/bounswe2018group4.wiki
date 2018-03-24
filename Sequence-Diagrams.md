@@ -1,11 +1,56 @@
+<table><tr><td>
 
-1 - Displaying main page by retrieving popular memories
+<table><tr><td>
+<h6 align="left"> &bull; Displaying main page by retrieving popular memories </h6>
+<hr />
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/main_page.png" width="1000" >
+  </a>
+  </p>
+</td></tr></table>
 
-![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/main_page.png)
+---
 
+<table><tr><td>
+<h6 align="left"> &bull; Posting a memory </h6>
+<hr />
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/post_memory.png" width="1000" >
+  </a>
+  </p>
+</td></tr></table>
 
-2 - Post a memory
+---
 
-![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/post_memory.png)
+<table><tr><td>
+<h6 align="left"> &bull; Searching and sorting the results </h6>
+<hr />
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Sequence%20Diagrams/Search.png" width="1000" >
+  </a>
+  </p>
+</td></tr></table>
+
+---
+
+<table><tr><td>
+<h6 align="left"> &bull; Showcase of Admin user privileges </h6>
+<hr />
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Sequence%20Diagrams/Admin.png" width="1000" >
+  </a>
+  </p>
+</td></tr></table>
+
+---
+
+<table><tr><td>
+<h6 align="left"> &bull; Viewing a user profile </h6>
+<hr />
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Sequence%20Diagrams/User%20Profile.png" width="1000" >
+  </a>
+  </p>
+</td></tr></table>
 
 
