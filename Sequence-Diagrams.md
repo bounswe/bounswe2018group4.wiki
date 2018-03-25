@@ -76,4 +76,26 @@
   </p>
 </td></tr></table>
 
+---
+
+<table><tr><td>
+<h6 align="left"> &bull; Viewing a user profile </h6>
+<hr />
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Sequence%20Diagrams/customizeProfile.png" width="1000" >
+  </a>
+  </p>
+</td></tr></table>
+
+---
+
+<table><tr><td>
+<h6 align="left"> &bull; Viewing a user profile </h6>
+<hr />
+<p align="left">
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Sequence%20Diagrams/viewMemory.png" width="1000" >
+  </a>
+  </p>
+</td></tr></table>
+
 
