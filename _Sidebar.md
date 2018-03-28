@@ -17,6 +17,7 @@
 * [Mockups](https://github.com/bounswe/bounswe2018group4/wiki/Mockups)
 * [Class Diagram](https://github.com/bounswe/bounswe2018group4/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group4/wiki/Sequence-Diagrams)
+* [Test Cases](https://github.com/bounswe/bounswe2018group4/wiki/Test-Cases)
 
 ### Project Plan
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
