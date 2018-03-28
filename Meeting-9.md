@@ -24,7 +24,7 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group4/wiki/Sequence-Diagrams) look fine and neat. There will be no changes on them.
 * We have worked on the previous user test cases indicated above. We decided to distribute the homework to every member of the team. The tests will include:  
    * A title  
-   * The refered requirement  
+   * The reffered requirement  
    * The related module/user class  
    * The creator of the test  
    * The test content
