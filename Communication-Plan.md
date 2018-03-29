@@ -1,5 +1,6 @@
 |   Audience    |     Where     |    Purpose    |    When       |
 | ------------- | ------------- | ------------- | ------------- |
+
 |  All team members | Github  | Overall Progress Update | Anytime |
 |  All team members | Whatsapp  | Quick communication | Anytime |
 |  All team members | CmpE Student Lounge  | Planning the week, talking project | Once a week |
