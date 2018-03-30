@@ -11,7 +11,7 @@
 * User must be signed in.
 * User must be viewing a memory.
 
-|   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Input|
+|   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
 |  Adding Annotation | Add and annotation about a memory  |  | Click on the annotation button |  User's name shall appear in memory's annotation's list.  |
 
@@ -26,7 +26,7 @@
 * If user wants to get personal recommendations while searching the user should be signed in.
 * Otherwise guest can make searches.
 
-|   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Input|
+|   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
 | Search Action | Searching related post, location or mentioned time via search bar.| Users enters a text on the search bar. User clicks the "Search" button or "Enter" key.  | Click on the search button and writing text in it. |  User is directed into search page, which contains related topic.| 
 
