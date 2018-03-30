@@ -29,3 +29,19 @@
 |   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Input|
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
 | Search Action | Searching related post, location or mentioned time via search bar.| Users enters a text on the search bar. User clicks the "Search" button or "Enter" key.  | Click on the search button and writing text in it. |  User is directed into search page, which contains related topic.| 
+
+ # Test Case 3
+**Name:** Follow a User
+
+**Reference to Requirement:** 1.1.2.3.1
+
+**Designed by:** [Büşra Hilal Cirit](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit)
+
+**Design Date:** 30.03.2018
+
+**Preconditions:**
+* User must be signed in.
+
+|   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
+| ------------- | ------------- | ------------- | ------------- |  -------------  |
+| Follow a User | Following a user by search | Search and go to user's profile page. Click on follow button. | A click on follow button. |  The user shall be added to the followed user's follower list and vice versa.| 
