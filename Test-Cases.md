@@ -27,3 +27,4 @@
 |   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Input|
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
 | Search Action | | Users enters a text on the search bar. User clicks the "Search" button or "Enter" key. User is directed into search page, which contains several culture heritage items and their sample media. | | | 
+****I will complete this section.
