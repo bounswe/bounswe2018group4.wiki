@@ -15,4 +15,15 @@
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
 |  Adding Annotation | Add and annotation about a memory  |  | Click on the annotation button |  User's name shall appear in memory's annotation's list.  |
 
- 
+ # Test Case 2
+**Name:** Search Action
+
+**Designed by:** [Yusuf Başpınar]
+
+**Preconditions:**
+* If user wants to get personal recommendations while searching the user should be signed in.
+* Otherwise guest can make searches.
+
+|   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Input|
+| ------------- | ------------- | ------------- | ------------- |  -------------  |
+| Search Action | | Users enters a text on the search bar. User clicks the "Search" button or "Enter" key. User is directed into search page, which contains several culture heritage items and their sample media. | | | 
