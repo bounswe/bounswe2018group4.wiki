@@ -18,7 +18,9 @@
  # Test Case 2
 **Name:** Search Action
 
-**Designed by:** [Yusuf Başpınar]
+**Reference to Requirement:** 1.1.1.2. , 1.1.2.4. , 2.1.2.1 
+
+**Designed by:** [Yusuf Başpınar](https://github.com/bounswe/bounswe2018group4/wiki/Yusuf-Başpınar)
 
 **Preconditions:**
 * If user wants to get personal recommendations while searching the user should be signed in.
@@ -26,5 +28,4 @@
 
 |   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Input|
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
-| Search Action | | Users enters a text on the search bar. User clicks the "Search" button or "Enter" key. User is directed into search page, which contains several culture heritage items and their sample media. | | | 
-****I will complete this section.
+| Search Action | Searching related post, location or mentioned time via search bar.| Users enters a text on the search bar. User clicks the "Search" button or "Enter" key.  | Click on the search button and writing text in it. |  User is directed into search page, which contains related topic.| 
