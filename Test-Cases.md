@@ -45,3 +45,20 @@
 |   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
 | Follow a User | Following a user by search | Search and go to user's profile page. Click on follow button. | A click on follow button. |  The user shall be added to the followed user's follower list and vice versa.| 
+
+# Test Case 4
+**Name:** Profile Photo Upload
+
+**Reference to Requirement:** 1.1.2.2.1.
+
+**Designed by:** [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
+
+**Design Date:** 31.03.2018
+
+**Preconditions:**
+* User must be signed in.
+* User must be in his profile page.
+
+|   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
+| ------------- | ------------- | ------------- | ------------- |  -------------  |
+|  Profile Photo Upload | Adding a profile picture or changing the existing one to another | First, open profile page then click on the profile customization button and finally click on the profile picture, choose the new picture | A 'jpg or png' file containing the picture to upload. (Maximum 5MB) | A new profile page with the new page |
