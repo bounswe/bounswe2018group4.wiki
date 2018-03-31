@@ -76,5 +76,5 @@
 
 |   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
-|  Adding Annotation | Add and annotation about a memory  | User clicks on the annotation button. | Click on the annotation button |  User's name shall appear in memory's annotation's list.  |
-|  Adding Annotation | Add and annotation about a memory  | User clicks on the annotation button. | Click on the annotation button |  User's name shall appear in memory's annotation's list.  |
+|  Changing E-mail Address | User wants to change his/her e-mail to a new valid e-mail address.  | User enters his/her new e-mail address and existing password and clicks "Save Settings".| New e-mail address, existing password and click on "Save Settings" button. |  User's e-mail address is changed.  |
+|  Changing Password | User wants to change his/her password to a new valid password.  | User enters the new password he/she wants and his/her existing password. Then he/she clicks "Save Settings". | New password, existing(soon to be old) password and click on "Save Settings" button.  |  User's password is changed.  |
