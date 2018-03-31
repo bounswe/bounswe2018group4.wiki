@@ -77,5 +77,4 @@
 |   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
 |  Adding Annotation | Add and annotation about a memory  | User clicks on the annotation button. | Click on the annotation button |  User's name shall appear in memory's annotation's list.  |
-| ------------- | ------------- | ------------- | ------------- |  -------------  |
 |  Adding Annotation | Add and annotation about a memory  | User clicks on the annotation button. | Click on the annotation button |  User's name shall appear in memory's annotation's list.  |
