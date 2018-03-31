@@ -62,3 +62,20 @@
 |   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
 |  Profile Photo Upload | Adding a profile picture or changing the existing one to another | First, open profile page then click on the profile customization button and finally click on the profile picture, choose the new picture | A 'jpg, png' file containing the picture to upload. (Maximum 5MB) | A new profile page with the new picture |
+
+# Test Case 5
+**Name:** Changing E-Mail Address and Password
+
+**Reference to Requirement:** 1.1.2.8.1 and 1.1.2.8.2
+
+**Designed by:** [Yunus Ege Saygılı](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1)
+
+**Preconditions:**
+* User must be signed in.
+* User must be in the account settings page.
+
+|   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
+| ------------- | ------------- | ------------- | ------------- |  -------------  |
+|  Adding Annotation | Add and annotation about a memory  | User clicks on the annotation button. | Click on the annotation button |  User's name shall appear in memory's annotation's list.  |
+| ------------- | ------------- | ------------- | ------------- |  -------------  |
+|  Adding Annotation | Add and annotation about a memory  | User clicks on the annotation button. | Click on the annotation button |  User's name shall appear in memory's annotation's list.  |
