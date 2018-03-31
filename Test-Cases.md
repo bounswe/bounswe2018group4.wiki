@@ -61,4 +61,4 @@
 
 |   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
-|  Profile Photo Upload | Adding a profile picture or changing the existing one to another | First, open profile page then click on the profile customization button and finally click on the profile picture, choose the new picture | A 'jpg, png' file containing the picture to upload. (Maximum 5MB) | A new profile page with the new page |
+|  Profile Photo Upload | Adding a profile picture or changing the existing one to another | First, open profile page then click on the profile customization button and finally click on the profile picture, choose the new picture | A 'jpg, png' file containing the picture to upload. (Maximum 5MB) | A new profile page with the new picture |
