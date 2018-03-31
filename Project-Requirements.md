@@ -53,7 +53,7 @@
   * **1.1.2.4.** Registered Users shall be able to search for memory items.
     * **1.1.2.4.1.** Registered Users shall be able to search by text.
     * **1.1.2.4.2.** Registered Users should be able to search by location.
-    * **1.1.2.4.3.** Registered Users should be able to search by mentioned time.
+    * **1.1.2.4.3.** Registered Users should be able to search by mentioned time. 
   * **1.1.2.5. Memory Items and Memories**
     * **1.1.2.5.1.** Registered Users shall be able see memories.
     * **1.1.2.5.2.** Registered Users shall be able to post memories.
@@ -74,6 +74,10 @@
     * **1.1.2.7.1** Registered Users shall be able to view a pinned map. 
     * **1.1.2.7.1** Registered Users shall be able to view recent posts. 
     * **1.1.2.7.1** Registered Users shall be able to view trending posts.
+  * **1.1.2.8. Account Customization**
+    * **1.1.2.8.1** Registered Users shall be able to change their e-mail addresses.
+    * **1.1.2.8.2** Registered Users shall be able to change their passwords.
+    * **1.1.2.8.3** Registered Users shall be able to change their usernames.   
 * ### 1.1.3 Admin
   * **1.1.3.1** Admins shall be able to delete content.
     * **1.1.3.1.1.** Admins shall be able to delete memories.
