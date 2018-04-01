@@ -95,4 +95,20 @@
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
 |  Ban User | Admin wants to ban a user since user insulted another user | First, open profile page of the user, then click on the "Delete profile" button on the profile. | Click "Delete profile" button | A pop-up screen must appear |
 | Accept Ban User | Admin wants to ban a user since user insulted another user | First, open profile page of the user, then click on the "Delete profile" button on the profile. Click yes on the pop-up | Click "yes" button | User must be banned. |
-| Deny Ban User | Admin wants to ban a user but then she/he changes her/his mind. | First, open profile page of the user, then click on the "Delete profile" button on the profile. Click no on the pop-up | Click "no" button | User should not be banned. ie. Nothing should happen in the system |
+| Deny Ban User | Admin wants to ban a user but then she/he changes her/his mind. | First, open profile page of the user, then click on the "Delete profile" button on the profile. Click no on the pop-up | Click "no" button | User should not be banned. ie. Nothing should happen in the system | 
+
+# Test Case 7
+**Name:** View Memory 
+
+**Reference to Requirement:** 1.1.3 and 1.1.2.5.1
+
+**Designed by:** [Emre Koç](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)
+
+**Design Date:** 01.43.2018
+
+**Preconditions:**
+* User can be either registered or unregistered.
+
+|   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
+| ------------- | ------------- | ------------- | ------------- |  -------------  |
+|  View Memory | User wants to see the added memories | User clicks "Home Page" button and views memories | Click "Home Page" button | Home Page including memories |
