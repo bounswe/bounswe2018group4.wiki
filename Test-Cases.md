@@ -104,7 +104,7 @@
 
 **Designed by:** [Emre Koç](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)
 
-**Design Date:** 01.43.2018
+**Design Date:** 01.04.2018
 
 **Preconditions:**
 * User can be either registered or unregistered.
