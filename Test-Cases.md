@@ -100,7 +100,7 @@
 # Test Case 7
 **Name:** View Memory 
 
-**Reference to Requirement:** 1.1.3 and 1.1.2.5.1
+**Reference to Requirement:** 1.1.1.3 and 1.1.2.5.1
 
 **Designed by:** [Emre Koç](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)
 
