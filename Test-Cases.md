@@ -78,3 +78,20 @@
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
 |  Changing E-mail Address | User wants to change his/her e-mail to a new valid e-mail address.  | User enters his/her new e-mail address and existing password and clicks "Save Settings".| New e-mail address, existing password and click on "Save Settings" button. |  User's e-mail address is changed.  |
 |  Changing Password | User wants to change his/her password to a new valid password.  | User enters the new password he/she wants and his/her existing password. Then he/she clicks "Save Settings". | New password, existing(soon to be old) password and click on "Save Settings" button.  |  User's password is changed.  |
+
+# Test Case 6
+**Name:** Admin Bans a User
+
+**Reference to Requirement:** 1.1.3.2
+
+**Designed by:** [Dilara Gökay](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay)
+
+**Design Date:** 01.04.2018
+
+**Preconditions:**
+* Admin must be signed in.
+
+|   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
+| ------------- | ------------- | ------------- | ------------- |  -------------  |
+|  Ban User.1 | Admin wants to ban a user since user insulted another user | First, open profile page of the user, then click on the "Delete profile" button on the profile. | Click "Delete profile" button | A pop-up screen must appear |
+| Ban User.2 | Admin wants to ban a user since user insulted another user | First, open profile page of the user, then click on the "Delete profile" button on the profile. Click yes on the pop-up | Click "yes" button | User must be banned. |
