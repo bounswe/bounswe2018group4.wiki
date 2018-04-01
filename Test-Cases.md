@@ -112,3 +112,20 @@
 |   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
 |  View Memory | User wants to see the added memories | User clicks "Home Page" button and views memories | Click "Home Page" button | Home Page including memories |
+
+# Test Case 8
+**Name:** View The Owner of A Post
+
+**Reference to Requirement:** 1.1.1.1 and 1.1.2.3
+
+**Designed by:** [Kadir Aslan](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan)
+
+**Design Date:** 01.04.2018
+
+**Preconditions:**
+* Registered and Guest users shall be able to see the owner of a post.
+
+|   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
+| ------------- | ------------- | ------------- | ------------- |  -------------  |
+|  View Owner (Guest) | Guest User wants to see the owner of a post | User clicks "Name of the Owner" and views related profile | Click "Name of the Owner" | Profile Page of the Owner|
+|  View Owner (Registered) | Registered User wants to see the owner of a post | User clicks "Name of the Owner" and views related profile | Click "Name of the Owner" | Profile Page of the Owner|
