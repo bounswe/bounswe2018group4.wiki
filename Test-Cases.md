@@ -93,5 +93,6 @@
 
 |   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
-|  Ban User.1 | Admin wants to ban a user since user insulted another user | First, open profile page of the user, then click on the "Delete profile" button on the profile. | Click "Delete profile" button | A pop-up screen must appear |
-| Ban User.2 | Admin wants to ban a user since user insulted another user | First, open profile page of the user, then click on the "Delete profile" button on the profile. Click yes on the pop-up | Click "yes" button | User must be banned. |
+|  Ban User | Admin wants to ban a user since user insulted another user | First, open profile page of the user, then click on the "Delete profile" button on the profile. | Click "Delete profile" button | A pop-up screen must appear |
+| Accept Ban User | Admin wants to ban a user since user insulted another user | First, open profile page of the user, then click on the "Delete profile" button on the profile. Click yes on the pop-up | Click "yes" button | User must be banned. |
+| Deny Ban User | Admin wants to ban a user but then she/he changes her/his mind. | First, open profile page of the user, then click on the "Delete profile" button on the profile. Click no on the pop-up | Click "no" button | User should not be banned. ie. Nothing should happen in the system |
