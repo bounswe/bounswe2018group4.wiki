@@ -129,3 +129,17 @@
 | ------------- | ------------- | ------------- | ------------- |  -------------  |
 |  View Owner (Guest) | Guest User wants to see the owner of a post | User clicks "Name of the Owner" and views related profile | Click "Name of the Owner" | Profile Page of the Owner|
 |  View Owner (Registered) | Registered User wants to see the owner of a post | User clicks "Name of the Owner" and views related profile | Click "Name of the Owner" | Profile Page of the Owner|
+
+# Test Case 9
+**Name:** Post A Memory
+
+**Reference to Requirement:** 1.1.2.5.2
+
+**Designed by:** [Yunus Emre Demirci](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Emre-Demirci)
+
+**Preconditions:**
+* User must be signed in.
+
+|   Test Name    |     Test Scenario     |    Test Steps    |    Test Input  | Expected Output|
+| ------------- | ------------- | ------------- | ------------- |  -------------  |
+|  Post Memory | Registered user wants to post memory| User enters his/her memory location, mentioned time, story, multimedia and clicks "Save Memory". | New memory and click on "Save Memory" button. | Home Page including memories|
