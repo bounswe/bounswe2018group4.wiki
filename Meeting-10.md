@@ -1,7 +1,30 @@
 **Date:** 02.04.2018  
-**Time:** 19.00 - ...  
+**Time:** 19.00 - 19.50 
 **Location:** CMPE Student Lounge  
 
 ## Agenda
-* We will discuss how we should do [HW8](https://piazza-resources.s3.amazonaws.com/jd5vcsniag3zz/jfhx9ahmu2u512/HW8__Implementation_with_Versioning.pdf?AWSAccessKeyId=ASIAJRDOPEVECZS6A55A&Expires=1522666498&Signature=3OOIF3fmrYlNs1y5Lc8t%2B7WuXe8%3D&x-amz-security-token=FQoDYXdzECUaDJlvKML%2F9na0n%2Fqo1iK3A2Y8z47H4OzBKLmfvWogkq2DwogWfvNLyH3KrLKmS1BwMaecjx0uVCsOIYo0C6pMexxdfhRVgSZ1JRmXsLUC8GGCy%2BRgwxraULxxHGHSgUkty3UZQqXrMq%2FmajU%2BO9DcBw3ijQYMFbByfuPB9eUvwH1LH3G7hwFLZRnCinR%2B7eFufhVPcju2oy8u5KutMTdzpHN7ACzmTl70hzXzzWJ4CcyiVG5S9ANj4BL3W1iIe%2Fawc1xsSNQ3pRnyLRzOOMPwBK%2B26dlTcuWH5K2J5wKMwLI5SrMgjopAeva5wOtc4Z08qpbPwL2pJpcPqbzhgzeYF7vnZNS8UOxFeV5JE2UKeoHT1f7CGMXy3jzNBl9jvWG3K%2Flqs0glMYNSZm9S%2F8ZsNQqFjoNGf8eoOiJc5HTffYyQVDxCcnGcK2QXJESm60%2BlHTCLbMLSwMVmj%2FJk8jrgiS4ejt4fVLDB4ca2F0tcXnm78KzZ5yWudLI0zxTfJyB7%2FFLfgQ%2FWhXa5Riaa3xhW59mvUmImJB4kyJEpb8860j7QEemS9RYuX2IiL62TzP1pUHXinKziR6W0bXYrxn0Vl%2BWzgpmqtrsosMWG1gU%3D).
-* _One, two, three, four...Tell me that you love more..._
+* We will discuss how we should do the next homework : Twitter API
+* We are going to make a task distribution according to what we have talked.
+
+## Participation
+1. [Alaattin Kaan Cerrah](https://github.com/bounswe/bounswe2018group4/wiki/Alaattin-Kaan-Cerrah)
+2. [Berke Esmer](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
+3. [Yunus Ege Saygılı](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1)
+4. [Abdülkadir Aslan](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan)
+5. [Dilara Gökay](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay)
+6. [Emre Koç](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)
+
+## Discussions
+* We have talked about on what an API is and what it is used for. However, majority of the group did not have enough information.
+* We tried to understand the usage of API.
+* We made some tests using Suzan teacher's example code. This helped us understand the concept of it.
+* We decided to do another meeting on Thursday, 18.00.
+
+## TODO's
+* Everybody will make research on API and will learn the followings until the next meeting,
+   * What is an API?
+   * How is an API used?
+   * What is a branch? What is pull request?
+   * How do we do a pull request?
+   * How do we do a pull review?
+   * What is an Restful API?
