@@ -1,5 +1,5 @@
 **Date:** 02.04.2018  
-**Time:** 19.00 - 19.50 
+**Time:** 19.00 - 19.50   
 **Location:** CMPE Student Lounge  
 
 ## Agenda
