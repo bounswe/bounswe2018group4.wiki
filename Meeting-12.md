@@ -31,7 +31,7 @@
    * Search Tweets -> [Kadir](https://github.com/bounswe/bounswe2018group4/wiki/Kadir-Aslan)
    * Search Users - View Posted Tweets -> [Büşra](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit)
    * View Followers & Following -> [Yunus Emre](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Emre-Demirci)
-   * Send Direct Message -> [Ege](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1)
+   * Listing Trending Topics -> [Ege](https://github.com/bounswe/bounswe2018group4/wiki/Yunus-Ege-Sayg%C4%B1l%C4%B1)
    * Block/Unblock User -> [Berke](https://github.com/bounswe/bounswe2018group4/wiki/Berke-Esmer)
    * Listing user's favourites -> [Kaan](https://github.com/bounswe/bounswe2018group4/wiki/Alaattin-Kaan-Cerrah)
    * Listing user's retweets -> [Emre](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)
