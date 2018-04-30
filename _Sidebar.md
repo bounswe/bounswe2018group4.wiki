@@ -49,4 +49,4 @@
 
 ### Homeworks
 * [Repository Research](https://github.com/bounswe/bounswe2018group4/wiki/Repository-Resarch)
-* [Twitter API] (http://memorist.us-west-2.elasticbeanstalk.com/)
+* [Twitter API](http://memorist.us-west-2.elasticbeanstalk.com/)
