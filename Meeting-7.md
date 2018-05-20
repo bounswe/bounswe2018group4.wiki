@@ -38,11 +38,11 @@
 * We have informed each other on diagrams. We talked about everything that are talked during the PS today.
 * We decided to work on the **[Class Diagram](https://github.com/bounswe/bounswe2018group4/wiki/Class-Diagram)** this week. **[Sequence Diagrams](https://github.com/bounswe/bounswe2018group4/wiki/Sequence-Diagrams)** will be done the following week.
 * We decided to use the tool, [Lucidchart](https://www.lucidchart.com/) for our diagrams.
-* We have created a [draft of User Class](https://github.com/bounswe/bounswe2018group4/blob/master/resources/diagrams/draft_userclass.jpeg) which can be found under the Attachments section of notes.
+* We have created a [draft of User Class](https://github.com/bounswe/bounswe2018group4/blob/master/resources/diagrams/class_diagrams/draft_userclass.jpeg) which can be found under the Attachments section of notes.
 * Another [requirement](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements) item will be added: "Follow" feature under register users. Our users will be able to follow each other.
 
 ## Attachments
-![Draft of userclass](https://github.com/bounswe/bounswe2018group4/blob/master/resources/diagrams/draft_userclass.jpeg)
+![Draft of userclass](https://github.com/bounswe/bounswe2018group4/blob/master/resources/diagrams/class_diagrams/draft_userclass.jpeg)
 <p align="center"><i>Attachment 1: A draft of User Class</i></p>
 
 ## TODOs
