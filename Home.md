@@ -11,8 +11,6 @@ We are currently working on this repository for courses:
 * [User Scenarios](https://github.com/bounswe/bounswe2018group4/wiki/User-Scenarios)  
 * [Mockups](https://github.com/bounswe/bounswe2018group4/wiki/Mockups)  
 * [Test Cases](https://github.com/bounswe/bounswe2018group4/wiki/Test-Cases)
-* [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)  
-* [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)  
 
 ## Diagrams
 * [Class Diagram](https://github.com/bounswe/bounswe2018group4/wiki/Class-Diagram)
