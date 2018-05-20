@@ -1,6 +1,0 @@
-**Date:** 30.04.2018   
-**Time:** 17.00 - ...   
-**Location:** CMPE Student Lounge  
-
-## Agenda
-* Have a nice Spring Break...
