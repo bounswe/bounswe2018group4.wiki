@@ -1,6 +1,6 @@
 
 ## Objectives
-The aim of this milestone is to complete the second stage of our application development. It starts with the sixth week which we start to shape diagrams. It ends with the review of all things done with the end of the semester. A detailed report is also presented here..
+The aim of this milestone is to complete the second stage of our application development. It starts with the sixth week which we start to shape diagrams. It ends with the review of all things done with the end of the semester. A detailed report is also presented [here](#)..
 
 ## Deliverables
 * Class Diagram
