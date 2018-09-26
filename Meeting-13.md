@@ -10,6 +10,7 @@
 5. [Dilara Gökay](https://github.com/bounswe/bounswe2018group4/wiki/Dilara-G%C3%B6kay)
 6. [Yusuf Başpınar](https://github.com/bounswe/bounswe2018group4/wiki/Yusuf-Ba%C5%9Fp%C4%B1nar)
 7. [Emre Koç](https://github.com/bounswe/bounswe2018group4/wiki/Emre-KO%C3%87)
+8. [Büşra Hilal Cirit](https://github.com/bounswe/bounswe2018group4/wiki/Busra-Hilal-Cirit)
 
 ## Agenda
 * We are going to examine and discuss on our requirements for the application. 
