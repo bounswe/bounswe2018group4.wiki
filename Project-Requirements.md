@@ -14,7 +14,7 @@
 > **Description**: Information that gives general explanation about the post.  
 > **Mentioned Time**: The time when the memory event took place or the time the memory is about.  
 > **Recommendation**: Tags will be used for recommendations to be adjusted for the user.  
-> **Pinned map**: The map in which has pins about the posts and users's story.  
+> **Pinned map**: The map in which has pins about the posts and users' story.  
 > **Location**: Existence of the user whereby adding his/her geographical position.  
 > **Multimedia**: Any type of recorded file especially in the format of mp3 or mp4.  
 > **Annotate**: To footnote to any relevant information.  
@@ -46,8 +46,7 @@
     * **1.1.2.2.1.** Registered Users should be able to set their profile pictures.
     * **1.1.2.2.2.** Registered Users should be able to set their header pictures.
     * **1.1.2.2.3.** Registered Users should be able to add a description to their profile pages.
-    * **1.1.2.2.4.** Registered Users should be able to set the color scheme of their profile pages.
-    * **1.1.2.2.5.** Registered Users should be able to write their birth info.
+    * **1.1.2.2.4.** Registered Users should be able to write their birth info.
   * **1.1.2.3.** Registered Users shall be able to see and browse accounts.
     * **1.1.2.3.1.** Registered Users should be able to follow another account.
   * **1.1.2.4.** Registered Users shall be able to search for memory items.
@@ -55,7 +54,7 @@
     * **1.1.2.4.2.** Registered Users should be able to search by location.
     * **1.1.2.4.3.** Registered Users should be able to search by mentioned time. 
   * **1.1.2.5. Memory Items and Memories**
-    * **1.1.2.5.1.** Registered Users shall be able see memories.
+    * **1.1.2.5.1.** Registered Users shall be able to see memories.
     * **1.1.2.5.2.** Registered Users shall be able to post memories.
       * **1.1.2.5.2.1** The user shall be able to add a description to the memory.
       * **1.1.2.5.2.2** The user shall be able to add a story to the memory.
@@ -92,13 +91,13 @@
   * **1.2.2.1.** System shall have a Database to keep all the data about posts.
 * ### 1.2.3. Recommendations
   * **1.2.3.1.** System shall be able to give recommendations about related content to the user.
-    * **1.2.3.1.1.** These recommendations should be based on the tags. 
-    * **1.2.3.1.2.** These recomandations should be based on the previous searches of the user.
+    * **1.2.3.1.1.** User shall be able to see user related recommendations.
+    * **1.2.3.1.2.** User shall be able to see post related recommendations.
 * ### 1.2.4. Types of Users
   * **1.2.4.1.** System shall have different types of users
     * **1.2.4.1.1.** System shall have Admin to moderate the posts.
     * **1.2.4.1.2.** System shall have Users to generate new posts.
-    * **1.2.4.1.3.** System shall have Guest to view existing content to visitor.
+    * **1.2.4.1.3.** System shall have Guest to view existing content to the visitor.
 * ### 1.2.5. Posts and Annotation
   * **1.2.5.1.** System shall allow users to annotate images or texts which will be used for further enhancements to the system.
   * **1.2.5.2.** System should decide on the sorting order of comments based on the likes.
@@ -130,11 +129,7 @@
   * **2.5.1.** The annotations shall be designed according to W3C format.
   * **2.5.2.** The annotations shall be stored in JSON format.
 * ## 2.6. Accessibility
-  * **2.6.1.** The system shall support multi languages.
-    * **2.6.1.1.** The system shall support "Turkish" language.
-    * **2.6.1.2.** The system shall support "English" language.
-* ## 2.7. Hosting
-  * **2.7.1.** The system shall have a hosting greater than 50TB to handle and store data of uploaded contents.
+  * **2.6.1.** The system shall support "English" language.
 
 
 
