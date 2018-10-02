@@ -33,7 +33,7 @@ Rıza is a developer working in a big tech company. Other than his work, he like
 ## Story 3
 
 ### Esra Çetinkaya
-_25 years old. Working as a developer in a tech company. Likes to travel on reddit_
+_20 years old. A student in Boğaziçi University. Likes to text her friends._
 ![](https://previews.123rf.com/images/pressmaster/pressmaster1302/pressmaster130200496/18021664-portrait-of-curious-student-reading-book-in-library.jpg)
 
 Esra is a student who is studying at Boğaziçi University. In order to be close to the school, she moves into an house in Hisarüstü. After seeing Living History in an online advertisement, she registers to the platform. She gets shocked after finding out that a murder was committed in her apartment and there were rumors stating there is a ghost traveling around the place which she is staying! She makes an annotation on her fear.
