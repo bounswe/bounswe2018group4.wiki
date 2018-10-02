@@ -30,18 +30,7 @@
 * [Milestone 2 - 23.05.2018](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-2)
 
 ### Meeting Notes
-* [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-1)
-* [Meeting 2 - 12.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-2)
-* [Meeting 3 - 15.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-3)  
-* [Meeting 4 - 22.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-4)  
-* [Meeting 5 - 02.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-5)
-* [Meeting 6 - 06.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-6)
-* [Meeting 7 - 12.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-7)
-* [Meeting 8 - 19.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-8)
-* [Meeting 9 - 26.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-9)
-* [Meeting 10 - 02.04.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-10)
-* [Meeting 11 - 05.04.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-11)
-* [Meeting 12 - 10.04.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-12)
+* [CMPE352 Meetings](https://github.com/bounswe/bounswe2018group4/wiki/CMPE352-Meetings)
 * [Meeting 13 - 26.09.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-13)
 
 ### Customer Meeting Notes
