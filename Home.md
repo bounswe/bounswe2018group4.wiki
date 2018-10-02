@@ -5,6 +5,7 @@ We are currently working on this repository for courses:
 * CMPE451 (Development in Software Engineering) 
 
 ## About Project: Memorist 📓
+* [Project Description](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Description.pdf)
 * [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements)  
 * [Project Plan CmpE352](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_352.pdf)  
 * [Project Plan CmpE451](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Plan%20-%20Cmpe%20451.pdf)  
