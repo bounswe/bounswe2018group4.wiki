@@ -18,6 +18,7 @@
 * [Class Diagram](https://github.com/bounswe/bounswe2018group4/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group4/wiki/Sequence-Diagrams)
 * [Test Cases](https://github.com/bounswe/bounswe2018group4/wiki/Test-Cases)
+* [Annotation Scenarios](https://github.com/bounswe/bounswe2018group4/wiki/Annotation-Scenarios)
 
 ### Project Plan
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
@@ -32,6 +33,7 @@
 ### Meeting Notes
 * [CMPE352 Meetings](https://github.com/bounswe/bounswe2018group4/wiki/CMPE352-Meetings)
 * [Meeting 13 - 26.09.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-13)
+* [Meeting 14 - 02.10.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-14) 
 
 ### Customer Meeting Notes
 * [Customer Meeting 1 - 15.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Customer-Meeting-1)
