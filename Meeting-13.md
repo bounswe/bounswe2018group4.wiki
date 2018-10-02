@@ -19,6 +19,16 @@
 * We are going to talk on forming teams for different development branches.
 
 ## Discussions
-
+* Review of requirements
+* Ideas for recommendation:
+   * followed users of followed users
+   * tag
+   * most liked posts
+* There is 200 USD free credit every month Google Maps API. Let’s see if this amount is enough.
 
 ## TODO'S
+* Research for
+   * tools and technologies that we can use -> Everyone, by Monday 23:59
+   * W3C -> Everyone, by Monday 23:59
+* Create a poll for the weekly meeting -> Dilara Gökay, by Wednesday 23:59
+* Fill out the form for weekly meeting time -> Everyone, by Friday 23:59
