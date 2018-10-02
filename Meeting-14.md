@@ -1,5 +1,5 @@
-**Date:** 02.10.2018
-**Time:** 17.00 - 18.00
+**Date:** 02.10.2018  
+**Time:** 17.00 - 18.00  
 **Location:** CMPE Student Lounge
 
 ## Participants
