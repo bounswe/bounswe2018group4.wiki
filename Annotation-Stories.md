@@ -8,4 +8,4 @@ Rıza is a developer working in a big tech company. Other than his work, he like
 
 ### Esra Çetinkaya
 
-Esra is a student who is studying at Boğaziçi University. In order to be close to the school, she moves into an house in Hisarüstü. After seeing Living History in an online advertisement, she registers to the platform. She gets shocked after finding out that a murder was committed in the apartment and there were rumors stating there is a ghost traveling around place which she is staying! She makes an annotation on her fear.
+Esra is a student who is studying at Boğaziçi University. In order to be close to the school, she moves into an house in Hisarüstü. After seeing Living History in an online advertisement, she registers to the platform. She gets shocked after finding out that a murder was committed in her apartment and there were rumors stating there is a ghost traveling around the place which she is staying! She makes an annotation on her fear.
