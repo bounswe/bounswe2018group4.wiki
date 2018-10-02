@@ -59,10 +59,9 @@
       * **1.1.2.5.2.1** The user shall be able to add a description to the memory.
       * **1.1.2.5.2.2** The user shall be able to add a story to the memory.
       * **1.1.2.5.2.3** The user shall be able to add a mentioned time to the memory.
-      * **1.1.2.5.2.4** The user shall be able to add a description to the memory.
-      * **1.1.2.5.2.5** The user shall be able to add a location to the memory.
-      * **1.1.2.5.2.6** The user shall be able to add multimedia to the memory.
-      * **1.1.2.5.2.7** The user shall be able to add tags to the memory.
+      * **1.1.2.5.2.4** The user shall be able to add a location to the memory.
+      * **1.1.2.5.2.5** The user shall be able to add multimedia to the memory.
+      * **1.1.2.5.2.6** The user shall be able to add tags to the memory.
     * **1.1.2.5.3.** Registered Users shall be able to annotate a story, a description or multimedia. 
       * **1.1.2.5.3.** Multimedia contents shall be viewed within page.   
     * **1.1.2.5.4.** Registered Users shall be able to see annotations, comments and number of likes on a memory.
