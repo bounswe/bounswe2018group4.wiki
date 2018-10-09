@@ -2,7 +2,7 @@ Welcome to the Beavers _wiki_!
 
 We are currently working on this repository for courses:
 * CMPE352 (Fundamentals of Software Engineering)  
-* CMPE451 (Development in Software Engineering) 
+* CMPE451 (Project Development in Software Engineering) 
 
 ## About Project: Memorist 📓
 * [Project Description](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Description.pdf)
