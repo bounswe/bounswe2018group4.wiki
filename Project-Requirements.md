@@ -16,7 +16,7 @@
 > **Recommendation**: Tags will be used for recommendations to be adjusted for the user.  
 > **Pinned map**: The map in which has pins about the posts and users' story.  
 > **Location**: Existence of the user whereby adding his/her geographical position.  
-> **Multimedia**: Any type of recorded file especially in the format of mp3 or mp4.  
+> **Multimedia**: Picture, video or audio.  
 > **Annotate**: To footnote to any relevant information.  
 > **Comment**: Users ideas about relevant posts.  
 > **Homepage**: The root page in the application for users.  
