@@ -6,6 +6,7 @@
 
 ## Agenda
 * [Repo](https://github.com/bounswe/bounswe2018group4) seems a bit messy. Can we structure it in a better way?
+* We will discuss customer feedback for week 1.
 
 ## Discussions
 
