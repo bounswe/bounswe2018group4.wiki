@@ -50,4 +50,5 @@ See all issues which belong to [Milestone 3](https://github.com/bounswe/bounswe2
 * Android Studio for Android Development
 * Java for programming in Android.
 * Python for development of frontend and backend.
-* HTML & CSS for frontend.
+* HTML & CSS for frontend
+* Google Docs for handling some non-code and shared assignments (eg. project requirements)
