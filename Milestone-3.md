@@ -32,9 +32,9 @@ The aim of the milestone is to come up with a simple application which user can 
 See [project plan for CMPE451](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_451.pdf).
 
 ## Related issues
-See all issues which belong to [Milestone 3](https://github.com/bounswe/bounswe2018group4/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Milestone+III%22).
+See all issues which belong to [Milestone 3](https://github.com/bounswe/bounswe2018group4/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A%22Milestone+III%22+).
 
 ## Tools & managing project
-* Project Libre for creating project plan
+* Project Libre for creatthe ing project plan
 * Django for backend
 * React for frontend
