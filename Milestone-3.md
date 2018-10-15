@@ -1,8 +1,8 @@
-## Objectives
+## Objectives (Executive Summary)
 
 The aim of the milestone is to come up with a simple application which user can see a basic homepage, log in and sign up. These objectives also require well-defined requirements and a well-structured project plan. In addition, annotation-based user scenarios need to be written.
 
-## Deliverables
+## Deliverables and their status
 * Review of project requirements
 * Project plan update (based on customer feedback)
 * Annotation based user scenarios
@@ -10,3 +10,31 @@ The aim of the milestone is to come up with a simple application which user can 
 * Sign up form
 * Basic homepage
 * Compatibility of above three in Android, frontend and backend parts.
+
+### Evaluation of status of deliverables
+
+## Coding work done by each team member
+| Team member | Work done |
+|---|---|
+| Dilara Gökay | <ul><li>Updated project plan using Project Libre</li><li>Initiated a simple login & signup page for frontend side of the project (without backend compatibility)</li></ul> |
+| Abdülkadir Aslan |  |
+| Yusuf Başpınar |  |
+| Alaattin Kaan Cerrah |  |
+| Büşra Hilal Cirit |  |
+| Yunus Emre Demirci |  |
+| Berke Esmer |  |
+| Emre Koç |  |
+| Yunus Ege Saygılı |  |
+
+## Related requirements
+
+## Project plan
+See [project plan for CMPE451](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_451.pdf).
+
+## Related issues
+See all issues which belong to [Milestone 3](https://github.com/bounswe/bounswe2018group4/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Milestone+III%22).
+
+## Tools & managing project
+* Project Libre for creating project plan
+* Django for backend
+* React for frontend
