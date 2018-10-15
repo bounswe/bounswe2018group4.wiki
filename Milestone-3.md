@@ -22,7 +22,7 @@ The aim of the milestone is to come up with a simple application which user can 
 | Alaattin Kaan Cerrah |  |
 | Büşra Hilal Cirit |  |
 | Yunus Emre Demirci |  |
-| Berke Esmer |  |
+| Berke Esmer | <ul><li>Created the base classes of Android application</li><li>Implemented Login and Register Fragments</li><li>The application is connected to the API.</li></ul> |
 | Emre Koç |  |
 | Yunus Ege Saygılı |  |
 
@@ -38,3 +38,5 @@ See all issues which belong to [Milestone 3](https://github.com/bounswe/bounswe2
 * Project Libre for creating the project plan
 * Django for backend
 * React for frontend
+* Android Studio for Android Development
+* Java for programming in Android.
