@@ -49,3 +49,5 @@ See all issues which belong to [Milestone 3](https://github.com/bounswe/bounswe2
 * React for frontend
 * Android Studio for Android Development
 * Java for programming in Android.
+* Python for development of frontend and backend.
+* HTML & CSS for frontend.
