@@ -35,6 +35,6 @@ See [project plan for CMPE451](https://github.com/bounswe/bounswe2018group4/blob
 See all issues which belong to [Milestone 3](https://github.com/bounswe/bounswe2018group4/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A%22Milestone+III%22+).
 
 ## Tools & managing project
-* Project Libre for creatthe ing project plan
+* Project Libre for creating the project plan
 * Django for backend
 * React for frontend
