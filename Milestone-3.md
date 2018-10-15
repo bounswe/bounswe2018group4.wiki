@@ -2,16 +2,25 @@
 
 The aim of the milestone is to come up with a simple application which user can see a basic homepage, log in and sign up. These objectives also require well-defined requirements and a well-structured project plan. In addition, annotation-based user scenarios need to be written.
 
-## Deliverables and their status
-* Review of project requirements
-* Project plan update (based on customer feedback)
-* Annotation based user scenarios
-* Log in form
-* Sign up form
-* Basic homepage
-* Compatibility of above three in Android, frontend and backend parts.
+## Deliverables and Their Status
+| Task | Status |
+|---|---|
+| Review of project requirements | Done |
+| Project plan update (based on customer feedback) | Done |
+| Annotation based user scenarios | Done |
+| Basic Homepage | Done |
+| Login Form | Done |
+| Sign Up Form | Done |
+| Compatibility of above three in Android, Frontend and Backend parts. | Done |
 
-### Evaluation of status of deliverables
+## Evaluation of Status of Deliverables
+* **Review of project requirements** : Our customer has asked us to review and improve the project requirements we have come up so far. They were not really good structured and there were some unnecessary parts. We have came up with the final version of it.
+* **Project plan update** : We created our new project plan for the development process stage by stage.
+* **Annotation based user scenarios** : We had been assigned with this homework. It was to create user stories giving examples of usage of annotations.
+* **Basic Homepage** : For all three platforms, we created a basic homepage to welcome the user. This page has only functional properties right now. (No CSS design.)
+* **Login Form** : For all three platforms, we have a login form/activity for user to enter to the system. This page has only functional properties right now. (No CSS design.)
+* **Register Form** : For all three platforms, we have a register form/activity for user to register to the system. This page has only functional properties right now. (No CSS design.)
+* **Compatibility of above three in Android, Frontend and Backend parts** : The backend API is connected to both Android an Frontend platforms.
 
 ## Coding work done by each team member
 | Team member | Work done |
