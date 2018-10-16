@@ -5,7 +5,7 @@
 ## Participants
 
 ## Agenda
-* According to the project plan, the task for the following two weeks is satisfying requirements related to creating a post.
+* According to the project plan, the task for the following two weeks is satisfying requirements related to **creating a post**.
 
 ## Discussions
 
