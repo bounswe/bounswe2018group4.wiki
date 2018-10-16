@@ -22,7 +22,7 @@
 > **System**: Operative background of the application which is hidden from the users.    
 > **System Runtime**: The amount of time which a system is up online.    
 > **Tag**: The information that gives a general idea about the post. Tags are used to make relations between posts.  
-> **Trending Post**: A post that has popularity or has gained popularity recently.   
+> **Trending Post**: A post that has popularity or has gained popularity recently based on likes.   
 > **User**: Registered user or a guest user.    
 > **Username**: A unique name belongs to a registered user.   
 
