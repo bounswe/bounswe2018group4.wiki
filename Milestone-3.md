@@ -29,7 +29,7 @@ The aim of the milestone is to come up with a simple application which user can 
 | Abdülkadir Aslan |  |
 | Yusuf Başpınar |  |
 | Alaattin Kaan Cerrah |  |
-| Büşra Hilal Cirit |  |
+| Büşra Hilal Cirit | <ul><li>Updated project requirements according to feedback of the customer</li><li>Worked on frontend login & signup functions and made it compatible with backend.</li></ul> |
 | Yunus Emre Demirci |  |
 | Berke Esmer | <ul><li>Created the base classes of Android application</li><li>Implemented Login and Register Fragments</li><li>The application is connected to the API.</li></ul> |
 | Emre Koç |  |
