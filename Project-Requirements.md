@@ -3,7 +3,7 @@
 > **Browser**: A computer program with a graphical user interface for displaying HTML files, used to navigate the World Wide Web.  
 > **Comment**: Users ideas about relevant posts.   
 > **Database**: A database is an organized collection of data.  
-> **Follow** : An action to get news about another user. If a user follows another one, his/her memories will be showed on homepage. 
+> **Follow** : An action to get news about another user. If a user follows another one, his/her memories will be showed on homepage.   
 > **Guest User**: A person who can only browse the site.  
 > **Homepage**: The root page in the application for users.  
 > **Location**: Existence of the user whereby adding his/her geographical position.  
