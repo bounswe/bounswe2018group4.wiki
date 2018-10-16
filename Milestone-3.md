@@ -33,7 +33,8 @@ The aim of the milestone is to come up with a simple application which user can 
 | Yunus Emre Demirci |  |
 | Berke Esmer | <ul><li>Created the base classes of Android application</li><li>Implemented Login and Register Fragments</li><li>The application is connected to the API.</li></ul> |
 | Emre Koç |  |
-| Yunus Ege Saygılı |  |
+| Yunus Ege Saygılı | <ul><li>Implemented the Sign Up and Login APIs with backend team.</li>
+<li>Created the necessary table(s) in the database.</li></ul> |
 
 ## Related requirements
 
