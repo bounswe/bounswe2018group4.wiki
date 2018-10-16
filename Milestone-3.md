@@ -36,6 +36,11 @@ The aim of the milestone is to come up with a simple application which user can 
 | Yunus Ege Saygılı | <ul><li>Implemented the Sign Up and Login APIs with backend team.</li><li>Created the necessary table(s) in the database.</li></ul> |
 
 ## Related requirements
+### 1.1. Login & Registration
+* **1.1.1.** Guest User shall be able to sign up.
+* **1.1.2.** Guest User shall register with a unique handle.
+* **1.1.3.** Registered User shall be able to login to their accounts.
+
 
 ## Project plan
 See [project plan for CMPE451](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_451.pdf).
