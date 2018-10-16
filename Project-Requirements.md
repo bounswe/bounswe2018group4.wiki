@@ -29,78 +29,54 @@
 > **Browser**: A computer program with a graphical user interface for displaying HTML files, used to navigate the World Wide Web.  
 > **Follow** : An action to get news about another user. If a user follows another one, his/her memories will be showed on homepage.
 
-
 # 1. Functional Requirements
-> ## 1.1. User Requirements 
-* ### 1.1.1. Guest User
-  * **1.1.1.1.** Guest Users shall be able to see and browse accounts.
-  * **1.1.1.2.** Guest Users shall be able to search for memories.
-  * **1.1.1.3.** Guest Users shall be able to see memories.
-    * **1.1.1.3.1.** Guest Users should be able to see annotations, comments and number of likes on a memory.
-  * **1.1.1.4. Registration**
-    * **1.1.1.4.1.** Guest Users shall be able to sign up.
-    * **1.1.1.4.1.** Users shall register with a unique handle.
-* ### 1.1.2 Registered User
-  * **1.1.2.1.** Registered Users shall be able to login to their accounts.
-  * **1.1.2.2. Profile Customization** 
-    * **1.1.2.2.1.** Registered Users should be able to set their profile pictures.
-    * **1.1.2.2.2.** Registered Users should be able to set their header pictures.
-    * **1.1.2.2.3.** Registered Users should be able to add a description to their profile pages.
-    * **1.1.2.2.4.** Registered Users should be able to write their birth info.
-  * **1.1.2.3.** Registered Users shall be able to see and browse accounts.
-    * **1.1.2.3.1.** Registered Users should be able to follow another account.
-  * **1.1.2.4.** Registered Users shall be able to search for memory items.
-    * **1.1.2.4.1.** Registered Users shall be able to search by text.
-    * **1.1.2.4.2.** Registered Users should be able to search by location.
-    * **1.1.2.4.3.** Registered Users should be able to search by mentioned time. 
-  * **1.1.2.5. Memory Items and Memories**
-    * **1.1.2.5.1.** Registered Users shall be able to see memories.
-    * **1.1.2.5.2.** Registered Users shall be able to post memories.
-      * **1.1.2.5.2.1** The user shall be able to add a description to the memory.
-      * **1.1.2.5.2.2** The user shall be able to add a story to the memory.
-      * **1.1.2.5.2.3** The user shall be able to add a mentioned time to the memory.
-      * **1.1.2.5.2.4** The user shall be able to add a location to the memory.
-      * **1.1.2.5.2.5** The user shall be able to add multimedia to the memory.
-      * **1.1.2.5.2.6** The user shall be able to add tags to the memory.
-    * **1.1.2.5.3.** Registered Users shall be able to annotate a story, a description or multimedia. 
-      * **1.1.2.5.3.** Multimedia contents shall be viewed within page.   
-    * **1.1.2.5.4.** Registered Users shall be able to see annotations, comments and number of likes on a memory.
-    * **1.1.2.5.5.** Registered Users shall be able to leave a comment on memories.
-    * **1.1.2.5.6.** Registered Users shall be able to like memories.
-  * **1.1.2.6** Registered Users shall be able to see recommendations.
-  * **1.1.2.7 Homepage**
-    * **1.1.2.7.1** Registered Users shall be able to view a pinned map. 
-    * **1.1.2.7.1** Registered Users shall be able to view recent posts. 
-    * **1.1.2.7.1** Registered Users shall be able to view trending posts.
-  * **1.1.2.8. Account Customization**
-    * **1.1.2.8.1** Registered Users shall be able to change their e-mail addresses.
-    * **1.1.2.8.2** Registered Users shall be able to change their passwords.
-    * **1.1.2.8.3** Registered Users shall be able to change their usernames.   
-* ### 1.1.3 Admin
-  * **1.1.3.1** Admins shall be able to delete content.
-    * **1.1.3.1.1.** Admins shall be able to delete memories.
-    * **1.1.3.1.2.** Admins should be able to delete comments.
-    * **1.1.3.1.3.** Admins should be able to delete annotations.
-  * **1.1.3.2** Admins shall be able to ban or delete accounts.
-
-> ## 1.2. The System Requirements
-* ### 1.2.1. API
-  * **1.2.1.1.** System shall use Google Maps API to view the pinned map.
-* ### 1.2.2. Database
-  * **1.2.2.1.** System shall have a Database to keep all the data about posts.
-* ### 1.2.3. Recommendations
-  * **1.2.3.1.** System shall be able to give recommendations about related content to the user.
-    * **1.2.3.1.1.** User shall be able to see user related recommendations.
-    * **1.2.3.1.2.** User shall be able to see post related recommendations.
-* ### 1.2.4. Types of Users
-  * **1.2.4.1.** System shall have different types of users
-    * **1.2.4.1.1.** System shall have Admin to moderate the posts.
-    * **1.2.4.1.2.** System shall have Users to generate new posts.
-    * **1.2.4.1.3.** System shall have Guest to view existing content to the visitor.
-* ### 1.2.5. Posts and Annotation
-  * **1.2.5.1.** System shall allow users to annotate images or texts which will be used for further enhancements to the system.
-  * **1.2.5.2.** System should decide on the sorting order of comments based on the likes.
-  * **1.2.5.3.** System shall require information about the posts.
+## 1.1. Login & Registration
+* **1.1.1.** Guest User shall be able to sign up.
+* **1.1.2.** Guest User shall register with a unique handle.
+* **1.1.3.** Registered User shall be able to login to their accounts.
+## 1.2. Search
+* **1.2.1.** Users shall be able to search memories.
+   * **1.2.1.1.** Users shall be able to search by text.
+   * **1.2.1.2.** Users shall be able to search by location.
+   * **1.2.1.3.** Users shall be able to search by mentioned time.
+   * **1.2.1.4.** Users shall be able to search by tag.
+   * **1.2.1.5.** Users shall be able to search by posting time.
+* **1.2.2.** Users shall be able to search users by username.
+## 1.3. Follow
+* **1.3.1.** Registered user should be able to follow another registered user’s account.
+* **1.3.2.** User should be able to view the list of followers of any registered user.
+* **1.3.3.** User should be able to view the list of followings of any registered user.
+## 1.4. Recommendation
+* **1.4.1.** Registered user shall be able to see user based recommendations.
+* **1.4.2.** Registered user shall be able to see trending post based recommendations.
+## 1.5. Post (Memory)
+* **1.5.1.** Comment & Like
+   * **1.5.1.1.** Comment
+      * **1.5.1.1.1.** User should be able to comment on memories.
+      * **1.5.1.1.2.** User should be able to add subcomments on comments.
+      * **1.5.1.1.3.** User should be able to add multimedia items in comments.
+   * **1.5.1.2.** Like 
+      * **1.5.1.2.1.** User should be able to like posts.
+      * **1.5.1.2.2.** User should be able to like comments.
+      * **1.5.1.2.3.** User should be able to see the number of likes of a post or comment.
+* **1.5.2.** Annotation
+   * **1.5.2.1.** Annotations must be compliant with The W3C Web Annotation Model.
+   * **1.5.2.2.** Any part of the images or the texts that a post contains shall be annotatable.
+   * **1.5.2.3.** Any part of the texts that a comment contains shall be annotatable.
+* **1.5.3.** Memory Item
+   * **1.5.3.1.** Story
+      * **1.5.3.1.1.** Registered user shall be able to add a story to the memory.
+   * **1.5.3.2.** Title
+      * **1.5.3.2.1.** Registered user shall be able to add a title to the memory.
+   * **1.5.3.3.** Location
+      * **1.5.3.3.1.** Registered  user shall be able to add a location to the memory.
+   * **1.5.3.4.** Time
+      * **1.5.3.4.1.** Registered user shall be able to add a mentioned time to the memory.
+   * **1.5.3.5.** Multimedia
+      * **1.5.3.5.1.** Registered user should be able to add multimedia to the memory as a memory item.
+      * **1.5.3.5.2.** Multimedia contents should be viewed within the page or as a link
+   * **1.5.3.6.** Tag
+      * **1.5.3.6.1.** Registered user shall be able to add tags to the memory.
 
 # 2.Non-Functional Requirements
 * ## 2.1. Performance
@@ -118,7 +94,7 @@
     * **2.3.2.1.** It shall be compatible with Google Chrome v60.0.3112 or higher.
     * **2.3.2.2.** It shall be compatible with Mozilla Firefox v56.0 or higher.
     * **2.3.2.3.** It shall be compatible with Safari v11.0 or higher.
-  * **2.3.3.** The system shall arrange the content size as compatible for different platforms.
+  * **2.3.3.** The system shall arrange the content size of the page as compatible for different screens.
 * ## 2.4. Reliability
   * **2.4.1.** The system runtime should be greater than %98 of the time.
   * **2.4.2.** A database structure shall be formed and used in the application.
@@ -132,5 +108,3 @@
 
 
 
-
-    
