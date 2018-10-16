@@ -1,8 +1,7 @@
 # Glossary
 > **Annotate**: Adding a footnote to any relevant information.  
 > **Browser**: A computer program with a graphical user interface for displaying HTML files, used to navigate the World Wide Web.  
-> **Comment**: Users ideas about relevant posts.
-> **Subcomment**: Users replies on some other comment.    
+> **Comment**: Users ideas about relevant posts.   
 > **Database**: A database is an organized collection of data.  
 > **Follow** : An action to get news about another user. If a user follows another one, his/her memories will be showed on homepage. 
 > **Guest User**: A person who can only browse the site.  
@@ -10,20 +9,21 @@
 > **Location**: Existence of the user whereby adding his/her geographical position.  
 > **Memory**: A post that consists of memory items.  
 > **Memory Item**: A text or multimedia related to a person's history or recollection.    
-> **Mentioned Time**: The time when the memory event took place or the time the memory is about. 
+> **Mentioned Time**: The time when the memory event took place or the time the memory is about.    
 > **Multimedia**: Any type of recorded file especially in the format of mp3 or mp4.  
 > **Pinned map**: The map which has pins about the posts and users' story.  
-> **Post**: The field that has a pinned map location and a story with detailed publish time, mentioned time and a tag. 
-> **Posting Time**: The time when the post is uploaded. It is a specific time. 
+> **Post**: The field that has a pinned map location and a story with detailed publish time, mentioned time and a tag.    
+> **Posting Time**: The time when the post is uploaded. It is a specific time.   
 > **Recommendation**: Tags will be used for recommendations to be adjusted for the user.  
 > **Registered User**: A person who can post, comment, like and annotate on any written subject on the page.  
 > **Response Time**: System's answer time to a request.  
-> **Story**: Every post has a story which tells us about the history related to the post. 
-> **System**: Operative background of the application which is hidden from the users. 
-> **System Runtime**: The amount of time which a system is up online.  
+> **Subcomment**: Users replies on some other comment.    
+> **Story**: Every post has a story which tells us about the history related to the post.   
+> **System**: Operative background of the application which is hidden from the users.    
+> **System Runtime**: The amount of time which a system is up online.    
 > **Tag**: The information that gives a general idea about the post. Tags are used to make relations between posts.  
-> **Trending Post**: A post that has popularity or has gained popularity recently.
-> **User**: Registered user or a guest user.   
+> **Trending Post**: A post that has popularity or has gained popularity recently.   
+> **User**: Registered user or a guest user.    
 > **Username**: A unique name belongs to a registered user.   
 
 # 1. Functional Requirements
