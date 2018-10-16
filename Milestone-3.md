@@ -27,7 +27,7 @@ The aim of the milestone is to come up with a simple application which user can 
 |---|---|
 | Dilara Gökay | <ul><li>Updated project plan using Project Libre</li><li>Initiated a simple login & signup page for frontend side of the project (without backend compatibility)</li></ul> |
 | Abdülkadir Aslan |  |
-| Yusuf Başpınar |  |
+| Yusuf Başpınar |  <ul><li>Worked with backend team to create Sign Up and Login APIs.</li><li>Changing Multimedia and tags field in the requirements.</li><li>Getting used to with Django and React to work in the future</li></ul>
 | Alaattin Kaan Cerrah |  |
 | Büşra Hilal Cirit | <ul><li>Updated project requirements according to feedback of the customer</li><li>Worked on frontend login & signup functions and made it compatible with backend.</li></ul> |
 | Yunus Emre Demirci |  |
