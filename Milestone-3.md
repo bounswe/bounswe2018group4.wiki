@@ -40,6 +40,12 @@ The aim of the milestone is to come up with a simple application which user can 
 * **1.1.1.** Guest User shall be able to sign up.
 * **1.1.2.** Guest User shall register with a unique handle.
 * **1.1.3.** Registered User shall be able to login to their accounts.
+### 2.3. Compatibility
+  * **2.3.1.** The application shall be compatible with Android 4.4 _(Kitkat)_ or upper versions (94.3% of Android devices).
+  * **2.3.2.** The system shall be compatible with different browsers.
+    * **2.3.2.1.** It shall be compatible with Google Chrome v60.0.3112 or higher.
+    * **2.3.2.2.** It shall be compatible with Mozilla Firefox v56.0 or higher.
+    * **2.3.2.3.** It shall be compatible with Safari v11.0 or higher.
 
 
 ## Project plan
