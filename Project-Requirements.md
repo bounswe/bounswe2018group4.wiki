@@ -1,33 +1,30 @@
 # Glossary
-> **Post**: The field that has a pinned map location and a story with detailed publish time, mentioned time and tag.  
-> **Guest User**: A person who can only browse the site.  
-> **Registered User**: A person who can post, comment, like and annotate on any written subject on the page.  
-> **Admin**: A person who manages the site and has all the privileges.  
-> **Profile Page**: The private page of the user.  
-> **Profile Picture**: A picture belongs to the user.  
-> **Header Picture**: A second picture which is covered back on the profile picture as in Facebook.  
-> **Profile Description**: A text which tells about the user and edited by the user.  
-> **Memory**: A post that consists of memory items.  
-> **Memory Item**: A text or multimedia related to a person's history or recollection.   
-> **Tag**: The information that gives a general idea about the post. Tags are used to make relations between posts.  
-> **Story**: Every post has a story which tells us about the history related to the post.  
-> **Description**: Information that gives general explanation about the post.  
-> **Mentioned Time**: The time when the memory event took place or the time the memory is about.  
-> **Recommendation**: Tags will be used for recommendations to be adjusted for the user.  
-> **Pinned map**: The map in which has pins about the posts and users' story.  
-> **Location**: Existence of the user whereby adding his/her geographical position.  
-> **Multimedia**: Picture, video or audio.  
-> **Annotate**: To footnote to any relevant information.  
-> **Comment**: Users ideas about relevant posts.  
-> **Homepage**: The root page in the application for users.  
-> **Ban**: A permanent suspension of a registered user.  
-> **System**: Operative background of the application which is hidden from the users.  
-> **Google Maps API**: Data gives you accurate real-time information for mapping, navigation and places. about relevant posts.  
-> **Database**: A database is an organized collection of data.  
-> **Response Time**: System's answer time to a request.  
-> **System Runtime**: The amount of time which a system is up online.  
+> **Annotate**: Adding a footnote to any relevant information.  
 > **Browser**: A computer program with a graphical user interface for displaying HTML files, used to navigate the World Wide Web.  
-> **Follow** : An action to get news about another user. If a user follows another one, his/her memories will be showed on homepage.
+> **Comment**: Users ideas about relevant posts.
+> **Subcomment**: Users replies on some other comment.    
+> **Database**: A database is an organized collection of data.  
+> **Follow** : An action to get news about another user. If a user follows another one, his/her memories will be showed on homepage. 
+> **Guest User**: A person who can only browse the site.  
+> **Homepage**: The root page in the application for users.  
+> **Location**: Existence of the user whereby adding his/her geographical position.  
+> **Memory**: A post that consists of memory items.  
+> **Memory Item**: A text or multimedia related to a person's history or recollection.    
+> **Mentioned Time**: The time when the memory event took place or the time the memory is about. 
+> **Multimedia**: Any type of recorded file especially in the format of mp3 or mp4.  
+> **Pinned map**: The map which has pins about the posts and users' story.  
+> **Post**: The field that has a pinned map location and a story with detailed publish time, mentioned time and a tag. 
+> **Posting Time**: The time when the post is uploaded. It is a specific time. 
+> **Recommendation**: Tags will be used for recommendations to be adjusted for the user.  
+> **Registered User**: A person who can post, comment, like and annotate on any written subject on the page.  
+> **Response Time**: System's answer time to a request.  
+> **Story**: Every post has a story which tells us about the history related to the post. 
+> **System**: Operative background of the application which is hidden from the users. 
+> **System Runtime**: The amount of time which a system is up online.  
+> **Tag**: The information that gives a general idea about the post. Tags are used to make relations between posts.  
+> **Trending Post**: A post that has popularity or has gained popularity recently.
+> **User**: Registered user or a guest user.   
+> **Username**: A unique name belongs to a registered user.   
 
 # 1. Functional Requirements
 ## 1.1. Login & Registration
