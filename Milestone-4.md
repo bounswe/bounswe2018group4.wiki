@@ -6,7 +6,13 @@ The aim of the milestone is to make sure that a registered user can create a pos
 ## Deliverables and Their Status
 | Task | Status |
 |---|---|
-| Create Post | Development |
+| Create post | Development |
+| Add story to post | Development |
+| Add title to post | Development |
+| Add location to post | Development |
+| Add time to post | Development |
+| Add multimedia to post | Development |
+| Add tag to post | Development |
 | Vote | Development |
 | Comment | Development |
 
