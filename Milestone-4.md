@@ -62,7 +62,7 @@ _Will be completed when we reach the milestone._
 See [project plan for CMPE451](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_451.pdf).
 
 ## Related issues
-See all issues which belong to [Milestone 4](https://github.com/bounswe/bounswe2018group4/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Milestone+IV%22).
+See all issues which belong to [Milestone 4](https://github.com/bounswe/bounswe2018group4/issues?utf8=✓&q=is%3Aissue+milestone%3A%22Milestone+IV%22+).
 
 ## Tools & managing project
 * Django for backend
