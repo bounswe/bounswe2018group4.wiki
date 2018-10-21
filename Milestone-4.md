@@ -1,3 +1,4 @@
+Date: 06.11.2018
 ## Objectives (Executive Summary)
 
 The aim of the milestone is to make sure that a registered user can create a post and a registered user can vote and/or comment a post.
