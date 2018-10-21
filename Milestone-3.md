@@ -1,3 +1,4 @@
+Date: 16.10.2018
 ## Objectives (Executive Summary)
 
 The aim of the milestone is to come up with a simple application which user can see a basic homepage, log in and sign up. These objectives also require well-defined requirements and a well-structured project plan. In addition, annotation-based user scenarios need to be written.
