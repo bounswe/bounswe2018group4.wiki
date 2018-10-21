@@ -30,6 +30,7 @@
 * [Milestone 1 - 12.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-1)
 * [Milestone 2 - 23.05.2018](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-2)
 * [Milestone 3 - 16.10.2018](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-3)
+* [Milestone 4 - 06.11.2018](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-4)
 
 ### Meeting Notes
 * [CMPE352 Meetings](https://github.com/bounswe/bounswe2018group4/wiki/CMPE352-Meetings)
