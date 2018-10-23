@@ -59,7 +59,7 @@ _Will be completed when we reach the milestone._
       * **1.5.3.6.1.** Registered user shall be able to add tags to the memory.
 
 ## Project plan
-See [project plan for CMPE451](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_451.pdf).
+See [project plan for CMPE451](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Plan/Project%20Plan%20451.pdf).
 
 ## Related issues
 See all issues which belong to [Milestone 4](https://github.com/bounswe/bounswe2018group4/issues?utf8=✓&q=is%3Aissue+milestone%3A%22Milestone+IV%22+).
