@@ -9,8 +9,8 @@ We had done a lot until we reach this milestone. All efforts that are put here s
 * [Creation of Wiki-page](https://github.com/bounswe/bounswe2018group4/wiki): The creation of the main page of our team.
 * [Project Description](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Description.pdf): A pdf file that describes the ultimate goal of our repository and all work.
 * [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements): The all necessary features and functions of our application.
-* [Project Plan of CMPE352](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_352.pdf): The plan of the design and control stage of development. It consists of requirements, planning, mockups, application diagrams and testing.
-* [Project Plan of CMPE451](https://drive.google.com/file/d/10DPIpDfJA-jGy0uRp8lTaKfDlUuaoHJK/view): The plan of the action stage of development. The phase we code, build and release the application.
+* [Project Plan of CMPE352](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Plan/Project%20Plan%20352.pdf): The plan of the design and control stage of development. It consists of requirements, planning, mockups, application diagrams and testing.
+* [Project Plan of CMPE451](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Plan/Project%20Plan%20451.pdf): The plan of the action stage of development. The phase we code, build and release the application.
 * [User Scenarios](https://github.com/bounswe/bounswe2018group4/wiki/User-Scenarios): The example use case scenarios of our application.
 * [Mock ups ](https://github.com/bounswe/bounswe2018group4/wiki/Mockups): The first design of the application. The main goal is to meet the requirements with some design.
 * [Issue Format Release](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format): Information on how should we open issues.
@@ -19,5 +19,4 @@ We had done a lot until we reach this milestone. All efforts that are put here s
 ***
 
 _Thanks to all members of team and their efforts, [Milestone 1](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-1) has been completed and all deliverables are published by the time of March 12th, 2018 !!_
-
 
