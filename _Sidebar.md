@@ -23,8 +23,8 @@
 ### Project Plan
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group4/wiki/Communication-Plan)
-* [Project Plan - CMPE352](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_352.pdf)
-* [Project Plan - CMPE451](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_451.pdf)
+* [Project Plan - CMPE352](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Plan/Project%20Plan%20352.pdf)
+* [Project Plan - CMPE451](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Plan/Project%20Plan%20451.pdf)
 
 ### Milestones
 * [Milestone 1 - 12.03.2018](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-1)
