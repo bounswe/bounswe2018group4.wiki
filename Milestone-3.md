@@ -50,7 +50,7 @@ The aim of the milestone is to come up with a simple application which user can 
 
 
 ## Project plan
-See [project plan for CMPE451](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_451.pdf).
+See [project plan for CMPE451](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Plan/Project%20Plan%20451.pdf).
 
 ## Related issues
 See all issues which belong to [Milestone 3](https://github.com/bounswe/bounswe2018group4/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A%22Milestone+III%22+).
