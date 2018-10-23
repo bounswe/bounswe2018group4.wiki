@@ -30,7 +30,7 @@
 * Our regular meeting time is selected as every Tuesday, 17.00
 * We have finalized our project requirements and project plan for the development.
    * [Project Requirements](https://github.com/bounswe/bounswe2018group4/wiki/Project-Requirements)
-   * [Project Plan](https://github.com/bounswe/bounswe2018group4/blob/master/resources/project_plan/Project_Plan_451.pdf)
+   * [Project Plan](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Project%20Plan/Project%20Plan%20451.pdf)
 * We have created three user scenarios for the annotation.
    * [Annotation Scenarios](https://github.com/bounswe/bounswe2018group4/wiki/Annotation-Scenarios)
 * Our development teams are formed. Here are the teams,
