@@ -6,14 +6,15 @@
 > **Follow** : An action to get news about another user. If a user follows another one, his/her memories will be showed on homepage.   
 > **Guest User**: A person who can only browse the site.  
 > **Homepage**: The root page in the application for users.  
-> **Location**: Existence of the user whereby adding his/her geographical position.  
+> **Location**: Existence of the user whereby adding his/her geographical position. This can be in any resolution. (e.g. A specific location, a path, coordinates...)
 > **Memory**: A post that consists of memory items.  
 > **Memory Item**: A text or multimedia related to a person's history or recollection.    
-> **Mentioned Time**: The time when the memory event took place or the time the memory is about.    
+> **Mentioned Time**: The time when the memory event took place or the time the memory is about. This can be in any resolution (e.g a specific date, 1950s...)   
 > **Multimedia**: Any type of recorded file especially in the format of mp3 or mp4.  
 > **Pinned map**: The map which has pins about the posts and users' story.  
 > **Post**: The field that has a pinned map location and a story with detailed publish time, mentioned time and a tag.    
 > **Posting Time**: The time when the post is uploaded. It is a specific time.   
+> **Popularity**: A post having more likes comparing the others in a recent time frame.
 > **Recommendation**: Tags will be used for recommendations to be adjusted for the user.  
 > **Registered User**: A person who can post, comment, like and annotate on any written subject on the page.  
 > **Response Time**: System's answer time to a request.  
@@ -44,7 +45,7 @@
 * **1.3.2.** User should be able to view the list of followers of any registered user.
 * **1.3.3.** User should be able to view the list of followings of any registered user.
 ## 1.4. Recommendation
-* **1.4.1.** Registered user shall be able to see user based recommendations.
+* **1.4.1.** Registered user shall be able to see tag based recommendations.
 * **1.4.2.** Registered user shall be able to see trending post based recommendations.
 ## 1.5. Post (Memory)
 * **1.5.1.** Comment & Like
@@ -58,7 +59,7 @@
       * **1.5.1.2.3.** User should be able to see the number of likes of a post or comment.
 * **1.5.2.** Annotation
    * **1.5.2.1.** Annotations must be compliant with The W3C Web Annotation Model.
-   * **1.5.2.2.** Any part of the images or the texts that a post contains shall be annotatable.
+   * **1.5.2.2.** A rectangular bound part of the images or any part of the texts that a post contains shall be annotatable.
    * **1.5.2.3.** Any part of the texts that a comment contains shall be annotatable.
 * **1.5.3.** Memory Item
    * **1.5.3.1.** Story
@@ -98,8 +99,7 @@
     * **2.4.2.1.** The system shall back up its database every week.
     * **2.4.2.2.** The system shall back up its database securely.
 * ## 2.5. Annotations
-  * **2.5.1.** The annotations shall be designed according to W3C format.
-  * **2.5.2.** The annotations shall be stored in JSON format.
+  * **2.5.1.** The annotations shall be designed according to W3C.   
 * ## 2.6. Accessibility
   * **2.6.1.** The system shall support "English" language.
 
