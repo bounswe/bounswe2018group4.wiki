@@ -41,6 +41,7 @@
 ### Customer Meeting Notes
 * [Customer Meeting 1 - 15.02.2018](https://github.com/bounswe/bounswe2018group4/wiki/Customer-Meeting-1)
 * [Customer Meeting 2 - 09.10.2018](https://github.com/bounswe/bounswe2018group4/wiki/Customer-Meeting-2)
+* [Customer Meeting 3 - 23.10.2018](https://github.com/bounswe/bounswe2018group4/wiki/Customer-Meeting-3)
 
 ### Homeworks
 * [Repository Research](https://github.com/bounswe/bounswe2018group4/wiki/Repository-Resarch)
