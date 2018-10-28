@@ -6,6 +6,8 @@
 
 ## Agenda
 * Republic day!
+* We should implement creating post functionality.
+* Should we implement logging out now?
 
 ## Discussions
 
