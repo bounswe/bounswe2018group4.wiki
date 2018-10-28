@@ -6,7 +6,6 @@
 
 ## Agenda
 * Republic day!
-* After the user logs in, s/he is able to see the login form again.
 
 ## Discussions
 
