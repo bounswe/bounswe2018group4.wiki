@@ -2,7 +2,7 @@
 
 ### Hayrettin Çetin
 _66 years old. Retired recently. Trying to find new activities to do in his free time_
-![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/hayrettin.jpg)
+![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/hayrettin.jpg)
 
 Hayrettin likes to relive his memories. He is a frequent user of Living History platform and logs in there. He searches for his friend’s profile. He views his memories and sees a memory which they have experienced together. He likes the memory and annotates to the story by clicking his name. He logs out afterwards.
 
