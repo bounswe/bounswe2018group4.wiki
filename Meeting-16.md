@@ -7,6 +7,7 @@
 * Büşra Hilal Cirit
 * Ege Saygılı
 * Dilara Gökay
+* Emre Koç
 
 ## Agenda
 * Republic day!
