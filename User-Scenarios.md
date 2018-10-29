@@ -2,13 +2,13 @@ Personas:
 
 1. Pelinsu Kare (Mobile)
    * 21 years old. Sophomore student at Galatasaray University. Typical social media addict that uses them only on mobile        platform.
-![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/pelinsu.jpeg)
+![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/pelinsu.jpeg)
 2. Ayşe Coşkun (Web)
    * 15 years old. Perfect high school student. Probable freshman student of Boğaziçi University.
-![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/ayşe.jpeg)
+![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/ayşe.jpeg)
 3. Hayrettin Çetin (Web)
    * 66 years old. Retired recently. Trying to find new activities to do in his free time
-![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/hayrettin.jpg)
+![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/hayrettin.jpg)
 
 User Stories:
 
