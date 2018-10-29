@@ -27,7 +27,7 @@
 <h6 align="left"> &bull; Displaying main page by retrieving popular memories </h6>
 <hr />
 <p align="left">
-<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/main_page.png" width="1000" >
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Sequence%20Diagrams/main_page.png" width="1000" >
   </a>
   </p>
 </td></tr></table>
@@ -38,7 +38,7 @@
 <h6 align="left"> &bull; Posting a memory </h6>
 <hr />
 <p align="left">
-<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/post_memory.png" width="1000" >
+<img src="https://github.com/bounswe/bounswe2018group4/blob/master/resources/Sequence%20Diagrams/post_memory.png" width="1000" >
   </a>
   </p>
 </td></tr></table>
