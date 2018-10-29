@@ -17,6 +17,7 @@
 ## Discussions
 
 ## TODO'S  
+* [Frontend] E-mail verification during login
 * [Frontend] Inline multimedia
 * [Frontend] Adjust time
 * [Frontend] Path location
