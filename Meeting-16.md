@@ -3,6 +3,10 @@
 **Location:** CMPE Student Lounge  
 
 ## Participants
+* Berke Esmer
+* Büşra Hilal Cirit
+* Ege Saygılı
+* Dilara Gökay
 
 ## Agenda
 * Republic day!
@@ -12,4 +16,7 @@
 
 ## Discussions
 
-## TODO'S
+## TODO'S  
+* [Frontend] Inline multimedia
+* [Frontend] Adjust time
+* [Frontend] Path location
