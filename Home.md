@@ -23,4 +23,4 @@ We are currently working on this repository for courses:
 
 ## Beavers
 
-![Meeting Photo](https://image.ibb.co/hU0hQn/Whats_App_Image_2018_02_12_at_12_24_47.jpg)
+![Meeting Photo](https://github.com/bounswe/bounswe2018group4/blob/master/resources/Group%20Photo.jpeg)
