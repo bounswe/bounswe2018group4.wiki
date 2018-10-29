@@ -1,5 +1,5 @@
 **Date:** 29.10.2018   
-**Time:** 13.00 - 14.00   
+**Time:** 14.00 - 15.00   
 **Location:** CMPE Student Lounge  
 
 ## Participants
@@ -7,6 +7,7 @@
 ## Agenda
 * Republic day!
 * We should implement creating post functionality.
+* It looks like some [issues](https://github.com/bounswe/bounswe2018group4/milestone/3) which belong to Milestone 3 are not closed yet, even though they are completed.
 * Should we implement logging out now?
 
 ## Discussions
