@@ -13,7 +13,7 @@
   * Multimedia will be inline (not attached)
 * During the demo, input fields should be reasonable (not "asdf")
 * Prioritize functionality over UI, however, the customer would like to see good UI during demo because you need to keep the attention.
-* You should prepare the presentation so as to receive the best feedback (_pretend to be Apple_).
+* You should prepare the presentation so as to receive the best feedback (_pretend to be Apple_ ツ).
 * You'll have 10 min for presentation.
 * If time & location is not ready yet, prepare some mockup and receive feedback.
 * One person should keep track of the feedback of customers (eg. oral or facial).
