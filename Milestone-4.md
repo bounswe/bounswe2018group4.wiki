@@ -1,4 +1,5 @@
-Date: 06.11.2018
+# Date: 30.11.2018
+
 ## Objectives (Executive Summary)
 
 The aim of the milestone is to make sure that a registered user can create a post and a registered user can vote and/or comment a post.
@@ -6,18 +7,33 @@ The aim of the milestone is to make sure that a registered user can create a pos
 ## Deliverables and Their Status
 | Task | Status |
 |---|---|
-| Create post | Development |
-| Add story to post | Development |
-| Add title to post | Development |
-| Add location to post | Development |
-| Add time to post | Development |
-| Add multimedia to post | Development |
-| Add tag to post | Development |
-| Vote | Development |
-| Comment | Development |
+| Create post | Partially Done*(1) |
+| Add story to post | Done |
+| Add title to post | Done |
+| Add location to post | Partially Done*(2) |
+| Add time to post | Partially Done*(3) |
+| Add multimedia to post | Done |
+| Add tag to post | Done |
+| Vote | WIP |
+| Comment | WIP |
+
+* WIP: Work in Progress
+* (1): In the android part, the application is not connected to the API regarding creating the post.
+* (2): The location is only a value of string at the moment. It doesn't have any constraint or resolution.
+* (3): The time is only a value of string at the moment. It doesn't have ant constraint or resolution.
 
 ## Evaluation of Status of Deliverables
-_Will be completed when we reach the milestone._
+Overall, we were not quite successful reaching in this milestone. Unfortunately, some of the tasks are partially completed and over due since we have not been able to predict the obstacles in front of us whilst developing.
+
+* **Create post:** 
+* **Add story to post:**
+* **Add title to post:**
+* **Add location to post:**
+* **Add time to post:**
+* **Add multimedia to post:**
+* **Add tag to post:**
+* **Vote:**
+* **Comment:**
 
 ## Coding work done by each team member
 | Team member | Work done |
@@ -28,7 +44,7 @@ _Will be completed when we reach the milestone._
 | Alaattin Kaan Cerrah |  |
 | Büşra Hilal Cirit |  |
 | Yunus Emre Demirci |  |
-| Berke Esmer |  |
+| Berke Esmer | <ul><li>Implemented the homepage of memories (feed)</li><li>Implemented the creating post page</li><li>Design of the both pages</li><li>Creating user stories & dummy data to test functionalities</li></ul> |
 | Emre Koç |  |
 | Yunus Ege Saygılı |  |
 
@@ -71,3 +87,4 @@ See all issues which belong to [Milestone 4](https://github.com/bounswe/bounswe2
 * Java for programming in Android.
 * Python for development of frontend and backend.
 * HTML & CSS for frontend
+* Postman to test API.
