@@ -18,7 +18,6 @@
 * We are going to close the issues that belong to old milestones since they are done.
 * We talked on the design of our creating post page and feed page.
 * We talked on the back structure of our application regarding memory.
-* We are not implementing log out at the moment but it will be implemented in the next milestone.
 
 ## TODO'S  
 * [Frontend] E-mail verification after registration
