@@ -4,6 +4,8 @@
 
 The aim of the milestone is to make sure that a user can register, a registered user can login, a registered user can create a post. These objectives also require well-defined requirements and a well-structured project plan. In addition, annotation-based user scenarios need to be written.
 
+[Customer presentation](https://docs.google.com/presentation/d/16O_p8fs8ZK8i28Fn_mP0Z0tWY3NVjkz6oRbUV_jQ9gk/edit?usp=sharing) consists of screenshots and demo videos. Please download the videos if you'd like to watch them.
+
 Please note that this milestone synthesises two team milestones: Milestone 3 and Milestone 4. However, Milestone 4 is on 11.06.2018 so Customer Milestone 1 does not consist of every deliverable in Milestone 4.
 
 ## Deliverables and Their Status
@@ -16,39 +18,33 @@ Please note that this milestone synthesises two team milestones: Milestone 3 and
 | Login Form | Done |
 | Sign Up Form | Done |
 | Compatibility of above three in Android, Frontend and Backend parts. | Done |
-| Create post | Partially Done*(1) |
+| Create post | Partially Done |
 | Add story to post | Done |
 | Add title to post | Done |
-| Add location to post | Partially Done*(2) |
-| Add time to post | Partially Done*(3) |
+| Add location to post | Partially Done |
+| Add time to post | Partially Done |
 | Add multimedia to post | Done |
 | Add tag to post | Done |
-| Vote | WIP |
-| Comment | WIP |
-
-* WIP: Work in Progress
-* (1): In the android part, the application is not connected to the API regarding creating the post.
-* (2): The location is only a value of string at the moment. It doesn't have any constraint or resolution.
-* (3): The time is only a value of string at the moment. It doesn't have ant constraint or resolution.
+| Vote | Partially Done |
+| Comment | Partially Done |
 
 ## Evaluation of Status of Deliverables
-* **Review of project requirements** : Our customer has asked us to review and improve the project requirements we have come up so far. They were not really good structured and there were some unnecessary parts. We have came up with the final version of it.
+* **Review of project requirements** : Our customers have asked us to review and improve the project requirements we have come up so far. They were not really good structured and there were some unnecessary parts. We have came up with the final version of it.
 * **Project plan update** : We created our new project plan for the development process stage by stage.
 * **Annotation based user scenarios** : We had been assigned with this homework. It was to create user stories giving examples of usage of annotations.
-* **Basic Homepage** : For all three platforms, we created a basic homepage to welcome the user. This page has only functional properties right now. (No CSS design.)
-* **Login Form** : For all three platforms, we have a login form/activity for user to enter to the system. This page has only functional properties right now. (No CSS design.)
-* **Register Form** : For all three platforms, we have a register form/activity for user to register to the system. This page has only functional properties right now. (No CSS design.)
-* **Compatibility of above three in Android, Frontend and Backend parts** : The backend API is connected to both Android an Frontend platforms.
-
+* **Basic Homepage** : For all three platforms, we created a basic homepage to welcome the user. This page consists of feed, log out option and creating a new post. We used Material UI to improve user interface of this page.
+* **Login Form** : For all three platforms, we have a login form/activity for user to enter to the system. User receives a user friendly warning if his/her e-mail and password do not match. We used Material UI to improve user interface of this page.
+* **Register Form** : For all three platforms, we have a register form/activity for user to register to the system. User receives a user friendly warning if s/he enters an invalid e-mail (eg. without @) or a password shorter than 7 characters or a password which does not consists of both letters and numbers or taken e-mail or taken username. User receives e-mail after registration in order to verify his/herself. We used Material UI to improve user interface of this page.
 * **Create post:** 
-* **Add story to post:**
-* **Add title to post:**
-* **Add location to post:**
-* **Add time to post:**
-* **Add multimedia to post:**
-* **Add tag to post:**
-* **Vote:**
-* **Comment:**
+* **Add story to post:** 
+* **Add title to post:** For both Android and web, user can give a title to his/her memory.
+* **Add location to post:**  For both Android and web, user can give a location to his/her memory. Input is taken as string. It doesn't have any constraint or resolution.
+* **Add time to post:** For both Android and web, user can add an exact time (date&hour) or decade. In the future, user should be able see more time selection options.
+* **Add multimedia to post:** For both Android and web, user can add multimedia. It should be inline in web part in the future.
+* **Add tag to post:** For both Android and web, user can add one or more tags to the memory.
+* **Vote:** For both Android and web, user can vote but this part is not connected to backend.
+* **Comment:** For Android, user can comment but this part is not connected to backend.
+* **Compatibility of above three in Android, Frontend and Backend parts** : The backend API is connected to both Android an Frontend platforms except creating post.
 
 ## Coding work done by each team member
 | Team member | Work done |
