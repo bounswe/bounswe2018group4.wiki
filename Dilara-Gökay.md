@@ -1,5 +1,5 @@
 ### About Me
-Hi, I'm Dilara! I am a Junior Computer Engineering student at Bogazici University.
+Hi, I'm Dilara! I am a Senior Computer Engineering student at Bogazici University.
 
 I was a student assistant in CMPE150(Introduction to Computing) course.
 
