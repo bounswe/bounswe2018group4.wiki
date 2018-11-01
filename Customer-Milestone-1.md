@@ -4,7 +4,7 @@
 
 The aim of the milestone is to make sure that a user can register, a registered user can login, a registered user can create a post. These objectives also require well-defined requirements and a well-structured project plan. In addition, annotation-based user scenarios need to be written.
 
-Please note that this milestone consists of two team milestones: Milestone 3 and Milestone 4. However, Milestone 4 is on 11.06.2018 so Customer Milestone 1 does not consist of every deliverable in Milestone 4.
+Please note that this milestone synthesises two team milestones: Milestone 3 and Milestone 4. However, Milestone 4 is on 11.06.2018 so Customer Milestone 1 does not consist of every deliverable in Milestone 4.
 
 ## Deliverables and Their Status
 | Task | Status |
