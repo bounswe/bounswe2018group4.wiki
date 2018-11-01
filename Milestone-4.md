@@ -46,7 +46,7 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 | Yunus Emre Demirci |  |
 | Berke Esmer | <ul><li>Implemented the homepage of memories (feed)</li><li>Implemented the creating post page</li><li>Design of the both pages</li><li>Creating user stories & dummy data to test functionalities</li></ul> |
 | Emre Koç | <ul><li>Completed the email verification</li><li>Tried to deploy Django API</li></ul> |
-| Yunus Ege Saygılı |  |
+| Yunus Ege Saygılı |  <ul><li>Worked on memmory(post) creation</li></ul> |
 
 ## Related requirements
 ### 1.5. Post (Memory)
