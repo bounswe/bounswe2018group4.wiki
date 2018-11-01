@@ -31,7 +31,7 @@ The aim of the milestone is to come up with a simple application which user can 
 | Yusuf Başpınar |  <ul><li>Worked with backend team to create Sign Up and Login APIs.</li><li>Changing few fields in the requirements.</li></ul>
 | Alaattin Kaan Cerrah |  |
 | Büşra Hilal Cirit | <ul><li>Updated project requirements according to feedback of the customer</li><li>Worked on frontend login & signup functions and made it compatible with backend.</li></ul> |
-| Yunus Emre Demirci |  |
+| Yunus Emre Demirci | <ul><li>Worked with Android team to create Login and Register Fragments.</li><li>Changing some requirement fields.</li></ul>  |
 | Berke Esmer | <ul><li>Created the base classes of Android application</li><li>Implemented Login and Register Fragments</li><li>The application is connected to the API.</li></ul> |
 | Emre Koç | <ul><li>Setup the basis of django project</li><li>Create an app named login in our django project</li><li>Download the requirement libraries</li></ul> |
 | Yunus Ege Saygılı | <ul><li>Implemented the Sign Up and Login APIs with backend team.</li><li>Created the necessary table(s) in the database.</li></ul> |
