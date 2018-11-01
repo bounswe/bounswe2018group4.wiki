@@ -45,7 +45,7 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 | Büşra Hilal Cirit |  |
 | Yunus Emre Demirci |  |
 | Berke Esmer | <ul><li>Implemented the homepage of memories (feed)</li><li>Implemented the creating post page</li><li>Design of the both pages</li><li>Creating user stories & dummy data to test functionalities</li></ul> |
-| Emre Koç |  |
+| Emre Koç | <ul><li>Completed the email verification</li><li>Tried to deploy Django API</li></ul> |
 | Yunus Ege Saygılı |  |
 
 ## Related requirements
