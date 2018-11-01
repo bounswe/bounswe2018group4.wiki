@@ -40,7 +40,7 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 |---|---|
 | Dilara Gökay |  |
 | Abdülkadir Aslan |  |
-| Yusuf Başpınar | <ul><li>Tested the API to see if it is working correctly.</li><li>Implemented the basic infrastructure of the memory.</li></ul>|
+| Yusuf Başpınar | <ul><li>Tested the API to see if it is working correctly.</li><li>Implemented the basic infrastructure of the post.</li></ul>|
 | Alaattin Kaan Cerrah |  |
 | Büşra Hilal Cirit |  |
 | Yunus Emre Demirci |  |
