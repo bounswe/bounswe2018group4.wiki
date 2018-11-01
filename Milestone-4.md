@@ -42,7 +42,7 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 | Abdülkadir Aslan |  |
 | Yusuf Başpınar | <ul><li>Tested the API to see if it is working correctly.</li><li>Implemented the basic infrastructure of the post.</li></ul>|
 | Alaattin Kaan Cerrah |  |
-| Büşra Hilal Cirit |  |
+| Büşra Hilal Cirit | <ul><li>Added some alert errors on login and signup pages. </li></li><li>Added check mail and password functions.</li><li>Created a base page for post memory page.</li></ul> |
 | Yunus Emre Demirci |  |
 | Berke Esmer | <ul><li>Implemented the homepage of memories (feed)</li><li>Implemented the creating post page</li><li>Design of the both pages</li><li>Creating user stories & dummy data to test functionalities</li></ul> |
 | Emre Koç | <ul><li>Completed the email verification</li><li>Tried to deploy Django API</li></ul> |
