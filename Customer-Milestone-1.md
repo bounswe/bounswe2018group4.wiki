@@ -4,7 +4,7 @@
 
 The aim of the milestone is to make sure that a user can register, a registered user can login, a registered user can create a post. These objectives also require well-defined requirements and a well-structured project plan. In addition, annotation-based user scenarios need to be written.
 
-[Customer presentation](https://docs.google.com/presentation/d/16O_p8fs8ZK8i28Fn_mP0Z0tWY3NVjkz6oRbUV_jQ9gk/edit?usp=sharing) consists of screenshots and demo videos. Please download the videos if you'd like to watch them.
+[Customer presentation](https://docs.google.com/presentation/d/16O_p8fs8ZK8i28Fn_mP0Z0tWY3NVjkz6oRbUV_jQ9gk/edit?usp=sharing) includes screenshots and demo videos. Please download the videos if you'd like to watch them.
 
 Please note that this milestone synthesises two team milestones: Milestone 3 and Milestone 4. However, Milestone 4 is on 11.06.2018 so Customer Milestone 1 does not consist of every deliverable in Milestone 4.
 
