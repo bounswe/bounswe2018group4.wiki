@@ -35,8 +35,6 @@ Please note that this milestone synthesises two team milestones: Milestone 3 and
 * **Basic Homepage** : For all three platforms, we created a basic homepage to welcome the user. This page consists of feed, log out option and creating a new post. We used Material UI to improve user interface of this page.
 * **Login Form** : For all three platforms, we have a login form/activity for user to enter to the system. User receives a user friendly warning if his/her e-mail and password do not match. We used Material UI to improve user interface of this page.
 * **Register Form** : For all three platforms, we have a register form/activity for user to register to the system. User receives a user friendly warning if s/he enters an invalid e-mail (eg. without @) or a password shorter than 7 characters or a password which does not consists of both letters and numbers or taken e-mail or taken username. User receives e-mail after registration in order to verify his/herself. We used Material UI to improve user interface of this page.
-* **Create post:** 
-* **Add story to post:** 
 * **Add title to post:** For both Android and web, user can give a title to his/her memory.
 * **Add location to post:**  For both Android and web, user can give a location to his/her memory. Input is taken as string. It doesn't have any constraint or resolution.
 * **Add time to post:** For both Android and web, user can add an exact time (date&hour) or decade. In the future, user should be able see more time selection options.
