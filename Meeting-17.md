@@ -19,6 +19,6 @@
 * [Frontend] Creation of profile page and connection with backend -> Kaan
 * [Frontend] Create post form, feed and  connection with backend -> Dilara
 * [Backend] Like, comment, show post, get profile information
-* [Android] Connection with backend, creation of profile page
+* [Android] Connection with backend, creation of profile page, tab
 
 _All deadlines are set to Sunday, 23.55._
