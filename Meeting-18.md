@@ -14,10 +14,10 @@
 ## TODO'S  
 * [Backend & Android] Open issue
 * [Everyone] Search annotation
-* [Frontend & Android] Profile page view & edit 
+* [Frontend & Android] Profile page view & edit (Büşra Hilal Cirit)
 * [Frontend & Backend & Android] Create post
 * [Frontend & Backend & Android] Show post
 * [Frontend & Backend] Reminder to e-mail verification
-* [Frontend] Redirect user to a page where e-mail verification is confirmed
+* [Frontend] Redirect user to a page where e-mail verification is confirmed (Büşra Hilal Cirit)
 * [Android] Limit number of multimedia to 3
 * [Frontend] Add 4th story
