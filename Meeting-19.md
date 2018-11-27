@@ -1,4 +1,8 @@
-# TODOs
+**Date:** 27.11.2018   
+**Time:** 14.30 - 15.00   
+**Location:** CMPE Student Lounge  
+
+## TODOs
 * Deploy frontend -> Büşra
 * Create post page should be compatible with new UI -> Dilara
 * View post at home page -> Kaan
