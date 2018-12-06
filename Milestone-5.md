@@ -44,7 +44,11 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 | Yunus Emre Demirci |<ul><li>Working on comment a memory </li></ul>|
 | Berke Esmer | <ul><li>Implemented the API connection functions for creating a memory.</li><li>Implemented the API connection functions for viewing memory feed. </li><li>Implemented the API connection functions for viewing profile page.</li><li>Creating dummy data to test functionalities</li></ul>|
 | Emre Koç | |
-| Yunus Ege Saygılı | |
+| Yunus Ege Saygılı | <ul><li>Edited the user table.</li>
+<li>Implemented the follow feature.</li>
+<li>Implemented profile photos for registered users.</li>
+<li>Implemented the Homepage feature.</li>
+<li>Working on search and recommendations.</li></ul>|
 
 ## Related requirements
 ## 1.5. Post (Memory)
