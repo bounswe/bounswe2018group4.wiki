@@ -37,7 +37,7 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 | Team member | Work done |
 |---|---|
 | Dilara Gökay |  |
-| Abdülkadir Aslan |  |
+| Abdülkadir Aslan | <ul><li>Working on Edit profile functionalities.</li></ul> |
 | Yusuf Başpınar | |
 | Alaattin Kaan Cerrah |  |
 | Büşra Hilal Cirit | |
