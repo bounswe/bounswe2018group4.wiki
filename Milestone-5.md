@@ -36,7 +36,7 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 ## Coding work done by each team member
 | Team member | Work done |
 |---|---|
-| Dilara Gökay | <ul><li>Resolved an authentication issue occuring login.</li><li>Added team logo as favicon.</li><li>Integrated create post functionality with Material UI and connected to backend.</li><li>Added navigation bar.</li><li>Prepared scenario for customer demo.</li></ul> |
+| Dilara Gökay | <ul><li>Resolved an authentication issue occuring during login.</li><li>Added team logo as favicon.</li><li>Integrated create post functionality with Material UI and connected to backend.</li><li>Added navigation bar.</li><li>Prepared scenario for customer demo.</li></ul> |
 | Abdülkadir Aslan | <ul><li>Working on Edit profile functionalities.</li></ul> |
 | Yusuf Başpınar | |
 | Alaattin Kaan Cerrah |  |
