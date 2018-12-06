@@ -40,7 +40,7 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 | Abdülkadir Aslan | <ul><li>Working on Edit profile functionalities.</li></ul> |
 | Yusuf Başpınar | |
 | Alaattin Kaan Cerrah |  |
-| Büşra Hilal Cirit | |
+| Büşra Hilal Cirit | <ul><li>Created profile page and implemented API connection for show profile page function.</li><li>Integrated Material UI Kit to old version of Frontend therefore changed login and register pages.</li><li>Connected login and register page to the backend.</li></ul>|
 | Yunus Emre Demirci |<ul><li>Working on comment a memory </li></ul>|
 | Berke Esmer | <ul><li>Implemented the API connection functions for creating a memory.</li><li>Implemented the API connection functions for viewing memory feed. </li><li>Implemented the API connection functions for viewing profile page.</li><li>Creating dummy data to test functionalities</li></ul>|
 | Emre Koç | |
