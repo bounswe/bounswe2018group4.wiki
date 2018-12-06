@@ -43,7 +43,7 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 | Büşra Hilal Cirit | <ul><li>Created profile page and implemented API connection for show profile page function.</li><li>Integrated Material UI Kit to old version of Frontend therefore changed login and register pages.</li><li>Connected login and register page to the backend.</li></ul>|
 | Yunus Emre Demirci |<ul><li>Working on comment a memory </li></ul>|
 | Berke Esmer | <ul><li>Implemented the API connection functions for creating a memory.</li><li>Implemented the API connection functions for viewing memory feed. </li><li>Implemented the API connection functions for viewing profile page.</li><li>Creating dummy data to test functionalities</li></ul>|
-| Emre Koç | <ul><li>Upload post media and relate these media with the create post. </li><li>Adding get user profile and edit . </li><li>Upload user profile photo and edit. </li><li>List basic homepage information for registered user . </li></ul> |
+| Emre Koç | <ul><li>Upload post media and relate these media with the create post. </li><li>Adding get user profile and edit . </li><li>List basic homepage information for registered user . </li></ul> |
 | Yunus Ege Saygılı | <ul><li>Edited the user table.</li><li>Implemented the follow feature.</li><li>Implemented profile photos for registered users.</li><li>Implemented the Homepage feature.</li><li>Working on search and recommendations.</li></ul>|
 
 ## Related requirements
