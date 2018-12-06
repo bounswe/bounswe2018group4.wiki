@@ -41,7 +41,7 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 | Yusuf Başpınar | |
 | Alaattin Kaan Cerrah |  |
 | Büşra Hilal Cirit | |
-| Yunus Emre Demirci |  |
+| Yunus Emre Demirci |<ul><li>Working on comment a memory </li></ul>|
 | Berke Esmer | <ul><li>Implemented the API connection functions for creating a memory.</li><li>Implemented the API connection functions for viewing memory feed. </li><li>Implemented the API connection functions for viewing profile page.</li><li>Creating dummy data to test functionalities</li></ul>|
 | Emre Koç | |
 | Yunus Ege Saygılı | |
