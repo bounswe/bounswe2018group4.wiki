@@ -36,7 +36,7 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 ## Coding work done by each team member
 | Team member | Work done |
 |---|---|
-| Dilara Gökay |  |
+| Dilara Gökay | <ul><li>Resolved an authentication issue occuring login.</li><li>Added team logo as favicon.</li><li>Integrated create post functionality with Material UI and connected to backend.</li><li>Added navigation bar.</li><li>Prepared scenario for customer demo.</li></ul> |
 | Abdülkadir Aslan | <ul><li>Working on Edit profile functionalities.</li></ul> |
 | Yusuf Başpınar | |
 | Alaattin Kaan Cerrah |  |
@@ -47,6 +47,30 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 | Yunus Ege Saygılı | |
 
 ## Related requirements
+## 1.5. Post (Memory)
+* **1.5.1.** Comment & Like
+   * **1.5.1.1.** Comment
+      * **1.5.1.1.1.** User should be able to comment on memories.
+      * **1.5.1.1.2.** User should be able to add subcomments on comments.
+      * **1.5.1.1.3.** User should be able to add multimedia items in comments.
+   * **1.5.1.2.** Like 
+      * **1.5.1.2.1.** User should be able to like posts.
+      * **1.5.1.2.2.** User should be able to like comments.
+      * **1.5.1.2.3.** User should be able to see the number of likes of a post or comment.
+* **1.5.3.** Memory Item
+   * **1.5.3.1.** Story
+      * **1.5.3.1.1.** Registered user shall be able to add a story to the memory.
+   * **1.5.3.2.** Title
+      * **1.5.3.2.1.** Registered user shall be able to add a title to the memory.
+   * **1.5.3.3.** Location
+      * **1.5.3.3.1.** Registered  user shall be able to add a location to the memory.
+   * **1.5.3.4.** Time
+      * **1.5.3.4.1.** Registered user shall be able to add a mentioned time to the memory.
+   * **1.5.3.5.** Multimedia
+      * **1.5.3.5.1.** Registered user should be able to add multimedia to the memory as a memory item.
+      * **1.5.3.5.2.** Multimedia contents should be viewed within the page or as a link
+   * **1.5.3.6.** Tag
+      * **1.5.3.6.1.** Registered user shall be able to add tags to the memory.
 
 ## Related issues
 See all issues which belong to [Milestone 5](https://github.com/bounswe/bounswe2018group4/milestone/5).
