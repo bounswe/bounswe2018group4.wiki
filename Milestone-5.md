@@ -19,7 +19,7 @@ The aim of the milestone is to make sure that a registered user can create a pos
 
 _- WIP indicates the feature is still in **work in progress** stage._
 
-## Evaluation of Status of Deliverable
+## Evaluation of Status of Deliverables
 Overall, we were not quite successful reaching in this milestone. Unfortunately, some of the tasks are partially completed and over due since we have not been able to predict the obstacles in front of us whilst developing.
 
 * **Add title, story and a tag to a memory:** Currently, a registered user can add a title, story and several tags to a memory which he/she intends to post. This is a success.
