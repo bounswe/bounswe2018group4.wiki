@@ -39,7 +39,7 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 | Dilara Gökay | <ul><li>Resolved an authentication issue occuring during login.</li><li>Added team logo as favicon.</li><li>Integrated create post functionality with Material UI and connected to backend.</li><li>Added navigation bar.</li><li>Prepared scenario for customer demo.</li></ul> |
 | Abdülkadir Aslan | <ul><li>Working on Edit profile functionalities.</li></ul> |
 | Yusuf Başpınar |<ul><li>Worked on the structure of the backend. </li><li> Edited like function accordingly.</li><li>Edited comment function and searched for annotation related issues to be used in comment section.</li></ul> |
-| Alaattin Kaan Cerrah |  |
+| Alaattin Kaan Cerrah | <ul><li>Working on Edit profile information. </li><li> Working on Edit profile picture. </li></ul> |
 | Büşra Hilal Cirit | <ul><li>Created profile page and implemented API connection for show profile page function.</li><li>Integrated Material UI Kit to old version of Frontend therefore changed login and register pages.</li><li>Connected login and register page to the backend.</li></ul>|
 | Yunus Emre Demirci |<ul><li>Working on comment a memory </li></ul>|
 | Berke Esmer | <ul><li>Implemented the API connection functions for creating a memory.</li><li>Implemented the API connection functions for viewing memory feed. </li><li>Implemented the API connection functions for viewing profile page.</li><li>Creating dummy data to test functionalities</li></ul>|
