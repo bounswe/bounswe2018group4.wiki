@@ -22,16 +22,15 @@ _- WIP indicates the feature is still in **work in progress** stage._
 ## Evaluation of Status of Deliverables
 Overall, we were not quite successful reaching in this milestone. Unfortunately, some of the tasks are partially completed and over due since we have not been able to predict the obstacles in front of us whilst developing.
 
-* **Add title, story and a tag to a memory:** Currently, a registered user can add a title, story and several tags to a memory which he/she intends to post. This is a success.
-* **Add story to post:**
-* **Add multimedia objects to a memory:** A registered user can add several multimedia objects to a memory. Those objects are in format of images, videos and audio files.
-* **Create and send the memory:** A registered user can send the memory which is created on above stages. A problem exists when a slow internet connection exists resulting a failure in the communication between the server and the application. This will be fixed in a short due.
-* **View the main stream of memories (Memory Feed):** A registered user can view the main memory stream (also called the Feed). The list of memories shown will belong to the followed users.
-* **Like a memory:** A registered user can like any post he/she can see.
-* **Comment a memory:** A registered user will be able to comment on any post he/she can see in the future. This feature is implemented in back-end but yet to be implemented on Android and Front-end.
-* **View profile:** A registered user can view the profile of his/her own.
-* **Edit profile information:** A registered user will be able to edit his/her profile in the future. This feature has not been completed yet.
-* **Edit profile picture:** A registered user will also be able to change his/her profile picture in the future. This feature has not been completed yet.
+* **Add title, story and a tag to a memory:** Currently, a registered user can add a title, story and several tags to a memory which he/she intends to post. This is a success.  
+* **Add multimedia objects to a memory:** A registered user can add several multimedia objects to a memory. Those objects are in format of images, videos and audio files.  
+* **Create and send the memory:** A registered user can send the memory which is created on above stages. A problem exists when a slow internet connection exists resulting a failure in the communication between the server and the application. This will be fixed in a short due.  
+* **View the main stream of memories (Memory Feed):** A registered user can view the main memory stream (also called the Feed). The list of memories shown will belong to the followed users.  
+* **Like a memory:** A registered user can like any post he/she can see.  
+* **Comment a memory:** A registered user will be able to comment on any post he/she can see in the future. This feature is implemented in back-end but yet to be implemented on Android and Front-end.  
+* **View profile:** A registered user can view the profile of his/her own.  
+* **Edit profile information:** A registered user will be able to edit his/her profile in the future. This feature has not been completed yet.  
+* **Edit profile picture:** A registered user will also be able to change his/her profile picture in the future. This feature has not been completed yet.  
 
 ## Coding work done by each team member
 | Team member | Work done |
