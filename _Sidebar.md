@@ -44,6 +44,7 @@
 * [Meeting 18 - 13.11.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-18)
 * [Meeting 19 - 27.11.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-19)
 * [Meeting 20 - 11.12.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-20)
+* [Meeting 21 - 12.12.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-21)
 
 ### Customer Meeting Notes
 * [Customer Meeting 1](https://github.com/bounswe/bounswe2018group4/wiki/Customer-Meeting-1)
