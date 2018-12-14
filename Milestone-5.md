@@ -82,3 +82,16 @@ See all issues which belong to [Milestone 5](https://github.com/bounswe/bounswe2
 * Python for development of frontend and backend.
 * HTML & CSS for frontend
 * Postman to test API.
+
+## Team Evaluation Report
+| Team member | Work done |
+|---|---|
+| Dilara Gökay | |
+| Abdülkadir Aslan | |
+| Yusuf Başpınar | |
+| Alaattin Kaan Cerrah | |
+| Büşra Hilal Cirit | |
+| Yunus Emre Demirci | |
+| Berke Esmer | <ul><li> |
+| Emre Koç | |
+| Yunus Ege Saygılı | |
