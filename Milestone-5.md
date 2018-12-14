@@ -2,7 +2,7 @@
 
 ## Objectives (Executive Summary)
 
-The aim of the milestone is to make sure that a registered user can create a post and list the main stream of memories. A registered user should be able to like and/or comment a post. Also, a registered user should be able to view his/her profile and edit those information.
+The aim of the milestone is to make sure that Stringa registered user can create a post and list the main stream of memories. A registered user should be able to like and/or comment a post. Also, a registered user should be able to view his/her profile and edit those information.
 
 ## Deliverable and Their Status
 | Task | Status |
@@ -92,6 +92,6 @@ See all issues which belong to [Milestone 5](https://github.com/bounswe/bounswe2
 | Alaattin Kaan Cerrah | |
 | Büşra Hilal Cirit | |
 | Yunus Emre Demirci | |
-| Berke Esmer | <ul><li> |
+| Berke Esmer | <ul><li>I have learnt that uploading things into server is not easy as it looks.</li><li> I have seen seen that a project should leave a specific amount of time for unseen problems. This should be done outside of the planning. </li>|
 | Emre Koç | |
 | Yunus Ege Saygılı | |
