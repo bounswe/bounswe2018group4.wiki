@@ -19,7 +19,7 @@ We are currently working on this repository for courses:
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group4/wiki/Sequence-Diagrams)
 
 ## Latest Meeting
-* [Meeting 16 - 29.10.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-16)
+* [Meeting 20 - 11.12.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-20)
 
 ## Beavers
 
