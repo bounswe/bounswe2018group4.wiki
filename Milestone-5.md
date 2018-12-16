@@ -86,7 +86,7 @@ See all issues which belong to [Milestone 5](https://github.com/bounswe/bounswe2
 ## Team Evaluation Report
 | Team member | Work done |
 |---|---|
-| Dilara Gökay | |
+| Dilara Gökay | <ul><li>The procedure for improving the existing frontend for a better UI was quite beneficial since it enhanced my knowledge in React and Material UI.</li><li>I have faced the trade-off between improving the UI and implementing functionalities due to limited time. I have learned that completing the deliverables is crucial.</li></ul> |
 | Abdülkadir Aslan | |
 | Yusuf Başpınar | |
 | Alaattin Kaan Cerrah | |
