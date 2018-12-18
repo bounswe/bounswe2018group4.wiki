@@ -2,7 +2,7 @@
 
 ## Objectives (Executive Summary)
 
-The aim of the milestone is to make sure that Stringa registered user can create a post and list the main stream of memories. A registered user should be able to like and/or comment a post. Also, a registered user should be able to view his/her profile and edit those information.
+The aim of the milestone is to make sure that a registered user can create a post and list the main stream of memories. A registered user should be able to like and/or comment a post. Also, a registered user should be able to view his/her profile and edit those information.
 
 ## Deliverable and Their Status
 | Task | Status |
