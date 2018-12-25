@@ -5,9 +5,9 @@
 ## Deliverable and Their Status
 | Task | Status |
 |---|---|
-| | |
-| | |
-| | |
+| Like & dislike a memory | Done |
+| Comment a memory | WIP |
+| View comments of a memory | WIP |
 | | |
 | | |
 | | |
@@ -22,7 +22,7 @@ _- WIP indicates the feature is still in **work in progress** stage._
 ## Coding work done by each team member
 | Team member | Work done |
 |---|---|
-| Dilara Gökay | |
+| Dilara Gökay | Implement like&dislike a memory |
 | Abdülkadir Aslan | |
 | Yusuf Başpınar | |
 | Alaattin Kaan Cerrah | |
