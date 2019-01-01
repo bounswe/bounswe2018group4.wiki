@@ -10,7 +10,7 @@
 | View comments of a memory | Done |
 | Search a user | Done |
 | Add time to memory | Done |
-| | |
+| Add annotation | Done |
 | | |
 | | |
 
