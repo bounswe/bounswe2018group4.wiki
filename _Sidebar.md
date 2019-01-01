@@ -33,6 +33,7 @@
 * [Customer Milestone 1 - 30.10.2018](https://github.com/bounswe/bounswe2018group4/wiki/Customer-Milestone-1)
 * [Milestone 4 - 06.11.2018](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-4)
 * [Milestone 5 - 06.12.2018](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-5)
+* [Milestone 6 - 02.01.2018](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-6)
 
 ### Meeting Notes
 * [CMPE352 Meetings](https://github.com/bounswe/bounswe2018group4/wiki/CMPE352-Meetings)
