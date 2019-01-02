@@ -32,6 +32,8 @@ _- WIP indicates the feature is still in **work in progress** stage._
 | Yunus Ege Saygılı | |
 
 ## Related requirements
+User Stories:
+<a href =https://github.com/bounswe/bounswe2018group4/wiki/User-Scenarios>here</a>
 
 ## Related issues
 See all issues which belong to [Milestone 6](https://github.com/bounswe/bounswe2018group4/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Milestone+6+-+Final%22).
