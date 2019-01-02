@@ -66,9 +66,8 @@ Single Location: Hisarustu
 
 Photo:
 
-![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/hisar.jpg)
 ![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/hisarkampus.jpg)
-
+![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/hisarspor.jpg)
 
 Comment: I also heard this story
 
