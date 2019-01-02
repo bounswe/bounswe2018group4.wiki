@@ -101,7 +101,7 @@ Annotation: another building -> Murat Dikmen
 
 Title: Apdullah Kuran
 
-Story: Previously, the library was very small, and then the floor added to the library.
+Story: Previously, the library was very small, and then the floor was added to the library.
 
 Tags: Apdullah Kuran, Library, dining hall, pyramid  
 
