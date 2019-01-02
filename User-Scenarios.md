@@ -89,8 +89,8 @@ Single Location: Hisarustu
 
 Photo:
 
-![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/new hall.jpg)
-![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/new hall2.jpg)
+![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/new%20hall.jpg)
+![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/new%20hall2.jpg)
 
 
 Comment: Too many events; Cem Yılmaz, MFO, Teoman, Gulse Birsel 
