@@ -48,14 +48,16 @@ Acceptance Criteria:
 
 
 Memories with comments and annotations
+
 1.
+
 Title: Hisar campus
 
 Story: The Hisar Campus belongs to another university in the 1980s. Then belongs to the Bosphorus University.
 
 Sports complex is being established later.
 
-Tags: Hisar campus 
+Tags: Hisarcampus, Bosphorus, seksenler 
 
 Single Time: 1980's
 
@@ -65,3 +67,51 @@ Photo:
 
 ![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/hisar.jpg)
 ![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/hisarkampus.jpg)
+
+
+Comment: I also heard this story
+
+Annotation: another university -> Istanbul University
+
+2.
+
+Title: Newhall
+
+Story: There was another building in the past. It was destroyed in 2008. Instead, this building was built.
+
+Many conferences and events were organized.
+
+Tags: Newhall, MuratDikmen, conference  
+
+Single Time: 2008
+
+Single Location: Hisarustu
+
+Photo:
+
+![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/new hall.jpg)
+![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/new hall2.jpg)
+
+
+Comment: Too many events; Cem Yılmaz, MFO, Teoman, Gulse Birsel 
+
+Annotation: another building -> Murat Dikmen
+
+3.
+
+Title: Apdullah Kuran
+
+Story: Previously, the library was very small, and then the floor added to the library.
+
+Tags: Apdullah Kuran, Library, dining hall, pyramid  
+
+Single Time: 2009
+
+Single Location: Hisarustu
+
+Photo:
+
+![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/piramit.jpg)
+
+
+Annotation: floor -> before the dining hall was there
