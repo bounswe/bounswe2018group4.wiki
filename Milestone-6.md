@@ -5,23 +5,29 @@
 ## Deliverable and Their Status
 | Task | Status |
 |---|---|
-| Like & dislike a memory | Done |
-| Comment a memory | Done |
-| View comments of a memory | Done |
-| Search a user | Done |
-| Add time to memory | Done |
-| Add annotation | Done |
-| | |
+| Like & unlike a memory (Frontend) | Done |
+| Comment a memory (Frontend) | Done |
+| View comments of a memory (Frontend) | Done |
+| Search a user (Frontend) | Done |
+| Add time resolution to memory (Frontend) | Done |
+| Add annotation (Frontend) | Done |
+| Display recommended posts (Frontend) | Done |
+| Choose location from pinned map (Frontend) | Done |
 | | |
 
 _- WIP indicates the feature is still in **work in progress** stage._
 
 ## Evaluation of Status of Deliverables
+Overall, this milestone was quite productive. We got more experienced in the platforms that we use and satisfied more requirements compared to the previous milestones.
+* Add annotation:   
+       -  Frontend: Adding annotation could have been more user friendly (eg. by selecting text). In addition, it would be nice to view the annotations.
+* Choose location from pinned map:   
+       - Frontend: This was quite challenging to implement, therefore, it is a significant achievement for us!
 
 ## Coding work done by each team member
 | Team member | Work done |
 |---|---|
-| Dilara Gökay | <ul><li>Added like & dislike buttons to memories.</li><li>Implemented commenting a memory.</li><li>Displayed all comments made for memories.</li><li>Implemented time resolution for a memory.</li><li>Added search functionality by username.</li><li>Connected all functionalities listed above to backend.</li></ul> |
+| Dilara Gökay | <ul><li>Added like & dislike buttons to memories.</li><li>Implemented commenting a memory.</li><li>Implemented time resolution for a memory.</li><li>Added search functionality by username.</li><li>Connected all functionalities listed above to backend.</li><li>Connected pinned map to backend.</li><li>Displayed all comments made for memories.</li><li>Displayed recommended memories.</li><li>Implemented adding annotation to memories.</li></ul> |
 | Abdülkadir Aslan | |
 | Yusuf Başpınar | |
 | Alaattin Kaan Cerrah | |
