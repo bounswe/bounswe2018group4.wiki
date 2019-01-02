@@ -50,13 +50,18 @@ Acceptance Criteria:
 Memories with comments and annotations
 1.
 Title: Hisar campus
+
 Story: The Hisar Campus belongs to another university in the 1980s. Then belongs to the Bosphorus University.
 
 Sports complex is being established later.
 
 Tags: Hisar campus 
+
 Single Time: 1980's
+
 Single Location: Hisarustu
+
 Photo:
+
 ![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/hisar.jpg)
 ![](https://github.com/bounswe/bounswe2018group4/blob/master/resources/User%20Scenario%20Pictures/hisarkampus.jpg)
