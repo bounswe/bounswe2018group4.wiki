@@ -25,6 +25,7 @@ Acceptance Criteria:
 * Add a memory with one location
 * Add some memory items(story, multimedia...)
 * Share memory
+* Edit user profile
 2. Ayşe:
 * Search by tag
 * View memories
