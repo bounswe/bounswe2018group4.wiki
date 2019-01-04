@@ -6,6 +6,7 @@
 * When an assignee does his/her full share of work, he/she can unassign himself/herself.
 * For tasks, when all(or sufficient number of) assignees unassign themselves, the issue can be closed.
 * For questions, when the question is answered or the problem is solved, the creator of the issue should close the issue.  
+* For issues regarding development (CMPE451), issue title should start with the name of subteam between squared brackets (eg. [Frontend]). 
 
 ## Labels
 * **Bug** will be used for issues indicating a bug in the application.  
