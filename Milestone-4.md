@@ -38,7 +38,7 @@ Overall, we were not quite successful reaching in this milestone. Unfortunately,
 ## Coding work done by each team member
 | Team member | Work done |
 |---|---|
-| Dilara Gökay |  |
+| Dilara Gökay | <ul><li>Added story to post.</li><li>Added multimedia to post.</li></ul> |
 | Abdülkadir Aslan |  |
 | Yusuf Başpınar | <ul><li>Tested the API to see if it is working correctly.</li><li>Implemented the basic infrastructure of the post.</li></ul>|
 | Alaattin Kaan Cerrah |  |
