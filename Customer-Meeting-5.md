@@ -4,7 +4,7 @@
 
 **Location:** BM B4
 
-**Customers:** Suzan Üsküdarlı
+**Customers:** Dr. Suzan Üsküdarlı
 
 * Add research tag for issues.
 * Use boards more often.
