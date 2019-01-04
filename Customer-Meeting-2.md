@@ -4,7 +4,7 @@
 
 **Location:** BM B4
 
-**Customers:** Suzan Üsküdarlı, Mert Tiftikçi
+**Customers:** Dr. Suzan Üsküdarlı, Mert Tiftikçi
 
 * Requirements should be improved.
   * Things that should not be included in requirements: technical details (eg. programming languages that will be used), UI&UX details (eg. how homepage and profile page should be)
