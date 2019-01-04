@@ -54,7 +54,6 @@
 * [Customer Meeting 3](https://github.com/bounswe/bounswe2018group4/wiki/Customer-Meeting-3)
 * [Customer Meeting 4](https://github.com/bounswe/bounswe2018group4/wiki/Customer-Meeting-4)
 * [Customer Meeting 5](https://github.com/bounswe/bounswe2018group4/wiki/Customer-Meeting-5)
-* [Customer Meeting 6](https://github.com/bounswe/bounswe2018group4/wiki/Milestone-6)
 
 ### Homeworks
 * [Repository Research](https://github.com/bounswe/bounswe2018group4/wiki/Repository-Resarch)
