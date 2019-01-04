@@ -5,24 +5,38 @@
 ## Deliverable and Their Status
 | Task | Status |
 |---|---|
-| Like & unlike a memory (Frontend) | Done |
-| Comment a memory (Frontend) | Done |
-| View comments of a memory (Frontend) | Done |
-| Search a user (Frontend) | Done |
-| Add time resolution to memory (Frontend) | Done |
-| Add annotation (Frontend) | Done |
-| Display recommended posts (Frontend) | Done |
+| Like & unlike a memory (Frontend & Android) | Done |
+| Comment a memory (Frontend & Android) | Done |
+| View comments of a memory (Frontend & Android) | Done |
+| Search a user & memory (Frontend & Android) | Done |
+| Add time resolution to memory (Frontend & Android) | Done |
+| Add annotation (Frontend & Android) | Done |
+| Display recommended posts (Frontend & Android) | Done |
 | Choose location from pinned map (Frontend) | Done |
-| | |
-
-_- WIP indicates the feature is still in **work in progress** stage._
+| Follow action (Android) | Done |
 
 ## Evaluation of Status of Deliverables
 Overall, this milestone was quite productive. We got more experienced in the platforms that we use and satisfied more requirements compared to the previous milestones.
-* Add annotation:   
-       -  Frontend: Adding annotation could have been more user friendly (eg. by selecting text). In addition, it would be nice to view the annotations.
-* Choose location from pinned map:   
-       - Frontend: This was quite challenging to implement, therefore, it is a significant achievement for us!
+
+* **Add annotation**:   
+   * Frontend: Adding annotation could have been more user friendly (eg. by selecting text). In addition, it would be nice to view the annotations.
+   * Android: Adding annotation is not very user friendly. But it is functional and this is what makes us happy.
+* **Like & unlike a memory**:
+   * Android: You can like and dislike after. The action works without any problem.
+* **Comment a memory**: 
+   * Android: You can comment on any post that you have the right to display. Comments are sorted as in descending order. Works good.
+* **View comments of a memory**:
+   : Android: You can also view a memory's comments without any problem. Works good.
+* **Search a user & memory**:
+   * Android: You can search a specific user with an input of any length or you can search a memory with again an input of any length. This is done.
+* **Add time resolution to memory**:
+   * Android: You can select options of 5 in total. Afterwards you can select whether there will be a time interval or a single time point. Finally, you can add a time. This is a perfect work done!
+* **Display recommended posts**:
+   * Android: This is mainly work of back-end. Through an API function, list is retrieved and displayed. Works good.
+* **Follow action**:
+   * Android: Follow action was missing for a long time in Android. It works now. Done.
+* **Choose location from pinned map**:   
+   * Frontend: This was quite challenging to implement, therefore, it is a significant achievement for us!
 
 ## Coding work done by each team member
 | Team member | Work done |
@@ -33,7 +47,7 @@ Overall, this milestone was quite productive. We got more experienced in the pla
 | Alaattin Kaan Cerrah | |
 | Büşra Hilal Cirit | |
 | Yunus Emre Demirci | |
-| Berke Esmer | |
+| Berke Esmer | <ul><li>Implemented the like and dislike functionalities.</li><li>Implemented the search actions. Search by username or search by memory is functional.</li><li>Implemented time resolution for a memory.</li><li>Added search functionality by username.</li><li>Implemented the annotation displaying.</li><li>Implemented the service to add an annotation.</li><li>Implemented the recommended memories section.</li></ul> |
 | Emre Koç | |
 | Yunus Ege Saygılı | |
 
@@ -63,6 +77,6 @@ See all issues which belong to [Milestone 6](https://github.com/bounswe/bounswe2
 | Alaattin Kaan Cerrah | |
 | Büşra Hilal Cirit | |
 | Yunus Emre Demirci | |
-| Berke Esmer | |
+| Berke Esmer | <ul><li> I learned a lot on W3C annotation modeling. This was something told us for the entire year and I am glad that I finally stepped to learn it.</li><li>I learnt how to manage my time in case of a huge workload. Working between the finals is an experience actually. </li><li> I learnt on sending requests more.</li></ul> |
 | Emre Koç | |
 | Yunus Ege Saygılı | |
