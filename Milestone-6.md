@@ -26,13 +26,14 @@ Overall, this milestone was quite productive. We got more experienced in the pla
 * **Comment a memory**: 
    * Android: You can comment on any post that you have the right to display. Comments are sorted as in descending order. Works good.
 * **View comments of a memory**:
-   : Android: You can also view a memory's comments without any problem. Works good.
+   * Android: You can also view a memory's comments without any problem. Works good.
 * **Search a user & memory**:
    * Android: You can search a specific user with an input of any length or you can search a memory with again an input of any length. This is done.
 * **Add time resolution to memory**:
    * Android: You can select options of 5 in total. Afterwards you can select whether there will be a time interval or a single time point. Finally, you can add a time. This is a perfect work done!
+   * Frontend: You can select 5 time resolutions. These resolutions are not asked from the user explicitly but they are extracted according to the time fields (eg. decade, day, hour) user has filled. If a time interval is given, then resolution of the start and end time is shown the same.
 * **Display recommended posts**:
-   * Android: This is mainly work of back-end. Through an API function, list is retrieved and displayed. Works good.
+   * Android & Frontend: This is mainly work of back-end. Through an API function, list is retrieved and displayed. Works good.
 * **Follow action**:
    * Android: Follow action was missing for a long time in Android. It works now. Done.
 * **Choose location from pinned map**:   
