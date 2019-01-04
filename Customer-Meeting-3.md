@@ -4,7 +4,7 @@
 
 **Location:** BM B4
 
-**Customers:** Mert Tiftikçi, Suzan Üsküdarlı
+**Customers:** Mert Tiftikçi, Dr. Suzan Üsküdarlı
 
 * Following should be added to requirements:
   * User should be able to add multiple locations or multiple time (cardinality).
