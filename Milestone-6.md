@@ -76,7 +76,7 @@ See all issues which belong to [Milestone 6](https://github.com/bounswe/bounswe2
 | Abdülkadir Aslan | |
 | Yusuf Başpınar | |
 | Alaattin Kaan Cerrah | |
-| Büşra Hilal Cirit | |
+| Büşra Hilal Cirit | <ul><li> I learnt about react components deeply.</li><li> I learnt how to connect Google API.</li><li> I learnt about issue management and describe problems.</li><li> I learnt how to manage my time on group projects.</li></ul>|
 | Yunus Emre Demirci | |
 | Berke Esmer | <ul><li> I learned a lot on W3C annotation modeling. This was something told us for the entire year and I am glad that I finally stepped to learn it.</li><li>I learnt how to manage my time in case of a huge workload. Working between the finals is an experience actually. </li><li> I learnt on sending requests more.</li></ul> |
 | Emre Koç | |
