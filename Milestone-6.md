@@ -80,12 +80,4 @@ See all issues which belong to [Milestone 6](https://github.com/bounswe/bounswe2
 | Yunus Emre Demirci | <ul><li> I developed my knowledge on android programming. </li><li> I learned time management in major projects. </li><li> I learned how to manage issues. </li></ul> |
 | Berke Esmer | <ul><li> I learned a lot on W3C annotation modeling. This was something told us for the entire year and I am glad that I finally stepped to learn it.</li><li>I learnt how to manage my time in case of a huge workload. Working between the finals is an experience actually. </li><li> I learnt on sending requests more.</li></ul> |
 | Emre Koç | |
-| Yunus Ege Saygılı | <ul><li>Added advanced_location field to user and modified the related methods.</li>
-<li>Designed and Implemented a more advanced location field for memories and modified related methods.</li>
-<li>Added advanced_location field to user and modified the related methods.</li>
-<li>Implemented Top Memories feature.</li>
-<li>Implemented Memory Recommendations based on the tags of the user's memories.</li>
-<li>Implemented Memory Search by tags.</li>
-<li>Implemented User Search by username.</li>
-<li>Implemented a more advanced time field for memories</li>
-</ul>|
+| Yunus Ege Saygılı | <ul><li>I have become more and more familiar and confident with Django and I was able to contribute a lot more than in the previous milesones.</li><li>I used PostMan a lot during this time. Although I used it before, now, I feel more comfortable using PostMan.</li><li>I used issues effectively. I used them to discuss the communication between frontend/android and backend and inform our firends about our functions. I tried to document our functions as clearly as possible so that our friends developing frontend/backend could easily use them and I liked doing it. Because documenting the functions helps the communication in a very efficient way.</li><li>I researched about W3C Web Annotation Data Model and helped designing the annotation model for our platform. For the first time ever, I know a thing or two about annotations. It is much simpler than I ever thought.</li></ul>|
