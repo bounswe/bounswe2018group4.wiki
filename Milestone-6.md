@@ -44,7 +44,7 @@ Overall, this milestone was quite productive. We got more experienced in the pla
 |---|---|
 | Dilara Gökay | <ul><li>Added like & dislike buttons to memories.</li><li>Implemented commenting a memory.</li><li>Implemented time resolution for a memory.</li><li>Added search functionality by username.</li><li>Connected all functionalities listed above to backend.</li><li>Connected pinned map to backend.</li><li>Displayed all comments made for memories.</li><li>Displayed recommended memories.</li><li>Implemented adding annotation to memories.</li></ul> |
 | Abdülkadir Aslan | <ul><li>Implemented the edit profile page & functionality.</li></ul> |
-| Yusuf Başpınar | | <ul><li>Implemented location feature to be connected to map.</li><li>Implemented point location feature.</li></ul>
+| Yusuf Başpınar | <ul><li>Implemented location feature to be connected to map.</li><li>Implemented point location feature.</li></ul> | 
 | Alaattin Kaan Cerrah | |
 | Büşra Hilal Cirit | <ul> <li>Implemented edit profile page and connected to backend.</li> <li>Added map component to project and put it to create memory page.</li><li>Implemented follow user page and connected to backend.</li></ul> |
 | Yunus Emre Demirci | <ul><li>Implemented the comment page & functionality.</li></ul> |
