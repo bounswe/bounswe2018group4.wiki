@@ -47,7 +47,7 @@ Overall, this milestone was quite productive. We got more experienced in the pla
 | Yusuf Başpınar | |
 | Alaattin Kaan Cerrah | |
 | Büşra Hilal Cirit | <ul> <li>Implemented edit profile page and connected to backend.</li> <li>Added map component to project and put it to create memory page.</li><li>Implemented follow user page and connected to backend.</li></ul> |
-| Yunus Emre Demirci | |
+| Yunus Emre Demirci | <ul><li>Implemented the comment page & functionality.</li></ul> |
 | Berke Esmer | <ul><li>Implemented the like and dislike functionalities.</li><li>Implemented the search actions. Search by username or search by memory is functional.</li><li>Implemented time resolution for a memory.</li><li>Added search functionality by username.</li><li>Implemented the annotation displaying.</li><li>Implemented the service to add an annotation.</li><li>Implemented the recommended memories section.</li></ul> |
 | Emre Koç | |
 | Yunus Ege Saygılı | |
