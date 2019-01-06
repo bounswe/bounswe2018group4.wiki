@@ -73,7 +73,7 @@ See all issues which belong to [Milestone 6](https://github.com/bounswe/bounswe2
 | Team member | Work done |
 |---|---|
 | Dilara Gökay | <ul><li>I discovered WebStorm and it enhanced my coding experience significantly. Syntax highlighting of the previous IDE that I used (Sublime Text) was quite poor.</li><li>I balanced my time for implementing a functionality and improving the UI better than I did until the previous milestone.</li><li>The time period for this milestone was the most efficient one among other milestones as I got more experienced in React and accelerated my work.</li></ul> |
-| Abdülkadir Aslan | <ul><li> I have expanded my knowledge on IDEs and frameworks for Android programming.</li><li>I have learnt how should an efficient process of developing a software project must go. </li><li> I have broaden my perspective of using version controlling systems.</li></ul> |
+| Abdülkadir Aslan | <ul><li> I have expanded my knowledge on IDEs and frameworks for Android programming.</li><li>I have learnt how should an efficient process of developing a software project must be. </li><li> I have broaden my perspective of using version controlling systems.</li></ul> |
 | Yusuf Başpınar | |
 | Alaattin Kaan Cerrah | |
 | Büşra Hilal Cirit | <ul><li> I learnt about react components deeply.</li><li> I learnt how to connect Google API.</li><li> I learnt about issue management and describe problems.</li><li> I learnt how to manage my time on group projects.</li></ul>|
