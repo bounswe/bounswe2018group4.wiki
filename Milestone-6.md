@@ -50,8 +50,7 @@ Overall, this milestone was quite productive. We got more experienced in the pla
 | Yunus Emre Demirci | <ul><li>Implemented the comment page & functionality.</li></ul> |
 | Berke Esmer | <ul><li>Implemented the like and dislike functionalities.</li><li>Implemented the search actions. Search by username or search by memory is functional.</li><li>Implemented time resolution for a memory.</li><li>Added search functionality by username.</li><li>Implemented the annotation displaying.</li><li>Implemented the service to add an annotation.</li><li>Implemented the recommended memories section.</li></ul> |
 | Emre Koç | |
-| Yunus Ege Saygılı | <ul><li>Added advanced_location field to user and modified the related methods.</li><li>Designed and Implemented a more advanced location field for memories and modified related methods.</li><li>Added advanced_location field to user and modified the related methods.</li><li>Implemented Top Memories feature.</li><li>Implemented Memory Recommendations based on the tags of the user's memories.</li><li>Implemented Memory Search by tags.</li><li>Implemented User Search by username.</li><li>Implemented a more advanced time field for memories</li>
-</ul>|
+| Yunus Ege Saygılı | <ul><li>Added advanced_location field to user and modified the related methods.</li><li>Designed and Implemented a more advanced location field for memories and modified related methods.</li><li>Added advanced_location field to user and modified the related methods.</li><li>Implemented Top Memories feature.</li><li>Implemented Memory Recommendations based on the tags of the user's memories.</li><li>Implemented Memory Search by tags.</li><li>Implemented User Search by username.</li><li>Implemented a more advanced time field for memories</li></ul>|
 
 ## Related requirements
 User Stories:
