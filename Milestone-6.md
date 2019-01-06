@@ -13,7 +13,7 @@
 | Add annotation (Frontend & Android) | Done |
 | Display recommended posts (Frontend & Android) | Done |
 | Choose location from pinned map (Frontend) | Done |
-| Follow action (Android) | Done |
+| Follow action (Frontend & Android) | Done |
 
 ## Evaluation of Status of Deliverables
 Overall, this milestone was quite productive. We got more experienced in the platforms that we use and satisfied more requirements compared to the previous milestones.
