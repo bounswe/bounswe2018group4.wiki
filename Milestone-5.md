@@ -94,4 +94,4 @@ See all issues which belong to [Milestone 5](https://github.com/bounswe/bounswe2
 | Yunus Emre Demirci | |
 | Berke Esmer | <ul><li>I have learnt that uploading things into server is not easy as it looks.</li><li> I have seen seen that a project should leave a specific amount of time for unseen problems. This should be done outside of the planning. </li>|
 | Emre Koç | <ul><li>I have learnt that if I am a project manager, I will separate my team into five parts (not just 3 parts as Android, Frontend and Backend) as Android, Frontend, Backend, Android-Backend and Frontend-Backend. Because Frontend and Android need to know how Backend works </li></ul>|
-| Yunus Ege Saygılı | |
+| Yunus Ege Saygılı | <ul><li>I have become a little more familiar with Django. </li></ul> |
