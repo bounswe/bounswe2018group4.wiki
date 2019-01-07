@@ -19,6 +19,7 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group4/wiki/Sequence-Diagrams)
 * [Test Cases](https://github.com/bounswe/bounswe2018group4/wiki/Test-Cases)
 * [Annotation Scenarios](https://github.com/bounswe/bounswe2018group4/wiki/Annotation-Scenarios)
+* [User&System Manuals](https://github.com/bounswe/bounswe2018group4/wiki/User-&-System-Manuals)
 
 ### Project Plan
 * [Issue Format](https://github.com/bounswe/bounswe2018group4/wiki/Issue-Format)
