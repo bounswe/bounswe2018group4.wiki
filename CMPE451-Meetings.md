@@ -6,5 +6,5 @@
 * [Meeting 18 - 13.11.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-18)
 * [Meeting 19 - 27.11.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-19)
 * [Meeting 20 - 11.12.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-20)
-* [Meeting 21 - 12.12.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-21)
+* [Meeting 21 - 12.12.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-21-(Frontend))
 * [Meeting 22 - 18.12.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-22)
