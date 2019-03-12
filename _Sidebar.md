@@ -38,16 +38,7 @@
 
 ### Meeting Notes
 * [CMPE352 Meetings](https://github.com/bounswe/bounswe2018group4/wiki/CMPE352-Meetings)
-* [Meeting 13 - 26.09.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-13)
-* [Meeting 14 - 02.10.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-14) 
-* [Meeting 15 - 09.10.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-15)
-* [Meeting 16 - 29.10.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-16)
-* [Meeting 17 - 06.11.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-17)
-* [Meeting 18 - 13.11.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-18)
-* [Meeting 19 - 27.11.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-19)
-* [Meeting 20 - 11.12.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-20)
-* [Meeting 21 - 12.12.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-21-(Frontend))
-* [Meeting 22 - 18.12.2018](https://github.com/bounswe/bounswe2018group4/wiki/Meeting-22)
+* [CMPE451 Meetings](https://github.com/bounswe/bounswe2018group4/wiki/CMPE451-Meetings)
 
 ### Customer Meeting Notes
 * [Customer Meeting 1](https://github.com/bounswe/bounswe2018group4/wiki/Customer-Meeting-1)
